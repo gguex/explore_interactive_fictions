@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "111",
+        "edge_text": "Turn to 111.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"111\", \"edge_text\": \"Turn to 111.\", \"transition_type\": \"forced\", \"realisation_value\": null, \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4160,
+      "completion_tokens": 70,
+      "elapsed_s": 40.29,
+      "error": null
+    }
+  ],
+  "unit_id": "5",
+  "elapsed_s": 40.29,
+  "text_chars": 412
+}

@@ -1,0 +1,30 @@
+{
+  "sessions": [
+    {
+      "started": "2026-11-12T21:59:49+00:00",
+      "finished": "2026-11-12T22:01:12+00:00",
+      "engine": "http",
+      "host": "LETTRESi38599",
+      "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+      "python": "3.14.2",
+      "already_answered": 0,
+      "answered": 3,
+      "errors": 0,
+      "elapsed_s": 82.6,
+      "base_url": "http://localhost:11434/v1",
+      "model": "gemma3-12b-16k",
+      "served_model": "gemma3-12b-16k"
+    }
+  ],
+  "run_id": "lw01-trial-gemma",
+  "executor_version": "1",
+  "files": {
+    "instruction.json": "f139ea3faa188bbd9c83ee87722e50dd5bb1f085beddf62d664cbf8e71f438f2",
+    "answer_schema.json": "af1bae126f50346f05d00da6c9a918dda65100ed05cb2c92e53831b8bddcd73d",
+    "model_settings.json": "a43edad04d4a579b8d53ae72e19e091573eb95db47d3ab187c824bbdbfd49c27",
+    "selection.json": "05a4cf269266e7d84b32171f8c58da77eb09bc05475fe42a03dd543d68623bcf",
+    "units-315aa45b8634e802.jsonl": "315aa45b8634e802c2a2c18b83233b06253b8e7732ace8f81cda7b577d7432e3"
+  },
+  "n_selected": 3,
+  "n_answered": 3
+}

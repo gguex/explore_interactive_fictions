@@ -1,0 +1,12 @@
+{
+  "run_id": "lw01-trial-gemma",
+  "model": "gemma3-12b-16k",
+  "base_url": "http://localhost:11434/v1",
+  "api_key_env": null,
+  "temperature": 0.0,
+  "seed": 0,
+  "reasoning_effort": null,
+  "structured": "json_schema",
+  "max_tokens": 2048,
+  "timeout": 900.0
+}

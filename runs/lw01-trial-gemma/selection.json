@@ -1,0 +1,10 @@
+{
+  "run_id": "lw01-trial-gemma",
+  "units_file": "units-315aa45b8634e802.jsonl",
+  "units_sha256": "315aa45b8634e802c2a2c18b83233b06253b8e7732ace8f81cda7b577d7432e3",
+  "unit_ids": [
+    "5",
+    "83",
+    "294"
+  ]
+}

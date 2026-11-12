@@ -15,3 +15,6 @@ wheels/
 .ruff_cache/  
 
 .mypy_cache/
+
+# Tabularium: folders to copy to the cluster (they hold personal settings)
+exports/

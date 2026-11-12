@@ -1,0 +1,333 @@
+{
+  "run_id": "lw01-trial-gemma",
+  "created": "2026-11-12T21:59:49+00:00",
+  "tabularium_version": "0.1.0",
+  "git_commit": "0d9666845b089a899d9c61c60ba08e109619c409",
+  "backend": {
+    "provider": "openai",
+    "model": "gemma3-12b-16k",
+    "base_url": "http://localhost:11434/v1",
+    "api_key_env": null,
+    "temperature": 0.0,
+    "seed": 0,
+    "thinking": false,
+    "reasoning_effort": null,
+    "structured": "json_schema",
+    "max_tokens": 2048,
+    "timeout": 900.0,
+    "max_repairs": 0,
+    "preset": "ollama"
+  },
+  "codebook_path": "codebooks/lw01.toml",
+  "codebook_version": "40022af87de1e1f2",
+  "codebook_defaults": [
+    "project.part",
+    "project.show_part",
+    "edges.allow_unknown",
+    "edges.evidence",
+    "edges.rationale",
+    "edges.target_id.evidence",
+    "edges.target_id.rationale",
+    "edges.edge_text.evidence",
+    "edges.edge_text.rationale",
+    "edges.transition_type.allow_unknown",
+    "edges.transition_type.evidence",
+    "edges.transition_type.rationale",
+    "edges.realisation_value.allow_unknown",
+    "edges.realisation_value.evidence",
+    "edges.realisation_value.rationale",
+    "edges.semantic_risk.evidence",
+    "edges.semantic_risk.rationale",
+    "edges.semantic_morality.evidence",
+    "edges.semantic_morality.rationale",
+    "edges.semantic_action.evidence",
+    "edges.semantic_action.rationale",
+    "edges.warnings.allow_unknown",
+    "edges.warnings.evidence",
+    "edges.warnings.rationale",
+    "project.text (50 of 51 sentences from defaults)"
+  ],
+  "codebook_warnings": [],
+  "examples": [
+    "1",
+    "2",
+    "21",
+    "97",
+    "100",
+    "276",
+    "339"
+  ],
+  "project": {
+    "title": "Lone Wolf 1: transitions between paragraphs",
+    "unit": "paragraph",
+    "language": "en",
+    "context": "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them.",
+    "unit_definition": "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags.",
+    "part": "Part",
+    "show_title": false,
+    "show_part": true,
+    "instructions": "",
+    "author": "",
+    "version": "",
+    "date": "",
+    "corpus_source": "Joe Dever, Flight from the Dark (Lone Wolf 1), Project Aon edition; data/processed/nodes_edges/LW01/LW01_for_edges_extraction.json",
+    "corpus_license": "Project Aon License",
+    "layout": "",
+    "model": "Qwen/Qwen3.6-27B",
+    "temperature": 0.0,
+    "seed": 0,
+    "validation_sample_size": null,
+    "validation_seed": null,
+    "text": {
+      "preamble_research": "You are an expert data analyst specializing in interactive fiction and gamebook network topology. You read a text (unit of analysis: {unit}) and fill in a record by answering the questions of the codebook below."
+    }
+  },
+  "prompt_hash": "279b035098e4a1c0",
+  "prompt_text": {
+    "preamble_research": "You are an expert data analyst specializing in interactive fiction and gamebook network topology. You read a text (unit of analysis: {unit}) and fill in a record by answering the questions of the codebook below.",
+    "preamble_generic": "You are a rigorous annotation assistant. You read a text (unit of analysis: {unit}) and fill in a record by answering each of the questions below.",
+    "context_line": "Project context: {context}",
+    "unit_definition_line": "Unit of analysis ({unit}): {unit_definition}",
+    "rules_title": "General rules:",
+    "rules": [
+      "Answer only from the text provided, never from outside knowledge.",
+      "Field names and allowed values are fixed: do not invent others.",
+      "For a question with listed values, choose exactly one of them."
+    ],
+    "rule_text_language": "Text answers are written in English, using the words of the text.",
+    "schema_instruction": "Answer with one JSON object that follows this schema, with no text before or after:",
+    "rule_unknown": "If a question allows it and the text does not answer it, use null.",
+    "rule_rationale": "When a rationale is requested, write it first, in one or two sentences, then give the answer.",
+    "rule_evidence": "Evidence is an exact quote: a continuous passage of the text, copied word for word (same spelling, same punctuation), 5 to 30 words long, with no cut and no \"[...]\".",
+    "questions_title": "Questions:",
+    "variable_heading": "## {name} ({type})",
+    "question": "Question: {text}",
+    "definition": "Definition: {text}",
+    "answer_integer": "Answer: an integer{bounds}.",
+    "at_least": ", at least {min}",
+    "at_most": ", at most {max}",
+    "answer_list": "Answer: a list of items {items}; an empty list if none.",
+    "values": "Allowed values (exactly one):",
+    "values_of_attribute": "Values of \"{attribute}\":",
+    "fields_title": "Fields of each item:",
+    "field_heading": "### {name} ({type})",
+    "category": "- {value}: {definition}",
+    "category_bare": "- {value}",
+    "include": "Include: {text}",
+    "exclude": "Exclude: {text}",
+    "if_unsure": "If unsure: {text}",
+    "example": "Example: {text}",
+    "counter_example": "Counter-example: {text}",
+    "required": "An answer is required.",
+    "unknown_allowed": "If the text does not allow an answer: null.",
+    "rationale_instruction": "Rationale: in the field \"{field}\", briefly explain your answer before giving it.",
+    "evidence_instruction": "Evidence: in the field \"{field}\", copy word for word the passage that supports your answer, before giving it.",
+    "type_integer": "integer",
+    "type_category": "category",
+    "type_yesno": "yes or no",
+    "type_short_text": "short text",
+    "type_long_text": "text",
+    "type_list": "list",
+    "yes": "yes",
+    "no": "no",
+    "suffix_rationale": "_rationale",
+    "suffix_evidence": "_evidence",
+    "part_line_titled": "{part} {book}: {book_title}",
+    "part_line": "{part} {book}",
+    "title_line": "Title: {title}",
+    "text_open": "<text>",
+    "text_close": "</text>",
+    "closing": "Fill in the record for this text.",
+    "repair": "Your answer is not a valid record. Error:\n{error}\n\nReturn the complete, corrected record in the same format."
+  },
+  "corpus_path": "data/processed/lw01/source.txt",
+  "corpus_sha256": "5eb481930b3d9a71d0f36b0dde40ccc37f03494ad1f9d098ecc1d8bd9e160cfb",
+  "units_path": "data/processed/lw01/units.csv",
+  "units_sha256": "c7b7fe4544ad4ea1af3ccb069bc0290f3983040f8fc4936aaeb415d51438f0bb",
+  "unit_ids": [
+    "5",
+    "83",
+    "294"
+  ],
+  "json_schema": {
+    "$defs": {
+      "UnitAnnotation_edges_item": {
+        "additionalProperties": false,
+        "properties": {
+          "target_id": {
+            "description": "The number of the paragraph this choice leads to.",
+            "title": "Target Id",
+            "type": "string"
+          },
+          "edge_text": {
+            "description": "The whole text inside the <choice> tag, copied exactly.",
+            "title": "Edge Text",
+            "type": "string"
+          },
+          "transition_type": {
+            "description": "What kind of transition is it?",
+            "enum": [
+              "explicit_choice",
+              "forced",
+              "stochastic",
+              "conditional",
+              "complex"
+            ],
+            "title": "Transition Type",
+            "type": "string"
+          },
+          "realisation_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "For a stochastic or conditional transition, the exact raw text triggering the condition.",
+            "title": "Realisation Value"
+          },
+          "semantic_risk": {
+            "anyOf": [
+              {
+                "enum": [
+                  "cautious",
+                  "neutral",
+                  "reckless"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "How risky is this choice? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Risk"
+          },
+          "semantic_morality": {
+            "anyOf": [
+              {
+                "enum": [
+                  "selfish",
+                  "neutral",
+                  "noble"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What is the moral stance of this choice? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Morality"
+          },
+          "semantic_action": {
+            "anyOf": [
+              {
+                "enum": [
+                  "physical",
+                  "tactical",
+                  "neutral"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What kind of action does this choice involve? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Action"
+          },
+          "warnings": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "A warning, only if the text is ambiguous, if there is an unusual mechanic in the paragraph, or if the paragraph structure is very unusual.",
+            "title": "Warnings"
+          }
+        },
+        "required": [
+          "target_id",
+          "edge_text",
+          "transition_type",
+          "realisation_value",
+          "semantic_risk",
+          "semantic_morality",
+          "semantic_action",
+          "warnings"
+        ],
+        "title": "UnitAnnotation_edges_item",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "edges": {
+        "description": "List every outgoing transition (edge) of the paragraph: one item per <choice> tag, in the order of the tags.",
+        "items": {
+          "$ref": "#/$defs/UnitAnnotation_edges_item"
+        },
+        "title": "Edges",
+        "type": "array"
+      }
+    },
+    "required": [
+      "edges"
+    ],
+    "title": "UnitAnnotation",
+    "type": "object"
+  },
+  "via": "files",
+  "state": "complete",
+  "units_file": "units-315aa45b8634e802.jsonl",
+  "sent_files": {
+    "instruction.json": "f139ea3faa188bbd9c83ee87722e50dd5bb1f085beddf62d664cbf8e71f438f2",
+    "answer_schema.json": "af1bae126f50346f05d00da6c9a918dda65100ed05cb2c92e53831b8bddcd73d",
+    "model_settings.json": "a43edad04d4a579b8d53ae72e19e091573eb95db47d3ab187c824bbdbfd49c27",
+    "selection.json": "05a4cf269266e7d84b32171f8c58da77eb09bc05475fe42a03dd543d68623bcf",
+    "units-315aa45b8634e802.jsonl": "315aa45b8634e802c2a2c18b83233b06253b8e7732ace8f81cda7b577d7432e3"
+  },
+  "collected": "2026-11-12T22:01:17+00:00",
+  "collect": {
+    "ok": 3,
+    "failed": 0,
+    "errors": [],
+    "missing": []
+  },
+  "report": {
+    "sessions": [
+      {
+        "started": "2026-11-12T21:59:49+00:00",
+        "finished": "2026-11-12T22:01:12+00:00",
+        "engine": "http",
+        "host": "LETTRESi38599",
+        "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+        "python": "3.14.2",
+        "already_answered": 0,
+        "answered": 3,
+        "errors": 0,
+        "elapsed_s": 82.6,
+        "base_url": "http://localhost:11434/v1",
+        "model": "gemma3-12b-16k",
+        "served_model": "gemma3-12b-16k"
+      }
+    ],
+    "run_id": "lw01-trial-gemma",
+    "executor_version": "1",
+    "files": {
+      "instruction.json": "f139ea3faa188bbd9c83ee87722e50dd5bb1f085beddf62d664cbf8e71f438f2",
+      "answer_schema.json": "af1bae126f50346f05d00da6c9a918dda65100ed05cb2c92e53831b8bddcd73d",
+      "model_settings.json": "a43edad04d4a579b8d53ae72e19e091573eb95db47d3ab187c824bbdbfd49c27",
+      "selection.json": "05a4cf269266e7d84b32171f8c58da77eb09bc05475fe42a03dd543d68623bcf",
+      "units-315aa45b8634e802.jsonl": "315aa45b8634e802c2a2c18b83233b06253b8e7732ace8f81cda7b577d7432e3"
+    },
+    "n_selected": 3,
+    "n_answered": 3
+  }
+}
