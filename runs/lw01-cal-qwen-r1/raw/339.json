@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "94",
+        "edge_text": "If you kill him within 4 rounds of Combat, turn to 94.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill him within 4 rounds of Combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "203",
+        "edge_text": "If you are still fighting after 4 rounds of Combat, turn to 203.",
+        "transition_type": "conditional",
+        "realisation_value": "If you are still fighting after 4 rounds of Combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "7",
+        "edge_text": "You may evade combat by escaping through the front door at any stage of the fight, by turning to 7.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"94\", \"edge_text\": \"If you kill him within 4 rounds of Combat, turn to 94.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you kill him within 4 rounds of Combat\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"203\", \"edge_text\": \"If you are still fighting after 4 rounds of Combat, turn to 203.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you are still fighting after 4 rounds of Combat\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"7\", \"edge_text\": \"You may evade combat by escaping through the front door at any stage of the fight, by turning to 7.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4075,
+      "completion_tokens": 250,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "339",
+  "elapsed_s": 0.39,
+  "text_chars": 448
+}

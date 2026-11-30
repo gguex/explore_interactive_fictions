@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "255",
+        "edge_text": "If you wish to defend the fallen Prince, turn to 255.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "306",
+        "edge_text": "If you wish to run into the forest, turn to 306.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"255\", \"edge_text\": \"If you wish to defend the fallen Prince, turn to 255.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"noble\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"306\", \"edge_text\": \"If you wish to run into the forest, turn to 306.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"selfish\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4221,
+      "completion_tokens": 158,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "97",
+  "elapsed_s": 0.41,
+  "text_chars": 509
+}

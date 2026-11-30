@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "182",
+        "edge_text": "If you possess the Kai Discipline of Camouflage, turn to 182.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "41",
+        "edge_text": "If you wish to take cover and hide, turn to 41.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "116",
+        "edge_text": "If you wish to make for the other bank, turn to 116.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"182\", \"edge_text\": \"If you possess the Kai Discipline of Camouflage, turn to 182.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you possess the Kai Discipline of Camouflage\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"41\", \"edge_text\": \"If you wish to take cover and hide, turn to 41.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}, {\"target_id\": \"116\", \"edge_text\": \"If you wish to make for the other bank, turn to 116.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4186,
+      "completion_tokens": 236,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "175",
+  "elapsed_s": 0.41,
+  "text_chars": 619
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "227",
+        "edge_text": "If you wish to continue, turn to 227.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "95",
+        "edge_text": "If you wish to change direction and head towards firmer ground, turn to 95.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"227\", \"edge_text\": \"If you wish to continue, turn to 227.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"95\", \"edge_text\": \"If you wish to change direction and head towards firmer ground, turn to 95.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4099,
+      "completion_tokens": 156,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "299",
+  "elapsed_s": 0.34,
+  "text_chars": 271
+}

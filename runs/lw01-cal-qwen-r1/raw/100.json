@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "161",
+        "edge_text": "If you wish to sit on the throne, turn to 161.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "133",
+        "edge_text": "If you wish to examine the statue, turn to 133.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "257",
+        "edge_text": "If you wish to look for an exit from this chamber, turn to 257.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"161\", \"edge_text\": \"If you wish to sit on the throne, turn to 161.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"neutral\", \"warnings\": null}, {\"target_id\": \"133\", \"edge_text\": \"If you wish to examine the statue, turn to 133.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"neutral\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}, {\"target_id\": \"257\", \"edge_text\": \"If you wish to look for an exit from this chamber, turn to 257.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4109,
+      "completion_tokens": 234,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "100",
+  "elapsed_s": 0.39,
+  "text_chars": 641
+}

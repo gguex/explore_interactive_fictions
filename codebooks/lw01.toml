@@ -3,10 +3,17 @@
 # pipeline (cluster_scripts/system_prompt_final.txt, phase 1): same rules, same seven
 # examples, in Tabularium's layout. Written on 2026-11-12 for the replication on the
 # calibration paragraphs (tabularium docs/experiment_log.md).
+# Version 1 (2026-11-13): the contrastive evaluation moved from the list's definition to
+# the definition of each semantic field, and the rule of the single <choice> tag stated in
+# the definition of transition_type too, both in the words of the old instruction (E36).
+# Version 2 (2026-11-14): the contrastive evaluation applies to the risk only, where it is
+# also stated as a concrete rule; it is removed from morality and action, where the
+# author's calibration edges do not follow it (E37).
 
 [project]
 title = "Lone Wolf 1: transitions between paragraphs"
 unit = "paragraph"
+examples_in = "turns"  # as this version was run: the examples as earlier turns of the conversation
 language = "en"
 context = "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them."
 unit_definition = "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags."
@@ -24,7 +31,7 @@ preamble_research = "You are an expert data analyst specializing in interactive 
 name = "edges"
 type = "list"
 question = "List every outgoing transition (edge) of the paragraph: one item per <choice> tag, in the order of the tags."
-definition = "Edges are strictly enclosed in <choice> tags; if there is no <choice> tag, the list is empty. The three semantic fields (semantic_risk, semantic_morality, semantic_action) are evaluated only if transition_type is explicit_choice; otherwise they are null. Contrastive evaluation: evaluate the explicit choices of a paragraph together and relatively, and maximize the semantic distance between options; assigning a non-neutral value to one choice strongly biases the remaining choices towards the opposite pole, forcing them to occupy the full available spectrum."
+definition = "Edges are strictly enclosed in <choice> tags; if there is no <choice> tag, the list is empty. The three semantic fields (semantic_risk, semantic_morality, semantic_action) are evaluated only if transition_type is explicit_choice; otherwise they are null."
 key = "target_id"
 
 [[variables.fields]]
@@ -43,6 +50,7 @@ allow_unknown = false
 name = "transition_type"
 type = "category"
 question = "What kind of transition is it?"
+definition = "CRITICAL RULE: If there is ONLY ONE <choice> tag in the entire paragraph, you MUST categorize it as \"forced\", regardless of the narrative phrasing."
 
 [[variables.fields.categories]]
 value = "explicit_choice"
@@ -76,7 +84,7 @@ definition = "Only for transition_type stochastic or conditional; otherwise null
 name = "semantic_risk"
 type = "category"
 question = "How risky is this choice? Only for an explicit_choice; otherwise null."
-definition = "DANGEROUS FANTASY SETTING BIAS: you are analyzing a highly lethal dark fantasy environment full of hidden traps and dark magic."
+definition = "CONTRASTIVE EVALUATION: Evaluate choices together and relatively. Maximize the semantic distance between options. Assigning a non-neutral value to one choice strongly biases the remaining choices towards the opposite pole, forcing them to occupy the full available spectrum. In practice, when a paragraph has two or more explicit choices: if one of them is cautious or reckless, at least one other MUST take the opposite value; all of them are neutral only when none is safer or riskier than the others. DANGEROUS FANTASY SETTING BIAS: you are analyzing a highly lethal dark fantasy environment full of hidden traps and dark magic."
 allow_unknown = true
 
 [[variables.fields.categories]]

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "240",
+        "edge_text": "If you wish to set off along the track towards the north, turn to 240.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "5",
+        "edge_text": "If you wish to go south instead, turn to 5.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"240\", \"edge_text\": \"If you wish to set off along the track towards the north, turn to 240.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"neutral\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"neutral\", \"warnings\": null}, {\"target_id\": \"5\", \"edge_text\": \"If you wish to go south instead, turn to 5.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"neutral\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"neutral\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4094,
+      "completion_tokens": 152,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "95",
+  "elapsed_s": 0.41,
+  "text_chars": 221
+}

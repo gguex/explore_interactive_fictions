@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "176",
+        "edge_text": "If you wish to hide in the undergrowth and let him pass, turn to 176.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "340",
+        "edge_text": "If you wish to fight him, turn to 340.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"176\", \"edge_text\": \"If you wish to hide in the undergrowth and let him pass, turn to 176.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}, {\"target_id\": \"340\", \"edge_text\": \"If you wish to fight him, turn to 340.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4155,
+      "completion_tokens": 160,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "32",
+  "elapsed_s": 0.41,
+  "text_chars": 473
+}

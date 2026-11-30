@@ -1,0 +1,132 @@
+{
+  "run_id": "lw01-diag-old-think",
+  "name": "ExtractionResult",
+  "schema": {
+    "$defs": {
+      "Edge": {
+        "properties": {
+          "source_id": {
+            "title": "Source Id",
+            "type": "string"
+          },
+          "target_id": {
+            "title": "Target Id",
+            "type": "string"
+          },
+          "edge_text": {
+            "title": "Edge Text",
+            "type": "string"
+          },
+          "transition_type": {
+            "enum": [
+              "explicit_choice",
+              "forced",
+              "stochastic",
+              "conditional",
+              "complex"
+            ],
+            "title": "Transition Type",
+            "type": "string"
+          },
+          "realisation_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Realisation Value"
+          },
+          "semantic_risk": {
+            "anyOf": [
+              {
+                "enum": [
+                  "cautious",
+                  "neutral",
+                  "reckless"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Semantic Risk"
+          },
+          "semantic_morality": {
+            "anyOf": [
+              {
+                "enum": [
+                  "selfish",
+                  "neutral",
+                  "noble"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Semantic Morality"
+          },
+          "semantic_action": {
+            "anyOf": [
+              {
+                "enum": [
+                  "physical",
+                  "neutral",
+                  "tactical"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Semantic Action"
+          },
+          "warnings": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Warnings"
+          }
+        },
+        "required": [
+          "source_id",
+          "target_id",
+          "edge_text",
+          "transition_type",
+          "realisation_value",
+          "semantic_risk",
+          "semantic_morality",
+          "semantic_action",
+          "warnings"
+        ],
+        "title": "Edge",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "edges": {
+        "items": {
+          "$ref": "#/$defs/Edge"
+        },
+        "title": "Edges",
+        "type": "array"
+      }
+    },
+    "required": [
+      "edges"
+    ],
+    "title": "ExtractionResult",
+    "type": "object"
+  }
+}

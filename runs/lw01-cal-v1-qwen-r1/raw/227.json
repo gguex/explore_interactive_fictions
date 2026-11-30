@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "271",
+        "edge_text": "If you lose any ENDURANCE points in the combat, turn to 271.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose any ENDURANCE points in the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "348",
+        "edge_text": "If you kill it without losing any ENDURANCE points, turn to 348.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill it without losing any ENDURANCE points",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"271\", \"edge_text\": \"If you lose any ENDURANCE points in the combat, turn to 271.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you lose any ENDURANCE points in the combat\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"348\", \"edge_text\": \"If you kill it without losing any ENDURANCE points, turn to 348.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you kill it without losing any ENDURANCE points\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4205,
+      "completion_tokens": 173,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "227",
+  "elapsed_s": 0.41,
+  "text_chars": 405
+}

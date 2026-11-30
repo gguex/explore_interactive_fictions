@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "18",
+        "edge_text": "\nTurn to 18.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"18\", \"edge_text\": \"\\nTurn to 18.\", \"transition_type\": \"forced\", \"realisation_value\": null, \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4019,
+      "completion_tokens": 65,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "90",
+  "elapsed_s": 0.39,
+  "text_chars": 260
+}

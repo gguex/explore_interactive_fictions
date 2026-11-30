@@ -1,0 +1,138 @@
+{
+  "run_id": "lw01-var-pw-g1-fj-ec-uj",
+  "name": "UnitAnnotation",
+  "schema": {
+    "$defs": {
+      "UnitAnnotation_edges_item": {
+        "additionalProperties": false,
+        "properties": {
+          "target_id": {
+            "description": "The number of the paragraph this choice leads to.",
+            "title": "Target Id",
+            "type": "string"
+          },
+          "edge_text": {
+            "description": "The whole text inside the <choice> tag, copied exactly.",
+            "title": "Edge Text",
+            "type": "string"
+          },
+          "transition_type": {
+            "description": "What kind of transition is it?",
+            "enum": [
+              "explicit_choice",
+              "forced",
+              "stochastic",
+              "conditional",
+              "complex"
+            ],
+            "title": "Transition Type",
+            "type": "string"
+          },
+          "realisation_value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "For a stochastic or conditional transition, the exact raw text triggering the condition.",
+            "title": "Realisation Value"
+          },
+          "semantic_risk": {
+            "anyOf": [
+              {
+                "enum": [
+                  "cautious",
+                  "neutral",
+                  "reckless"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "How risky is this choice? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Risk"
+          },
+          "semantic_morality": {
+            "anyOf": [
+              {
+                "enum": [
+                  "selfish",
+                  "neutral",
+                  "noble"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What is the moral stance of this choice? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Morality"
+          },
+          "semantic_action": {
+            "anyOf": [
+              {
+                "enum": [
+                  "physical",
+                  "tactical",
+                  "neutral"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What kind of action does this choice involve? Only for an explicit_choice; otherwise null.",
+            "title": "Semantic Action"
+          },
+          "warnings": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "A warning, only if the text is ambiguous, if there is an unusual mechanic in the paragraph, or if the paragraph structure is very unusual.",
+            "title": "Warnings"
+          }
+        },
+        "required": [
+          "target_id",
+          "edge_text",
+          "transition_type",
+          "realisation_value",
+          "semantic_risk",
+          "semantic_morality",
+          "semantic_action",
+          "warnings"
+        ],
+        "title": "UnitAnnotation_edges_item",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "edges": {
+        "description": "List every outgoing transition (edge) of the paragraph: one item per <choice> tag, in the order of the tags.",
+        "items": {
+          "$ref": "#/$defs/UnitAnnotation_edges_item"
+        },
+        "title": "Edges",
+        "type": "array"
+      }
+    },
+    "required": [
+      "edges"
+    ],
+    "title": "UnitAnnotation",
+    "type": "object"
+  }
+}

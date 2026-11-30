@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "343",
+        "edge_text": "If you have picked a number 0–4, turn to 343.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you have picked a number 0–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "276",
+        "edge_text": "If you have picked a number 5–9, turn to 276.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you have picked a number 5–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"343\", \"edge_text\": \"If you have picked a number 0–4, turn to 343.\", \"transition_type\": \"stochastic\", \"realisation_value\": \"If you have picked a number 0–4\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"276\", \"edge_text\": \"If you have picked a number 5–9, turn to 276.\", \"transition_type\": \"stochastic\", \"realisation_value\": \"If you have picked a number 5–9\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4135,
+      "completion_tokens": 171,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "2",
+  "elapsed_s": 0.41,
+  "text_chars": 362
+}

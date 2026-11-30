@@ -29,6 +29,8 @@ p.add_argument("--model", default="Qwen/Qwen3.6-27B")
 p.add_argument("--ollama", action="store_true", help="local trial with the ollama preset")
 p.add_argument("--curnagl", type=Path, help="write the folder to copy to Curnagl here")
 p.add_argument("--job", help="name of the job script (default: the run id)")
+p.add_argument("--no-texts", action="store_true", help="the data file is already on the cluster")
+p.add_argument("--plain-start", action="store_true", help="no empty reasoning block before the answer")
 args = p.parse_args()
 
 pr = Project("lw01", root=Path("."))
@@ -40,7 +42,7 @@ units = select_units(pr.units(), ids)
 cfg = (
     BackendConfig.from_preset("ollama")
     if args.ollama
-    else BackendConfig(model=args.model, base_url=None, temperature=0.0, seed=0)
+    else BackendConfig(model=args.model, base_url=None, temperature=0.0, seed=0, plain_start=args.plain_start)
 )
 if (pr.run_dir(args.run_id) / "manifest.json").exists():  # prepared already: only the folder
     print(f"{args.run_id}: already prepared, kept as it is")
@@ -49,5 +51,7 @@ else:
     print(f"{args.run_id}: {len(ids)} paragraphs, codebook {manifest['codebook_version']}, model {cfg.model}")
 if args.curnagl:
     site = Site.from_preset("curnagl", time="00:30:00")
-    dest = write_server_folder([pr.run_dir(args.run_id)], args.curnagl, site, job=args.job or args.run_id)
+    dest = write_server_folder(
+        [pr.run_dir(args.run_id)], args.curnagl, site, job=args.job or args.run_id, with_units=not args.no_texts
+    )
     print(f"folder to copy -> {dest} (instructions in {dest}/README.md)")

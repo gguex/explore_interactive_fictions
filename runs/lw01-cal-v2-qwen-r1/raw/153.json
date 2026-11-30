@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "202",
+        "edge_text": "If you will try your luck by the highway, turn to 202.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "135",
+        "edge_text": "If you feel that you stand a better chance of reaching the capital via the river then turn to 135.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "329",
+        "edge_text": "Or if you are brave enough to risk the unknown perils of the Graveyard of the Ancients, turn to 329.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"202\", \"edge_text\": \"If you will try your luck by the highway, turn to 202.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"135\", \"edge_text\": \"If you feel that you stand a better chance of reaching the capital via the river then turn to 135.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"neutral\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"329\", \"edge_text\": \"Or if you are brave enough to risk the unknown perils of the Graveyard of the Ancients, turn to 329.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4369,
+      "completion_tokens": 251,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "153",
+  "elapsed_s": 0.41,
+  "text_chars": 1436
+}

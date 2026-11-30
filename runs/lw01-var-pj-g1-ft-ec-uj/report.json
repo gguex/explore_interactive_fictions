@@ -1,0 +1,35 @@
+{
+  "sessions": [
+    {
+      "started": "2026-11-30T16:57:00+00:00",
+      "finished": "2026-11-30T16:57:19+00:00",
+      "engine": "vllm",
+      "host": "dnagpu010",
+      "platform": "Linux-5.14.0-570.132.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.14",
+      "already_answered": 0,
+      "answered": 50,
+      "errors": 0,
+      "elapsed_s": 18.8,
+      "model": "Qwen/Qwen3.6-27B",
+      "model_path": "/work/FAC/Lettres/SLI/gguex/default/models/Qwen/Qwen3.6-27B",
+      "vllm_version": "0.33.0",
+      "gpus": 1,
+      "plain_start": false,
+      "model_config_sha256": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c",
+      "model_weights_bytes": 55563006400,
+      "gpu_name": "NVIDIA H100"
+    }
+  ],
+  "run_id": "lw01-var-pj-g1-ft-ec-uj",
+  "executor_version": "1",
+  "files": {
+    "instruction.json": "b069c830b43c46cfe11dcbcc1933c4bbac8242a3ee64f2c40d3b8da7ae09db89",
+    "answer_schema.json": "50ea629d9d7bf77baf9eb0a422b604a3d4b6368559c3bc269256ac4cbe746ecc",
+    "model_settings.json": "a14954c93a169f3d1a32f4b081c4156bd04d166fc81fdc1ed8c9e16fb6d543cf",
+    "selection.json": "e038f9683cebe5e0b411e0804921f012fff99f2b381f9347c77184afd6cef621",
+    "units-9eb33658800ad56e.jsonl": "9eb33658800ad56ee6a3975d0e2523643473bb4084785a79847230a523c09a67"
+  },
+  "n_selected": 50,
+  "n_answered": 50
+}

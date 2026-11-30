@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "138",
+        "edge_text": "If you decide to fight them, turn to 138.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "281",
+        "edge_text": "If you decide to run deeper into the forest without delay, turn to 281.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"138\", \"edge_text\": \"If you decide to fight them, turn to 138.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"281\", \"edge_text\": \"If you decide to run deeper into the forest without delay, turn to 281.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4129,
+      "completion_tokens": 157,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "74",
+  "elapsed_s": 0.41,
+  "text_chars": 355
+}

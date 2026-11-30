@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "156",
+        "edge_text": "If you win, turn to 156.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory and the only outcome described is victory leading to 156. Defeat implies death/end of game but is not an explicit choice tag."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"156\", \"edge_text\": \"If you win, turn to 156.\", \"transition_type\": \"forced\", \"realisation_value\": null, \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"Combat is mandatory and the only outcome described is victory leading to 156. Defeat implies death/end of game but is not an explicit choice tag.\"}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4237,
+      "completion_tokens": 102,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "260",
+  "elapsed_s": 0.41,
+  "text_chars": 488
+}

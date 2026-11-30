@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "189",
+        "edge_text": "If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is below 5",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "189",
+        "edge_text": "If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. Your horse gives one last despairing scream as its muzzle disappears into the bubbling mud. If you scored above 7, you drag yourself onto firm ground and turn to 189.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the first choice failed"
+      },
+      {
+        "target_id": "312",
+        "edge_text": "If not, then this is your last chance! If you pick any number except a 9, the exact same text as before",
+        "transition_type": "stochastic",
+        "realisation_value": "If not, then this is your last chance! If you pick any number except a 9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the first choice failed. Contain an implicit dead end (death)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"189\", \"edge_text\": \"If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189.\", \"transition_type\": \"stochastic\", \"realisation_value\": \"If it is below 5\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"189\", \"edge_text\": \"If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. Your horse gives one last despairing scream as its muzzle disappears into the bubbling mud. If you scored above 7, you drag yourself onto firm ground and turn to 189.\", \"transition_type\": \"stochastic\", \"realisation_value\": \"If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"This choice is only possible if the first choice failed\"}, {\"target_id\": \"312\", \"edge_text\": \"If not, then this is your last chance! If you pick any number except a 9, the exact same text as before\", \"transition_type\": \"stochastic\", \"realisation_value\": \"If not, then this is your last chance! If you pick any number except a 9\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"This choice is only possible if the first choice failed. Contain an implicit dead end (death)\"}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4258,
+      "completion_tokens": 401,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "21",
+  "elapsed_s": 0.34,
+  "text_chars": 894
+}

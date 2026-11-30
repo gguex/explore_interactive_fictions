@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "156",
+        "edge_text": "If you win, turn to 156.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat with a penalty (-4 COMBAT SKILL)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"156\", \"edge_text\": \"If you win, turn to 156.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you win\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"Combat with a penalty (-4 COMBAT SKILL)\"}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4178,
+      "completion_tokens": 84,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "260",
+  "elapsed_s": 0.34,
+  "text_chars": 488
+}

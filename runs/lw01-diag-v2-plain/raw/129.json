@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "3",
+        "edge_text": "If you wish to continue following the officer, turn to 3.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "144",
+        "edge_text": "If you feel that you stand a better chance of making your way to the King’s citadel on your own, turn to 144.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"3\", \"edge_text\": \"If you wish to continue following the officer, turn to 3.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"neutral\", \"warnings\": null}, {\"target_id\": \"144\", \"edge_text\": \"If you feel that you stand a better chance of making your way to the King’s citadel on your own, turn to 144.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"tactical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4178,
+      "completion_tokens": 167,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "129",
+  "elapsed_s": 0.34,
+  "text_chars": 619
+}

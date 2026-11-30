@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "278",
+        "edge_text": "If you kill them all in battle, turn to 278.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is the only path provided; treated as forced per single-choice rule, though it implies a conditional success (winning combat)."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"278\", \"edge_text\": \"If you kill them all in battle, turn to 278.\", \"transition_type\": \"forced\", \"realisation_value\": null, \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"Combat outcome is the only path provided; treated as forced per single-choice rule, though it implies a conditional success (winning combat).\"}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4152,
+      "completion_tokens": 101,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "253",
+  "elapsed_s": 0.41,
+  "text_chars": 303
+}

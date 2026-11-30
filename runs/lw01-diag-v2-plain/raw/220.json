@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "24",
+        "edge_text": "If you win, turn to 24.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "234",
+        "edge_text": "If you wish to evade combat at any time during the fight, you can jump from the speeding caravan by turning to 234.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"24\", \"edge_text\": \"If you win, turn to 24.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you win\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"234\", \"edge_text\": \"If you wish to evade combat at any time during the fight, you can jump from the speeding caravan by turning to 234.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4116,
+      "completion_tokens": 158,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "220",
+  "elapsed_s": 0.34,
+  "text_chars": 277
+}

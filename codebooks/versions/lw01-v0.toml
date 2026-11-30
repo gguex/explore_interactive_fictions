@@ -7,6 +7,7 @@
 [project]
 title = "Lone Wolf 1: transitions between paragraphs"
 unit = "paragraph"
+examples_in = "turns"  # as this version was run: the examples as earlier turns of the conversation
 language = "en"
 context = "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them."
 unit_definition = "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags."

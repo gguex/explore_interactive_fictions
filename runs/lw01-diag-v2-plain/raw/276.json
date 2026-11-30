@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "213",
+        "edge_text": "Lose 1 ENDURANCE point and turn to 213.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 1 ENDURANCE point during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"213\", \"edge_text\": \"Lose 1 ENDURANCE point and turn to 213.\", \"transition_type\": \"forced\", \"realisation_value\": null, \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": \"Loss of 1 ENDURANCE point during the transition\"}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4100,
+      "completion_tokens": 86,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "276",
+  "elapsed_s": 0.34,
+  "text_chars": 276
+}

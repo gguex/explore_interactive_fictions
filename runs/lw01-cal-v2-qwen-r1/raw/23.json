@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "326",
+        "edge_text": "If you have a Golden Key and wish to use it, turn to 326.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Golden Key",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "151",
+        "edge_text": "If you have the Kai Discipline of Mind Over Matter, turn to 151.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "337",
+        "edge_text": "If you wish to remove the pin, turn to 337.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"326\", \"edge_text\": \"If you have a Golden Key and wish to use it, turn to 326.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you have a Golden Key\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"151\", \"edge_text\": \"If you have the Kai Discipline of Mind Over Matter, turn to 151.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you have the Kai Discipline of Mind Over Matter\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"337\", \"edge_text\": \"If you wish to remove the pin, turn to 337.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"neutral\", \"semantic_morality\": \"neutral\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4217,
+      "completion_tokens": 239,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "23",
+  "elapsed_s": 0.41,
+  "text_chars": 711
+}

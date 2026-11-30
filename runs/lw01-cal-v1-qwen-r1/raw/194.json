@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "208",
+        "edge_text": "If you wish to fight the Giaks, turn to 208.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "148",
+        "edge_text": "If you wish to run to the farmhouse, turn to 148.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"208\", \"edge_text\": \"If you wish to fight the Giaks, turn to 208.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"reckless\", \"semantic_morality\": \"noble\", \"semantic_action\": \"physical\", \"warnings\": null}, {\"target_id\": \"148\", \"edge_text\": \"If you wish to run to the farmhouse, turn to 148.\", \"transition_type\": \"explicit_choice\", \"realisation_value\": null, \"semantic_risk\": \"cautious\", \"semantic_morality\": \"selfish\", \"semantic_action\": \"physical\", \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4208,
+      "completion_tokens": 158,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "194",
+  "elapsed_s": 0.41,
+  "text_chars": 481
+}

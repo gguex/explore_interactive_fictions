@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "297",
+        "edge_text": "If you have the Kai Discipline of Hunting, turn to 297.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "336",
+        "edge_text": "If you do not, you must attack the Giaks now in order to save the ranger’s life. Turn to 336.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\"edges\": [{\"target_id\": \"297\", \"edge_text\": \"If you have the Kai Discipline of Hunting, turn to 297.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you have the Kai Discipline of Hunting\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}, {\"target_id\": \"336\", \"edge_text\": \"If you do not, you must attack the Giaks now in order to save the ranger’s life. Turn to 336.\", \"transition_type\": \"conditional\", \"realisation_value\": \"If you do not\", \"semantic_risk\": null, \"semantic_morality\": null, \"semantic_action\": null, \"warnings\": null}]}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4184,
+      "completion_tokens": 169,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "128",
+  "elapsed_s": 0.41,
+  "text_chars": 595
+}
