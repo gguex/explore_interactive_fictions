@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "13",
+        "edge_text": "You may now continue on your journey by turning to 13.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Requires eating a Meal before proceeding"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"13\",\n      \"edge_text\": \"You may now continue on your journey by turning to 13.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Requires eating a Meal before proceeding\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4676,
+      "completion_tokens": 108,
+      "elapsed_s": 0.21,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-300",
+  "elapsed_s": 0.21,
+  "text_chars": 352
+}

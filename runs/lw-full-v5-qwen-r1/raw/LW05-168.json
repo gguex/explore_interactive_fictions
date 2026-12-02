@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "101",
+        "edge_text": "If you win the combat and the fight lasts 3 rounds or less, turn to 101.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat and the fight lasts 3 rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "46",
+        "edge_text": "If you win and the fight lasts longer than 3 rounds, turn to 46.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win and the fight lasts longer than 3 rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"101\",\n      \"edge_text\": \"If you win the combat and the fight lasts 3 rounds or less, turn to 101.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat and the fight lasts 3 rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"46\",\n      \"edge_text\": \"If you win and the fight lasts longer than 3 rounds, turn to 46.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win and the fight lasts longer than 3 rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4776,
+      "completion_tokens": 247,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-168",
+  "elapsed_s": 0.28,
+  "text_chars": 706
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "346",
+        "edge_text": "If you have a ticket for the journey to Port Bax, turn to 346.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a ticket for the journey to Port Bax",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "156",
+        "edge_text": "If you do not have a ticket, turn to 156.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have a ticket",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"346\",\n      \"edge_text\": \"If you have a ticket for the journey to Port Bax, turn to 346.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a ticket for the journey to Port Bax\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"156\",\n      \"edge_text\": \"If you do not have a ticket, turn to 156.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have a ticket\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4697,
+      "completion_tokens": 217,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-39",
+  "elapsed_s": 0.27,
+  "text_chars": 380
+}

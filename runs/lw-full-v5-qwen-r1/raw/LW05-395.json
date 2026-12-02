@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "233",
+        "edge_text": "If you possess a Prism, turn to 233.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Prism",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "245",
+        "edge_text": "If you possess a Blue Stone Triangle, turn to 245.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Blue Stone Triangle",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "298",
+        "edge_text": "If you have neither of these items, turn to 298.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have neither of these items",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"233\",\n      \"edge_text\": \"If you possess a Prism, turn to 233.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Prism\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"245\",\n      \"edge_text\": \"If you possess a Blue Stone Triangle, turn to 245.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Blue Stone Triangle\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"298\",\n      \"edge_text\": \"If you have neither of these items, turn to 298.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have neither of these items\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4956,
+      "completion_tokens": 300,
+      "elapsed_s": 1.15,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-395",
+  "elapsed_s": 1.15,
+  "text_chars": 1583
+}

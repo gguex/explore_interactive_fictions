@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "274",
+        "edge_text": "If you wish to search the altar and alcove of this temple, turn to 274.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "306",
+        "edge_text": "If you wish to leave, you may exit via the northern archway. Turn to 306.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"274\",\n      \"edge_text\": \"If you wish to search the altar and alcove of this temple, turn to 274.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"306\",\n      \"edge_text\": \"If you wish to leave, you may exit via the northern archway. Turn to 306.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4745,
+      "completion_tokens": 217,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-120",
+  "elapsed_s": 0.24,
+  "text_chars": 614
+}

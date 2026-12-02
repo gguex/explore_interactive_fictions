@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "249",
+        "edge_text": "If you can pay the tax, do so and the coach will be allowed to go on its way. Turn to 249.",
+        "transition_type": "conditional",
+        "realisation_value": "If you can pay the tax",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "50",
+        "edge_text": "If you have no money, turn to 50.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have no money",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"249\",\n      \"edge_text\": \"If you can pay the tax, do so and the coach will be allowed to go on its way. Turn to 249.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you can pay the tax\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"50\",\n      \"edge_text\": \"If you have no money, turn to 50.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have no money\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4716,
+      "completion_tokens": 213,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-339",
+  "elapsed_s": 0.31,
+  "text_chars": 480
+}

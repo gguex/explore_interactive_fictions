@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "262",
+        "edge_text": "If you have 10 Gold Crowns and wish to pay him, turn to 262.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": "Costs 10 Gold Crowns during the transition"
+      },
+      {
+        "target_id": "247",
+        "edge_text": "If you do not have enough Gold Crowns or do not wish to pay him, turn to 247.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"262\",\n      \"edge_text\": \"If you have 10 Gold Crowns and wish to pay him, turn to 262.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": \"Costs 10 Gold Crowns during the transition\"\n    },\n    {\n      \"target_id\": \"247\",\n      \"edge_text\": \"If you do not have enough Gold Crowns or do not wish to pay him, turn to 247.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5577,
+      "completion_tokens": 229,
+      "elapsed_s": 0.33,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-12",
+  "elapsed_s": 0.33,
+  "text_chars": 428
+}

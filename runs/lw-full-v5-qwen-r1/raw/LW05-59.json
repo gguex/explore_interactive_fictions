@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "4",
+        "edge_text": "If you wish to pick up the sword, turn to 4.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "91",
+        "edge_text": "If you wish to ignore the sword and attack the second guard with your bare hands, turn to 91.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"4\",\n      \"edge_text\": \"If you wish to pick up the sword, turn to 4.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"91\",\n      \"edge_text\": \"If you wish to ignore the sword and attack the second guard with your bare hands, turn to 91.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4676,
+      "completion_tokens": 208,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-59",
+  "elapsed_s": 0.32,
+  "text_chars": 331
+}

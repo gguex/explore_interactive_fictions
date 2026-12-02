@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "241",
+        "edge_text": "If you wish to attack the Ice Barbarian scout before he fully regains his senses, turn to 241.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "262",
+        "edge_text": "If you wish to grab the child as a hostage and try to escape, turn to 262.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"241\",\n      \"edge_text\": \"If you wish to attack the Ice Barbarian scout before he fully regains his senses, turn to 241.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"262\",\n      \"edge_text\": \"If you wish to grab the child as a hostage and try to escape, turn to 262.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4686,
+      "completion_tokens": 223,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-271",
+  "elapsed_s": 0.25,
+  "text_chars": 540
+}

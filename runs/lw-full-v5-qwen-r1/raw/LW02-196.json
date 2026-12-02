@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "79",
+        "edge_text": "If you have the Kai Discipline of Sixth Sense, turn to 79.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "123",
+        "edge_text": "If you do not possess this skill, turn to 123.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"79\",\n      \"edge_text\": \"If you have the Kai Discipline of Sixth Sense, turn to 79.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"123\",\n      \"edge_text\": \"If you do not possess this skill, turn to 123.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4925,
+      "completion_tokens": 209,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-196",
+  "elapsed_s": 0.3,
+  "text_chars": 1454
+}

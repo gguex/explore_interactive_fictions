@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "93",
+        "edge_text": "If you wish to give any of your gold to these beggars, turn to 93.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "noble",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "137",
+        "edge_text": "If you wish to push them aside and continue on your way, turn to 137.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"93\",\n      \"edge_text\": \"If you wish to give any of your gold to these beggars, turn to 93.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"137\",\n      \"edge_text\": \"If you wish to push them aside and continue on your way, turn to 137.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4719,
+      "completion_tokens": 212,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-230",
+  "elapsed_s": 0.3,
+  "text_chars": 512
+}

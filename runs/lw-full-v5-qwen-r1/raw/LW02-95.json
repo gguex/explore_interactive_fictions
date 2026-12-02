@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "239",
+        "edge_text": "If you have the Kai Discipline of Healing, a healing potion, or some Laumspur and you want to try to save the man’s life, turn to 239.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Healing, a healing potion, or some Laumspur and you want to try to save the man’s life",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "28",
+        "edge_text": "If you wish to attack the Szalls, turn to 28.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"239\",\n      \"edge_text\": \"If you have the Kai Discipline of Healing, a healing potion, or some Laumspur and you want to try to save the man’s life, turn to 239.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Healing, a healing potion, or some Laumspur and you want to try to save the man’s life\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"28\",\n      \"edge_text\": \"If you wish to attack the Szalls, turn to 28.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4740,
+      "completion_tokens": 248,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-95",
+  "elapsed_s": 0.27,
+  "text_chars": 600
+}

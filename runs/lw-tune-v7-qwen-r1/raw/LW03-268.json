@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "177",
+        "edge_text": "If you have ever visited the Graveyard of the Ancients, turn to 177.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have ever visited the Graveyard of the Ancients",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "10",
+        "edge_text": "If you have not, you quickly replace stopper of the Vial. The vapour is making you nauseous, and you decide against keeping this suspicious fluid. Return to 10 and choose your next course of action.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"177\",\n      \"edge_text\": \"If you have ever visited the Graveyard of the Ancients, turn to 177.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have ever visited the Graveyard of the Ancients\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"10\",\n      \"edge_text\": \"If you have not, you quickly replace stopper of the Vial. The vapour is making you nauseous, and you decide against keeping this suspicious fluid. Return to 10 and choose your next course of action.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have not\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4897,
+      "completion_tokens": 244,
+      "elapsed_s": 0.36,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-268",
+  "elapsed_s": 0.36,
+  "text_chars": 468
+}

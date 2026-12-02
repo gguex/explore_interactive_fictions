@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "74",
+        "edge_text": "If you wish to set up camp at the edge of the forest, turn to 74.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "139",
+        "edge_text": "If you wish to send some men into the valley to scout for bandits, turn to 139.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "251",
+        "edge_text": "If you decide to go without food and sleep and press on to Ruanon as quickly as possible, turn to 251.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"74\",\n      \"edge_text\": \"If you wish to set up camp at the edge of the forest, turn to 74.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"139\",\n      \"edge_text\": \"If you wish to send some men into the valley to scout for bandits, turn to 139.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"251\",\n      \"edge_text\": \"If you decide to go without food and sleep and press on to Ruanon as quickly as possible, turn to 251.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4742,
+      "completion_tokens": 324,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-33",
+  "elapsed_s": 0.24,
+  "text_chars": 592
+}

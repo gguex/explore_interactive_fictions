@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "246",
+        "edge_text": "If you wish to leave the tower by a door in the north wall, turn to 246.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "231",
+        "edge_text": "If you wish to prepare yourself for combat and wait for the Drakkarim to appear, turn to 231.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"246\",\n      \"edge_text\": \"If you wish to leave the tower by a door in the north wall, turn to 246.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"231\",\n      \"edge_text\": \"If you wish to prepare yourself for combat and wait for the Drakkarim to appear, turn to 231.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4816,
+      "completion_tokens": 223,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-310",
+  "elapsed_s": 0.28,
+  "text_chars": 878
+}

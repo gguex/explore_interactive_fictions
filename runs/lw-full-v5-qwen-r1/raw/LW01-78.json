@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "132",
+        "edge_text": "If you decide to inform him that you are a Kai Lord with an urgent message for the King, turn to 132.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "12",
+        "edge_text": "If you decide to offer him Gold Crowns for safe passage to the capital, turn to 12.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "220",
+        "edge_text": "If you decide to attack the guard with your weapon, turn to 220.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"132\",\n      \"edge_text\": \"If you decide to inform him that you are a Kai Lord with an urgent message for the King, turn to 132.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"12\",\n      \"edge_text\": \"If you decide to offer him Gold Crowns for safe passage to the capital, turn to 12.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"220\",\n      \"edge_text\": \"If you decide to attack the guard with your weapon, turn to 220.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4741,
+      "completion_tokens": 324,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-78",
+  "elapsed_s": 0.26,
+  "text_chars": 611
+}

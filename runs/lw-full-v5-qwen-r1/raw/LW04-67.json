@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "292",
+        "edge_text": "If you possess the Sommerswerd, turn to 292.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Sommerswerd",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "242",
+        "edge_text": "If your total is now 0–4, turn to 242.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines."
+      },
+      {
+        "target_id": "263",
+        "edge_text": "If it is 5–8, turn to 263.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 5–8",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines."
+      },
+      {
+        "target_id": "278",
+        "edge_text": "If it is 9–11, turn to 278.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 9–11",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"292\",\n      \"edge_text\": \"If you possess the Sommerswerd, turn to 292.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Sommerswerd\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"242\",\n      \"edge_text\": \"If your total is now 0–4, turn to 242.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–4\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines.\"\n    },\n    {\n      \"target_id\": \"263\",\n      \"edge_text\": \"If it is 5–8, turn to 263.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 5–8\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines.\"\n    },\n    {\n      \"target_id\": \"278\",\n      \"edge_text\": \"If it is 9–11, turn to 278.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 9–11\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the player does not possess the Sommerswerd. Includes a modifier based on Kai Disciplines.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4941,
+      "completion_tokens": 490,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-67",
+  "elapsed_s": 0.3,
+  "text_chars": 1363
+}

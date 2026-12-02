@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "174",
+        "edge_text": "If you decide to paddle downstream as fast as you can, turn to 174.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "116",
+        "edge_text": "If you decide to head for the cover of the trees on the opposite bank, turn to 116.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"174\",\n      \"edge_text\": \"If you decide to paddle downstream as fast as you can, turn to 174.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"116\",\n      \"edge_text\": \"If you decide to head for the cover of the trees on the opposite bank, turn to 116.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4706,
+      "completion_tokens": 213,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-41",
+  "elapsed_s": 0.31,
+  "text_chars": 448
+}

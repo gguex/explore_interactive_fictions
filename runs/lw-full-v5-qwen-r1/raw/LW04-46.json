@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "281",
+        "edge_text": "If you win this combat, turn to 281.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is not a choice; the only path forward is winning. Losing implies death/end of game, which is not an explicit edge."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"281\",\n      \"edge_text\": \"If you win this combat, turn to 281.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is not a choice; the only path forward is winning. Losing implies death/end of game, which is not an explicit edge.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4736,
+      "completion_tokens": 129,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-46",
+  "elapsed_s": 0.3,
+  "text_chars": 570
+}

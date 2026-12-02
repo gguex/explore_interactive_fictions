@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "72",
+        "edge_text": "If you wish to buy some ale, pay the innkeeper 1 Gold Crown and turn to 72.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "56",
+        "edge_text": "If you wish to stay here for the night, pay the man 2 Gold Crowns and turn to 56.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "226",
+        "edge_text": "If you want neither, but merely wish to ask him a little bit about Ragadorn, turn to 226.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"72\",\n      \"edge_text\": \"If you wish to buy some ale, pay the innkeeper 1 Gold Crown and turn to 72.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"56\",\n      \"edge_text\": \"If you wish to stay here for the night, pay the man 2 Gold Crowns and turn to 56.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"226\",\n      \"edge_text\": \"If you want neither, but merely wish to ask him a little bit about Ragadorn, turn to 226.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4730,
+      "completion_tokens": 323,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-342",
+  "elapsed_s": 0.31,
+  "text_chars": 501
+}

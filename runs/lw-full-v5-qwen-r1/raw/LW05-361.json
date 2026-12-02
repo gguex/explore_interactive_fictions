@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "288",
+        "edge_text": "If you win and the fight lasts 3 rounds of combat or less, turn to 288.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win and the fight lasts 3 rounds of combat or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed and victory"
+      },
+      {
+        "target_id": "382",
+        "edge_text": "If the fight continues to a fourth round of combat, do not resolve it. Instead, turn immediately to 382.",
+        "transition_type": "conditional",
+        "realisation_value": "If the fight continues to a fourth round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"288\",\n      \"edge_text\": \"If you win and the fight lasts 3 rounds of combat or less, turn to 288.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win and the fight lasts 3 rounds of combat or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed and victory\"\n    },\n    {\n      \"target_id\": \"382\",\n      \"edge_text\": \"If the fight continues to a fourth round of combat, do not resolve it. Instead, turn immediately to 382.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the fight continues to a fourth round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4758,
+      "completion_tokens": 255,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-361",
+  "elapsed_s": 0.25,
+  "text_chars": 624
+}

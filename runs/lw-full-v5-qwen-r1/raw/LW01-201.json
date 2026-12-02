@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "238",
+        "edge_text": "If you wish to turn south along the new path, turn to 238.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "15",
+        "edge_text": "But if you wish to head east, turn to 15.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "130",
+        "edge_text": "Or if you wish to go west, turn to 130.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"238\",\n      \"edge_text\": \"If you wish to turn south along the new path, turn to 238.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"15\",\n      \"edge_text\": \"But if you wish to head east, turn to 15.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"130\",\n      \"edge_text\": \"Or if you wish to go west, turn to 130.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4680,
+      "completion_tokens": 296,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-201",
+  "elapsed_s": 0.23,
+  "text_chars": 318
+}

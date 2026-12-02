@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "272",
+        "edge_text": "Avoid the gallowbrush and turn to 272.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"272\",\n      \"edge_text\": \"Avoid the gallowbrush and turn to 272.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4604,
+      "completion_tokens": 101,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "69",
+  "elapsed_s": 0.41,
+  "text_chars": 93
+}

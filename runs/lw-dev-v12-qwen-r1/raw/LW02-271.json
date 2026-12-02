@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "151",
+        "edge_text": "If you have the Kai Discipline of Camouflage, turn to 151.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "157",
+        "edge_text": "If you wish to attack him, turn to 157.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": "Implicitly only available if you do not have the Kai Discipline of Camouflage"
+      },
+      {
+        "target_id": "65",
+        "edge_text": "If you wish to evade him by running from the tower, turn to 65.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": "Implicitly only available if you do not have the Kai Discipline of Camouflage"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"151\",\n      \"edge_text\": \"If you have the Kai Discipline of Camouflage, turn to 151.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Camouflage\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"157\",\n      \"edge_text\": \"If you wish to attack him, turn to 157.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": \"Implicitly only available if you do not have the Kai Discipline of Camouflage\"\n    },\n    {\n      \"target_id\": \"65\",\n      \"edge_text\": \"If you wish to evade him by running from the tower, turn to 65.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": \"Implicitly only available if you do not have the Kai Discipline of Camouflage\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5786,
+      "completion_tokens": 338,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-271",
+  "elapsed_s": 0.28,
+  "text_chars": 490
+}

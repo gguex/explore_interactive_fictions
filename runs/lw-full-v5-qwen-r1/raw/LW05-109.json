@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "32",
+        "edge_text": "If you wish to enter the hall, turn to 32.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "169",
+        "edge_text": "If you wish to turn right and head for the archway, turn to 169.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "129",
+        "edge_text": "If you decide to double back to the harbour, turn to 129.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"32\",\n      \"edge_text\": \"If you wish to enter the hall, turn to 32.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"169\",\n      \"edge_text\": \"If you wish to turn right and head for the archway, turn to 169.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"129\",\n      \"edge_text\": \"If you decide to double back to the harbour, turn to 129.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4721,
+      "completion_tokens": 300,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-109",
+  "elapsed_s": 0.26,
+  "text_chars": 516
+}

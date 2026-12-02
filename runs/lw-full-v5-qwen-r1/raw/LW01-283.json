@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "123",
+        "edge_text": "If you win, turn to 123.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome determines progression, but there is only one outgoing choice tag, so it is classified as forced per critical rule."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"123\",\n      \"edge_text\": \"If you win, turn to 123.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome determines progression, but there is only one outgoing choice tag, so it is classified as forced per critical rule.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4772,
+      "completion_tokens": 123,
+      "elapsed_s": 0.21,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-283",
+  "elapsed_s": 0.21,
+  "text_chars": 709
+}

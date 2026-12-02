@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "211",
+        "edge_text": "You can continue to investigate the tunnel by turning to 211.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "106",
+        "edge_text": "Or you may leave and descend the hill by turning to 106.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"211\",\n      \"edge_text\": \"You can continue to investigate the tunnel by turning to 211.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"106\",\n      \"edge_text\": \"Or you may leave and descend the hill by turning to 106.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4622,
+      "completion_tokens": 203,
+      "elapsed_s": 0.4,
+      "error": null
+    }
+  ],
+  "unit_id": "124",
+  "elapsed_s": 0.4,
+  "text_chars": 280
+}

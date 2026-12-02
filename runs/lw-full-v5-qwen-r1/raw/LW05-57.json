@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "2",
+        "edge_text": "If you win the combat, turn to 2.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('You cannot evade combat and must fight it to the death'). The choice tag represents the only possible outcome of this forced combat."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"2\",\n      \"edge_text\": \"If you win the combat, turn to 2.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('You cannot evade combat and must fight it to the death'). The choice tag represents the only possible outcome of this forced combat.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4840,
+      "completion_tokens": 126,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-57",
+  "elapsed_s": 0.32,
+  "text_chars": 1035
+}

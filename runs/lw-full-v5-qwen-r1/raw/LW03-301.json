@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "122",
+        "edge_text": "If you have the Kai Discipline of Camouflage, turn to 122.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "228",
+        "edge_text": "If you have the Kai Discipline of Mind Over Matter, turn to 228.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "347",
+        "edge_text": "If you have the Kai Discipline of Hunting, turn to 347.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "179",
+        "edge_text": "If you do not possess any of the above Kai Disciplines, turn to 179.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess any of the above Kai Disciplines",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"122\",\n      \"edge_text\": \"If you have the Kai Discipline of Camouflage, turn to 122.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Camouflage\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"228\",\n      \"edge_text\": \"If you have the Kai Discipline of Mind Over Matter, turn to 228.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"347\",\n      \"edge_text\": \"If you have the Kai Discipline of Hunting, turn to 347.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Hunting\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"179\",\n      \"edge_text\": \"If you do not possess any of the above Kai Disciplines, turn to 179.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess any of the above Kai Disciplines\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4854,
+      "completion_tokens": 423,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-301",
+  "elapsed_s": 0.28,
+  "text_chars": 1053
+}

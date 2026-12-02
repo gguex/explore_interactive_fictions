@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "117",
+        "edge_text": "If you wish to get down from the tree and flag it down, turn to 117.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "89",
+        "edge_text": "If you wish to try to jump onto it as it passes beneath your branch, turn to 89.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"117\",\n      \"edge_text\": \"If you wish to get down from the tree and flag it down, turn to 117.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"89\",\n      \"edge_text\": \"If you wish to try to jump onto it as it passes beneath your branch, turn to 89.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4750,
+      "completion_tokens": 216,
+      "elapsed_s": 0.35,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-312",
+  "elapsed_s": 0.35,
+  "text_chars": 409
+}

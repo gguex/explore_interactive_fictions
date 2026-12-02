@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "399",
+        "edge_text": "If you have ever been given a Crystal Star Pendant, turn to 399.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have ever been given a Crystal Star Pendant",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "294",
+        "edge_text": "If you do not have this Special Item, turn to 294.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this Special Item",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"399\",\n      \"edge_text\": \"If you have ever been given a Crystal Star Pendant, turn to 399.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have ever been given a Crystal Star Pendant\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"294\",\n      \"edge_text\": \"If you do not have this Special Item, turn to 294.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this Special Item\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4734,
+      "completion_tokens": 215,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-288",
+  "elapsed_s": 0.28,
+  "text_chars": 559
+}

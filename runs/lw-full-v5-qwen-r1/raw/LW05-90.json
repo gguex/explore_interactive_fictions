@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "6",
+        "edge_text": "If you have the Kai Discipline of Healing, turn to 6.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Healing",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "41",
+        "edge_text": "If you wish to swallow some of the purple oil, turn to 41.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "103",
+        "edge_text": "If you wish to rub some into your skin, turn to 103.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "71",
+        "edge_text": "If you decide to ignore the oil, turn to 71.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"6\",\n      \"edge_text\": \"If you have the Kai Discipline of Healing, turn to 6.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Healing\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"41\",\n      \"edge_text\": \"If you wish to swallow some of the purple oil, turn to 41.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"103\",\n      \"edge_text\": \"If you wish to rub some into your skin, turn to 103.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"71\",\n      \"edge_text\": \"If you decide to ignore the oil, turn to 71.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4951,
+      "completion_tokens": 394,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-90",
+  "elapsed_s": 0.26,
+  "text_chars": 1497
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "296",
+        "edge_text": "If you wish to draw your weapon and attack Barraka, turn to 296.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "119",
+        "edge_text": "If you wish to distract his attention from the altar without attacking him, turn to 119.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"296\",\n      \"edge_text\": \"If you wish to draw your weapon and attack Barraka, turn to 296.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"119\",\n      \"edge_text\": \"If you wish to distract his attention from the altar without attacking him, turn to 119.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5895,
+      "completion_tokens": 213,
+      "elapsed_s": 0.33,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-215",
+  "elapsed_s": 0.33,
+  "text_chars": 1017
+}

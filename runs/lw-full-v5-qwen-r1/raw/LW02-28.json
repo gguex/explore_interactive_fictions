@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "106",
+        "edge_text": "If you wish carefully to remove the spear from his chest, turn to 106.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "noble",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "320",
+        "edge_text": "If you would rather search his pack for useful items, turn to 320.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "selfish",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"106\",\n      \"edge_text\": \"If you wish carefully to remove the spear from his chest, turn to 106.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"320\",\n      \"edge_text\": \"If you would rather search his pack for useful items, turn to 320.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4686,
+      "completion_tokens": 212,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-28",
+  "elapsed_s": 0.23,
+  "text_chars": 374
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "178",
+        "edge_text": "If you wish to help the ranger who is pinned to the floor, turn to 178.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "245",
+        "edge_text": "If you wish to help the ranger who is fighting at the bottom of the stairs, turn to 245.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"178\",\n      \"edge_text\": \"If you wish to help the ranger who is pinned to the floor, turn to 178.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"245\",\n      \"edge_text\": \"If you wish to help the ranger who is fighting at the bottom of the stairs, turn to 245.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4757,
+      "completion_tokens": 220,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-127",
+  "elapsed_s": 0.29,
+  "text_chars": 689
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "51",
+        "edge_text": "You can evade the combat at any stage by escaping through the trapdoor. Turn to 51.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "198",
+        "edge_text": "If you win the combat, turn to 198.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"51\",\n      \"edge_text\": \"You can evade the combat at any stage by escaping through the trapdoor. Turn to 51.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"198\",\n      \"edge_text\": \"If you win the combat, turn to 198.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4822,
+      "completion_tokens": 208,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-123",
+  "elapsed_s": 0.26,
+  "text_chars": 931
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "318",
+        "edge_text": "If you wish to question him about Tipasa the Wanderer, turn to 318.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "272",
+        "edge_text": "If you wish to leave his home and continue on your way to Ikaresh, turn to 272.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"318\",\n      \"edge_text\": \"If you wish to question him about Tipasa the Wanderer, turn to 318.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"272\",\n      \"edge_text\": \"If you wish to leave his home and continue on your way to Ikaresh, turn to 272.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4765,
+      "completion_tokens": 216,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-211",
+  "elapsed_s": 0.39,
+  "text_chars": 685
+}

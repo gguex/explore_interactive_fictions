@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "314",
+        "edge_text": "If you can pay for the room, turn to 314.",
+        "transition_type": "conditional",
+        "realisation_value": "If you can pay for the room",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "25",
+        "edge_text": "If you cannot, turn to 25.",
+        "transition_type": "conditional",
+        "realisation_value": "If you cannot",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"314\",\n      \"edge_text\": \"If you can pay for the room, turn to 314.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you can pay for the room\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"25\",\n      \"edge_text\": \"If you cannot, turn to 25.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you cannot\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4930,
+      "completion_tokens": 197,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-168",
+  "elapsed_s": 0.28,
+  "text_chars": 1384
+}

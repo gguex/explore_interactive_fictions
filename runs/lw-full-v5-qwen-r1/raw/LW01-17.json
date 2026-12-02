@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "53",
+        "edge_text": "If you pick 0, turn to 53.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you pick 0",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "274",
+        "edge_text": "If you pick 1–2, turn to 274.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you pick 1–2",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "316",
+        "edge_text": "If you pick 3–9, turn to 316.",
+        "transition_type": "stochastic",
+        "realisation_value": "If you pick 3–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"53\",\n      \"edge_text\": \"If you pick 0, turn to 53.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If you pick 0\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"274\",\n      \"edge_text\": \"If you pick 1–2, turn to 274.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If you pick 1–2\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"316\",\n      \"edge_text\": \"If you pick 3–9, turn to 316.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If you pick 3–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4751,
+      "completion_tokens": 301,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-17",
+  "elapsed_s": 0.31,
+  "text_chars": 548
+}

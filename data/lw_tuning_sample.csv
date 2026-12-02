@@ -1,0 +1,101 @@
+unit_id,book,group,kind,seed,chosen,reason
+LW01-1,1,discipline,tuning,20261201,named,"example of the instruction: a discipline and two paths, all neutral"
+LW01-2,1,random,tuning,20261201,named,example of the instruction: two random outcomes
+LW01-12,1,object or gold,tuning,20261201,named,agreement: two conditions on gold
+LW01-21,1,random,tuning,20261201,named,example of the instruction: three random outcomes
+LW01-23,1,discipline,tuning,20261201,named,"disagreement: the only choice without a condition (the pin), risk"
+LW01-68,1,two choices,tuning,20261201,named,"agreement: a mere choice of direction, all neutral"
+LW01-71,1,discipline,tuning,20261201,named,"disagreement: greed without a victim (the sarcophagus), morality"
+LW01-97,1,two choices,tuning,20261201,named,"example of the instruction: defending someone or fleeing (noble, selfish)"
+LW01-100,1,three or more choices,tuning,20261201,named,example of the instruction: three choices on the scale of risk
+LW01-124,1,two choices,tuning,20261201,named,"disagreement: going on or leaving, the danger is not in the paragraph, risk"
+LW01-129,1,two choices,tuning,20261201,named,disagreement on the action; annotation corrected on 2026-12-01 (morality)
+LW01-131,1,three or more choices,tuning,20261201,named,"disagreement: four choices, others in danger, risk"
+LW01-153,1,object or gold,tuning,20261201,named,"agreement: three choices, two of them reckless"
+LW01-194,1,two choices,tuning,20261201,named,"agreement: others in danger, fighting or running (noble, selfish)"
+LW01-220,1,combat,tuning,20261201,named,agreement: a combat with a dangerous way out
+LW01-260,1,single choice,tuning,20261201,named,"agreement: a single choice after a combat, forced"
+LW01-276,1,single choice,tuning,20261201,named,example of the instruction: a single choice
+LW01-299,1,two choices,tuning,20261201,named,annotation corrected on 2026-12-01 (action); a hazardous way or a safer one
+LW01-334,1,discipline,tuning,20261201,named,annotation corrected on 2026-12-01 (risk): the only choice without a condition
+LW01-339,1,combat,tuning,20261201,named,example of the instruction: a combat that can be evaded
+LW02-25,2,discipline,tuning,20261201,drawn,class: discipline
+LW02-26,2,two choices,tuning,20261201,drawn,class: two choices
+LW02-45,2,random,tuning,20261201,drawn,class: random
+LW02-47,2,object or gold,tuning,20261201,drawn,class: object or gold
+LW02-62,2,object or gold,tuning,20261201,drawn,class: object or gold
+LW02-70,2,object or gold,tuning,20261201,drawn,class: object or gold
+LW02-72,2,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW02-92,2,single choice,tuning,20261201,drawn,class: single choice
+LW02-105,2,random,tuning,20261201,drawn,class: random
+LW02-110,2,combat,tuning,20261201,drawn,class: combat
+LW02-146,2,single choice,tuning,20261201,drawn,class: single choice
+LW02-162,2,combat,tuning,20261201,drawn,class: combat
+LW02-218,2,combat,tuning,20261201,drawn,class: combat
+LW02-229,2,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW02-312,2,two choices,tuning,20261201,drawn,class: two choices
+LW02-323,2,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW02-327,2,two choices,tuning,20261201,drawn,class: two choices
+LW02-334,2,discipline,tuning,20261201,drawn,class: discipline
+LW02-337,2,discipline,tuning,20261201,drawn,class: discipline
+LW02-340,2,two choices,tuning,20261201,drawn,class: two choices
+LW03-38,3,single choice,tuning,20261201,drawn,class: single choice
+LW03-48,3,two choices,tuning,20261201,drawn,class: two choices
+LW03-104,3,object or gold,tuning,20261201,drawn,class: object or gold
+LW03-132,3,discipline,tuning,20261201,drawn,class: discipline
+LW03-138,3,combat,tuning,20261201,drawn,class: combat
+LW03-147,3,combat,tuning,20261201,drawn,class: combat
+LW03-152,3,random,tuning,20261201,drawn,class: random
+LW03-164,3,combat,tuning,20261201,drawn,class: combat
+LW03-184,3,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW03-187,3,discipline,tuning,20261201,drawn,class: discipline
+LW03-227,3,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW03-252,3,single choice,tuning,20261201,drawn,class: single choice
+LW03-264,3,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW03-268,3,object or gold,tuning,20261201,drawn,class: object or gold
+LW03-303,3,discipline,tuning,20261201,drawn,class: discipline
+LW03-305,3,two choices,tuning,20261201,drawn,class: two choices
+LW03-329,3,object or gold,tuning,20261201,drawn,class: object or gold
+LW03-335,3,two choices,tuning,20261201,drawn,class: two choices
+LW03-336,3,two choices,tuning,20261201,drawn,class: two choices
+LW03-346,3,random,tuning,20261201,drawn,class: random
+LW04-18,4,single choice,tuning,20261201,drawn,class: single choice
+LW04-29,4,object or gold,tuning,20261201,drawn,class: object or gold
+LW04-81,4,two choices,tuning,20261201,drawn,class: two choices
+LW04-96,4,random,tuning,20261201,drawn,class: random
+LW04-102,4,discipline,tuning,20261201,drawn,class: discipline
+LW04-104,4,two choices,tuning,20261201,drawn,class: two choices
+LW04-108,4,combat,tuning,20261201,drawn,class: combat
+LW04-113,4,object or gold,tuning,20261201,drawn,class: object or gold
+LW04-143,4,combat,tuning,20261201,drawn,class: combat
+LW04-167,4,single choice,tuning,20261201,drawn,class: single choice
+LW04-182,4,discipline,tuning,20261201,drawn,class: discipline
+LW04-210,4,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW04-215,4,two choices,tuning,20261201,drawn,class: two choices
+LW04-246,4,combat,tuning,20261201,drawn,class: combat
+LW04-276,4,two choices,tuning,20261201,drawn,class: two choices
+LW04-279,4,object or gold,tuning,20261201,drawn,class: object or gold
+LW04-289,4,discipline,tuning,20261201,drawn,class: discipline
+LW04-290,4,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW04-319,4,random,tuning,20261201,drawn,class: random
+LW04-330,4,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW05-34,5,two choices,tuning,20261201,drawn,class: two choices
+LW05-75,5,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW05-99,5,two choices,tuning,20261201,drawn,class: two choices
+LW05-114,5,single choice,tuning,20261201,drawn,class: single choice
+LW05-118,5,random,tuning,20261201,drawn,class: random
+LW05-121,5,combat,tuning,20261201,drawn,class: combat
+LW05-130,5,discipline,tuning,20261201,drawn,class: discipline
+LW05-140,5,two choices,tuning,20261201,drawn,class: two choices
+LW05-195,5,three or more choices,tuning,20261201,drawn,class: three or more choices
+LW05-212,5,object or gold,tuning,20261201,drawn,class: object or gold
+LW05-227,5,two choices,tuning,20261201,drawn,class: two choices
+LW05-234,5,discipline,tuning,20261201,drawn,class: discipline
+LW05-247,5,random,tuning,20261201,drawn,class: random
+LW05-256,5,object or gold,tuning,20261201,drawn,class: object or gold
+LW05-263,5,single choice,tuning,20261201,drawn,class: single choice
+LW05-312,5,discipline,tuning,20261201,drawn,class: discipline
+LW05-313,5,object or gold,tuning,20261201,drawn,class: object or gold
+LW05-334,5,combat,tuning,20261201,drawn,class: combat
+LW05-355,5,combat,tuning,20261201,drawn,class: combat
+LW05-358,5,three or more choices,tuning,20261201,drawn,class: three or more choices

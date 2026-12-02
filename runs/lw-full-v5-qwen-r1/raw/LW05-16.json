@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "51",
+        "edge_text": "If you wish to leave the cellar by the grille, turn to 51.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "123",
+        "edge_text": "If you decide to stay in the cellar, prepare for combat and turn to 123.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"51\",\n      \"edge_text\": \"If you wish to leave the cellar by the grille, turn to 51.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"123\",\n      \"edge_text\": \"If you decide to stay in the cellar, prepare for combat and turn to 123.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4756,
+      "completion_tokens": 211,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-16",
+  "elapsed_s": 0.32,
+  "text_chars": 682
+}

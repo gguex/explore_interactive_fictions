@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "149",
+        "edge_text": "If you wish to jump back into the palace gardens and try to enter the palace through the Zakhan’s trophy room, turn to 149.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "124",
+        "edge_text": "If you wish to launch a surprise attack on the seated guards, before they notice you are there, turn to 124.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"149\",\n      \"edge_text\": \"If you wish to jump back into the palace gardens and try to enter the palace through the Zakhan’s trophy room, turn to 149.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"124\",\n      \"edge_text\": \"If you wish to launch a surprise attack on the seated guards, before they notice you are there, turn to 124.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4806,
+      "completion_tokens": 232,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-66",
+  "elapsed_s": 0.32,
+  "text_chars": 944
+}

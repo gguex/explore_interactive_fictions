@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "58",
+        "edge_text": "If your total score is now 0–3, turn to 58.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 0–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "167",
+        "edge_text": "If your total score is now 4–6, turn to 167.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 4–6",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "329",
+        "edge_text": "If your total score is now 7–11, turn to 329.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 7–11",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"58\",\n      \"edge_text\": \"If your total score is now 0–3, turn to 58.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 0–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"167\",\n      \"edge_text\": \"If your total score is now 4–6, turn to 167.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 4–6\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"329\",\n      \"edge_text\": \"If your total score is now 7–11, turn to 329.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 7–11\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4742,
+      "completion_tokens": 325,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-12",
+  "elapsed_s": 0.23,
+  "text_chars": 566
+}

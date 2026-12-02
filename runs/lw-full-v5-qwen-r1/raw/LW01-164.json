@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "308",
+        "edge_text": "You now decide to investigate the stable by turning to 308.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"308\",\n      \"edge_text\": \"You now decide to investigate the stable by turning to 308.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4735,
+      "completion_tokens": 103,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-164",
+  "elapsed_s": 0.27,
+  "text_chars": 622
+}

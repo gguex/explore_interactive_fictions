@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "295",
+        "edge_text": "If you win the fight, turn to 295.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Mandatory combat with no option to flee or negotiate. Implicit death if the player loses."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"295\",\n      \"edge_text\": \"If you win the fight, turn to 295.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Mandatory combat with no option to flee or negotiate. Implicit death if the player loses.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4769,
+      "completion_tokens": 119,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-114",
+  "elapsed_s": 0.29,
+  "text_chars": 755
+}

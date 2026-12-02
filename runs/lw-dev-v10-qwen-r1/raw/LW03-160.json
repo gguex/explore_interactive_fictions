@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "204",
+        "edge_text": "If you have the Kai Discipline of Hunting, turn to 204.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "318",
+        "edge_text": "If you have the Kai Discipline of Animal Kinship, turn to 318.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "78",
+        "edge_text": "Otherwise, leave the tent and attack the Baknar by turning to 78.",
+        "transition_type": "conditional",
+        "realisation_value": "Otherwise",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is the default option if neither Kai Discipline is possessed. Although it involves attacking a dangerous creature, it is categorized as conditional because it is the fallback path defined by the absence of specific skills, not a free choice among equals."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"204\",\n      \"edge_text\": \"If you have the Kai Discipline of Hunting, turn to 204.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Hunting\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"318\",\n      \"edge_text\": \"If you have the Kai Discipline of Animal Kinship, turn to 318.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"78\",\n      \"edge_text\": \"Otherwise, leave the tent and attack the Baknar by turning to 78.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"Otherwise\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is the default option if neither Kai Discipline is possessed. Although it involves attacking a dangerous creature, it is categorized as conditional because it is the fallback path defined by the absence of specific skills, not a free choice among equals.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5018,
+      "completion_tokens": 353,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-160",
+  "elapsed_s": 0.25,
+  "text_chars": 1988
+}

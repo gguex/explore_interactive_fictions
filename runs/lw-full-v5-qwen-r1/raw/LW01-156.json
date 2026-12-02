@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "294",
+        "edge_text": "If you wish to dive into the water and swim with the current, turn to 294.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "245",
+        "edge_text": "If you wish to swim across to the cover of the trees on the other bank, turn to 245.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"294\",\n      \"edge_text\": \"If you wish to dive into the water and swim with the current, turn to 294.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"245\",\n      \"edge_text\": \"If you wish to swim across to the cover of the trees on the other bank, turn to 245.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4689,
+      "completion_tokens": 219,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-156",
+  "elapsed_s": 0.27,
+  "text_chars": 380
+}

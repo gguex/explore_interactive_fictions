@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "213",
+        "edge_text": "If you possess the Sommerswerd, turn to 213.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Sommerswerd",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "143",
+        "edge_text": "If the number you have picked is 0–3, turn to 143.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 0–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only available if the player does not possess the Sommerswerd"
+      },
+      {
+        "target_id": "58",
+        "edge_text": "If the number you have picked is 4–9, turn to 58.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 4–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only available if the player does not possess the Sommerswerd"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"213\",\n      \"edge_text\": \"If you possess the Sommerswerd, turn to 213.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Sommerswerd\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"143\",\n      \"edge_text\": \"If the number you have picked is 0–3, turn to 143.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 0–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only available if the player does not possess the Sommerswerd\"\n    },\n    {\n      \"target_id\": \"58\",\n      \"edge_text\": \"If the number you have picked is 4–9, turn to 58.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 4–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only available if the player does not possess the Sommerswerd\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4806,
+      "completion_tokens": 356,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-272",
+  "elapsed_s": 0.28,
+  "text_chars": 815
+}

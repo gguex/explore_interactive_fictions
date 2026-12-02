@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "166",
+        "edge_text": "Turn to 166.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat paragraph with only one outgoing transition tag. The text implies the transition occurs upon killing the creature, but structurally there is only one <choice> tag, making it forced per the critical rule."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"166\",\n      \"edge_text\": \"Turn to 166.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat paragraph with only one outgoing transition tag. The text implies the transition occurs upon killing the creature, but structurally there is only one <choice> tag, making it forced per the critical rule.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4741,
+      "completion_tokens": 138,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-5",
+  "elapsed_s": 0.23,
+  "text_chars": 561
+}

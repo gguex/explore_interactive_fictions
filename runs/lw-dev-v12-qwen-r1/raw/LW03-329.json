@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "202",
+        "edge_text": "If you have smeared Baknar oil into your skin, turn to 202.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have smeared Baknar oil into your skin",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "284",
+        "edge_text": "If you have not applied Baknar oil to your skin, you can avoid the Kalkoth by retracing your route back to the entrance of the other tunnel, by turning to 284.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": "Implicitly only available if you have not applied Baknar oil to your skin"
+      },
+      {
+        "target_id": "138",
+        "edge_text": "If you wish to attack the creatures, you can turn to 138.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"202\",\n      \"edge_text\": \"If you have smeared Baknar oil into your skin, turn to 202.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have smeared Baknar oil into your skin\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"284\",\n      \"edge_text\": \"If you have not applied Baknar oil to your skin, you can avoid the Kalkoth by retracing your route back to the entrance of the other tunnel, by turning to 284.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": \"Implicitly only available if you have not applied Baknar oil to your skin\"\n    },\n    {\n      \"target_id\": \"138\",\n      \"edge_text\": \"If you wish to attack the creatures, you can turn to 138.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5790,
+      "completion_tokens": 353,
+      "elapsed_s": 0.36,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-329",
+  "elapsed_s": 0.36,
+  "text_chars": 512
+}

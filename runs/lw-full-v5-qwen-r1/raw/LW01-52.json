@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "225",
+        "edge_text": "If you have the Kai Discipline of Animal Kinship, turn to 225.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "250",
+        "edge_text": "If not, you must climb over the tree and face whatever lurks on the other side. Turn to 250.",
+        "transition_type": "conditional",
+        "realisation_value": "If not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"225\",\n      \"edge_text\": \"If you have the Kai Discipline of Animal Kinship, turn to 225.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"250\",\n      \"edge_text\": \"If not, you must climb over the tree and face whatever lurks on the other side. Turn to 250.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If not\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4678,
+      "completion_tokens": 219,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-52",
+  "elapsed_s": 0.31,
+  "text_chars": 319
+}

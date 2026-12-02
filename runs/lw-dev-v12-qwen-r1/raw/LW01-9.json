@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "236",
+        "edge_text": "If you possess a Vordak Gem, turn to 236.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Vordak Gem",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "292",
+        "edge_text": "If you do not, turn to 292.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"236\",\n      \"edge_text\": \"If you possess a Vordak Gem, turn to 236.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Vordak Gem\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"292\",\n      \"edge_text\": \"If you do not, turn to 292.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5793,
+      "completion_tokens": 203,
+      "elapsed_s": 0.33,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-9",
+  "elapsed_s": 0.33,
+  "text_chars": 555
+}

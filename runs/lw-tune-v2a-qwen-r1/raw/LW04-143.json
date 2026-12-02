@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "87",
+        "edge_text": "If you manage to kill the first guard, you can evade further combat by turning to 87.",
+        "transition_type": "conditional",
+        "realisation_value": "If you manage to kill the first guard",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a conditional outcome based on combat progress (killing the first enemy), not a direct player choice independent of the fight mechanics."
+      },
+      {
+        "target_id": "230",
+        "edge_text": "If you kill both guards in combat, turn to 230.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill both guards in combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a conditional outcome based on combat progress (killing both enemies)."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"87\",\n      \"edge_text\": \"If you manage to kill the first guard, you can evade further combat by turning to 87.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you manage to kill the first guard\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a conditional outcome based on combat progress (killing the first enemy), not a direct player choice independent of the fight mechanics.\"\n    },\n    {\n      \"target_id\": \"230\",\n      \"edge_text\": \"If you kill both guards in combat, turn to 230.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you kill both guards in combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a conditional outcome based on combat progress (killing both enemies).\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4690,
+      "completion_tokens": 255,
+      "elapsed_s": 0.47,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-143",
+  "elapsed_s": 0.47,
+  "text_chars": 488
+}

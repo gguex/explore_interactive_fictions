@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "186",
+        "edge_text": "If you win the combat, turn to 186.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat paragraph with only one outcome specified (victory). Defeat is not explicitly linked to a paragraph number in this text, implying a forced progression to victory or an implicit death/end of game not captured in the choice tags."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"186\",\n      \"edge_text\": \"If you win the combat, turn to 186.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat paragraph with only one outcome specified (victory). Defeat is not explicitly linked to a paragraph number in this text, implying a forced progression to victory or an implicit death/end of game not captured in the choice tags.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4671,
+      "completion_tokens": 146,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-241",
+  "elapsed_s": 0.24,
+  "text_chars": 291
+}

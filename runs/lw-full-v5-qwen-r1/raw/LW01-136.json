@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "313",
+        "edge_text": "If you win, turn to 313.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is implied as mandatory success for progression; no alternative choice provided."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"313\",\n      \"edge_text\": \"If you win, turn to 313.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is implied as mandatory success for progression; no alternative choice provided.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4748,
+      "completion_tokens": 114,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-136",
+  "elapsed_s": 0.27,
+  "text_chars": 535
+}

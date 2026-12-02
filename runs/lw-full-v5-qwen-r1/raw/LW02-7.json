@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "33",
+        "edge_text": "If you win this fight, turn to 33.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is the only transition provided; treated as forced per single-choice rule. Note: Combat is mandatory and has specific modifiers (Skill +2 first round, immune to Mindblast)."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"33\",\n      \"edge_text\": \"If you win this fight, turn to 33.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is the only transition provided; treated as forced per single-choice rule. Note: Combat is mandatory and has specific modifiers (Skill +2 first round, immune to Mindblast).\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4717,
+      "completion_tokens": 136,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-7",
+  "elapsed_s": 0.23,
+  "text_chars": 477
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "303",
+        "edge_text": "If you want to try to dive for the far side, turn to 303.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "342",
+        "edge_text": "If you wish to jump clear of the bridge and dive into the unknown depths of the mine shaft, turn to 342.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"303\",\n      \"edge_text\": \"If you want to try to dive for the far side, turn to 303.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"342\",\n      \"edge_text\": \"If you wish to jump clear of the bridge and dive into the unknown depths of the mine shaft, turn to 342.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4779,
+      "completion_tokens": 218,
+      "elapsed_s": 0.48,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-104",
+  "elapsed_s": 0.48,
+  "text_chars": 492
+}

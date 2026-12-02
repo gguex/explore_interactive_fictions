@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "311",
+        "edge_text": "If you wish to abandon your horse and dive for cover in the thick undergrowth, turn to 311.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "59",
+        "edge_text": "If you wish to aid Rhygar’s men, turn to 59.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"311\",\n      \"edge_text\": \"If you wish to abandon your horse and dive for cover in the thick undergrowth, turn to 311.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"59\",\n      \"edge_text\": \"If you wish to aid Rhygar’s men, turn to 59.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4823,
+      "completion_tokens": 216,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-277",
+  "elapsed_s": 0.3,
+  "text_chars": 983
+}

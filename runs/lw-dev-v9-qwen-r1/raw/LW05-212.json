@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "349",
+        "edge_text": "If you possess the Sommerswerd, turn to 349.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Sommerswerd",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "355",
+        "edge_text": "If you do not possess this Special Item, turn to 355.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this Special Item",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"349\",\n      \"edge_text\": \"If you possess the Sommerswerd, turn to 349.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Sommerswerd\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"355\",\n      \"edge_text\": \"If you do not possess this Special Item, turn to 355.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this Special Item\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4789,
+      "completion_tokens": 211,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-212",
+  "elapsed_s": 0.3,
+  "text_chars": 493
+}

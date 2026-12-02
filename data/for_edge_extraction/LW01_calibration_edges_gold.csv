@@ -54,7 +54,7 @@ source_id,target_id,edge_text,transition_type,realisation_value,semantic_risk,se
 128,297,"If you have the Kai Discipline of Hunting, turn to 297.",conditional,If you have the Kai Discipline of Hunting,,,,
 128,336,"If you do not, you must attack the Giaks now in order to save the ranger’s life. Turn to 336.",conditional,If you do not,,,,
 129,3,"If you wish to continue following the officer, turn to 3.",explicit_choice,,cautious,neutral,neutral,
-129,144,"If you feel that you stand a better chance of making your way to the King’s citadel on your own, turn to 144.",explicit_choice,,reckless,selfish,neutral,
+129,144,"If you feel that you stand a better chance of making your way to the King’s citadel on your own, turn to 144.",explicit_choice,,reckless,neutral,neutral,
 131,241,"If you wish to shout a warning to the wizard, turn to 241.",explicit_choice,,cautious,noble,tactical,
 131,55,"If you wish to run forward and attack the Giak when he jumps, turn to 55.",explicit_choice,,reckless,noble,physical,
 131,302,"If you wish to pick up a chunk of temple marble and throw it at the Giak’s head, turn to 302.",explicit_choice,,neutral,noble,physical,
@@ -88,7 +88,7 @@ source_id,target_id,edge_text,transition_type,realisation_value,semantic_risk,se
 295,185,"If you wish to remain where you are in order to try to spot the hidden archer, turn to 185.",explicit_choice,,reckless,neutral,tactical,
 295,92,"If you wish to run for the cover of denser undergrowth, turn to 92.",explicit_choice,,cautious,neutral,physical,
 299,227,"If you wish to continue, turn to 227.",explicit_choice,,reckless,neutral,physical,
-299,95,"If you wish to change direction and head towards firmer ground, turn to 95.",explicit_choice,,cautious,neutral,tactical,
+299,95,"If you wish to change direction and head towards firmer ground, turn to 95.",explicit_choice,,cautious,neutral,neutral,
 303,237,"If you have the Kai Discipline of Camouflage, turn to 237.",conditional,If you have the Kai Discipline of Camouflage,,,,
 303,72,"If you do not, turn to 72.",conditional,If you do not,,,,
 331,170,"If you wish to enter the tunnel, turn to 170.",explicit_choice,,reckless,neutral,neutral,
@@ -96,7 +96,7 @@ source_id,target_id,edge_text,transition_type,realisation_value,semantic_risk,se
 333,131,Turn to 131.,forced,,,,,
 334,48,"If you wish to use the Kai Discipline of Sixth Sense, turn to 48.",conditional,If you wish to use the Kai Discipline of Sixth Sense,,,,
 334,73,"If you wish to use the Kai Discipline of Camouflage and wait for them to pass, turn to 73.",conditional,If you wish to use the Kai Discipline of Camouflage and wait for them to pass,,,,
-334,162,"If you wish to approach them, turn to 162.",explicit_choice,,neutral,neutral,neutral,
+334,162,"If you wish to approach them, turn to 162.",explicit_choice,,reckless,neutral,neutral,
 339,94,"If you kill him within 4 rounds of Combat, turn to 94.",conditional,If you kill him within 4 rounds of Combat,,,,Based on a rare condition : combat speed
 339,203,"If you are still fighting after 4 rounds of Combat, turn to 203.",conditional,If you are still fighting after 4 rounds of Combat,,,,Based on a rare condition : combat speed
 339,7,"You may evade combat by escaping through the front door at any stage of the fight, by turning to 7.",explicit_choice,,cautious,neutral,tactical,

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "253",
+        "edge_text": "If you are still alive after this psychic ordeal, turn to 253.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 6 ENDURANCE points during the transition. Implicit death condition if Endurance reaches 0."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"253\",\n      \"edge_text\": \"If you are still alive after this psychic ordeal, turn to 253.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 6 ENDURANCE points during the transition. Implicit death condition if Endurance reaches 0.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4655,
+      "completion_tokens": 127,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-369",
+  "elapsed_s": 0.25,
+  "text_chars": 254
+}

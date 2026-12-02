@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "63",
+        "edge_text": "If you are still alive, make the necessary adjustments to your Action Chart and turn to 63.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The transition is forced because there is only one choice tag. The outcome (survival) is determined by a stochastic process (Random Number Table) described in the preceding text, but the link itself is a single mandatory path for survivors."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"63\",\n      \"edge_text\": \"If you are still alive, make the necessary adjustments to your Action Chart and turn to 63.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The transition is forced because there is only one choice tag. The outcome (survival) is determined by a stochastic process (Random Number Table) described in the preceding text, but the link itself is a single mandatory path for survivors.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4760,
+      "completion_tokens": 156,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-258",
+  "elapsed_s": 0.24,
+  "text_chars": 740
+}

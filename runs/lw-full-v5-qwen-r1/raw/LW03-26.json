@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "231",
+        "edge_text": "If you have the Kai Discipline of Sixth Sense, turn to 231.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "187",
+        "edge_text": "If you wish to take one of the Bracelets, put it on your wrist, mark it on your Action Chart as a Special Item, and turn to 187.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "63",
+        "edge_text": "If you do not wish to take a Bracelet, you may continue your exploration and turn to 63.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"231\",\n      \"edge_text\": \"If you have the Kai Discipline of Sixth Sense, turn to 231.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"187\",\n      \"edge_text\": \"If you wish to take one of the Bracelets, put it on your wrist, mark it on your Action Chart as a Special Item, and turn to 187.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"63\",\n      \"edge_text\": \"If you do not wish to take a Bracelet, you may continue your exploration and turn to 63.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4759,
+      "completion_tokens": 333,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-26",
+  "elapsed_s": 0.34,
+  "text_chars": 675
+}

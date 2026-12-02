@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "120",
+        "edge_text": "If you possess the Sommerswerd, turn immediately to 120.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Sommerswerd",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "310",
+        "edge_text": "If you possess a Firesphere, turn to 310.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Firesphere",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "18",
+        "edge_text": "If you wish to attack the swirling cyclone with a weapon, turn to 18.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "211",
+        "edge_text": "If you wish to try to escape into the distant archway, turn to 211.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"120\",\n      \"edge_text\": \"If you possess the Sommerswerd, turn immediately to 120.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Sommerswerd\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"310\",\n      \"edge_text\": \"If you possess a Firesphere, turn to 310.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Firesphere\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"18\",\n      \"edge_text\": \"If you wish to attack the swirling cyclone with a weapon, turn to 18.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"211\",\n      \"edge_text\": \"If you wish to try to escape into the distant archway, turn to 211.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4798,
+      "completion_tokens": 407,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-150",
+  "elapsed_s": 0.34,
+  "text_chars": 837
+}

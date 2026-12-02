@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "4",
+        "edge_text": "If you win the combat within four rounds, turn to 4.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat within four rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "81",
+        "edge_text": "If you win the fight in more than four rounds, turn to 81.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the fight in more than four rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"4\",\n      \"edge_text\": \"If you win the combat within four rounds, turn to 4.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat within four rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"81\",\n      \"edge_text\": \"If you win the fight in more than four rounds, turn to 81.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the fight in more than four rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4681,
+      "completion_tokens": 227,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-208",
+  "elapsed_s": 0.24,
+  "text_chars": 329
+}

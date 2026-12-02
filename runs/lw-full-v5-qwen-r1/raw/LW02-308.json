@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "197",
+        "edge_text": "When you finally decide to leave, you may return to your cabin by turning to 197.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The paragraph describes a stochastic game mechanic, but the only outgoing transition is a single choice to leave the game. Per the critical rule, a single choice is categorized as 'forced'. The stochastic elements (dice rolls) are internal to the paragraph's narrative loop and do not generate separate edges."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"197\",\n      \"edge_text\": \"When you finally decide to leave, you may return to your cabin by turning to 197.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The paragraph describes a stochastic game mechanic, but the only outgoing transition is a single choice to leave the game. Per the critical rule, a single choice is categorized as 'forced'. The stochastic elements (dice rolls) are internal to the paragraph's narrative loop and do not generate separate edges.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4833,
+      "completion_tokens": 167,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-308",
+  "elapsed_s": 0.31,
+  "text_chars": 1017
+}

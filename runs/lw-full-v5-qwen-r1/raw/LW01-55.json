@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "325",
+        "edge_text": "If you win, turn to 325.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is the only transition; treated as forced per single-choice rule. Note: Combat Skill is temporarily increased by 4."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"325\",\n      \"edge_text\": \"If you win, turn to 325.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is the only transition; treated as forced per single-choice rule. Note: Combat Skill is temporarily increased by 4.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4705,
+      "completion_tokens": 125,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-55",
+  "elapsed_s": 0.31,
+  "text_chars": 430
+}

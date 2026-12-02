@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "332",
+        "edge_text": "If you have a Magic Spear, turn to 332.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Magic Spear",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "311",
+        "edge_text": "If you do not, you must evade the combat and dive into the cover of the forest. Turn to 311.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"332\",\n      \"edge_text\": \"If you have a Magic Spear, turn to 332.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a Magic Spear\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"311\",\n      \"edge_text\": \"If you do not, you must evade the combat and dive into the cover of the forest. Turn to 311.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4680,
+      "completion_tokens": 213,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-59",
+  "elapsed_s": 0.27,
+  "text_chars": 339
+}

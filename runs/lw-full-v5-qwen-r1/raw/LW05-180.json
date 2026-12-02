@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "45",
+        "edge_text": "If you possess the Kai Discipline of Mindblast, turn to 45.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Mindblast",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "120",
+        "edge_text": "If your total is now 0–5, turn to 120.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–5",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This outcome is contingent on not possessing the Kai Discipline of Mindblast and failing the random roll."
+      },
+      {
+        "target_id": "193",
+        "edge_text": "If your total is now 6–12, turn to 193.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 6–12",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This outcome is contingent on not possessing the Kai Discipline of Mindblast and succeeding the random roll."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"45\",\n      \"edge_text\": \"If you possess the Kai Discipline of Mindblast, turn to 45.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Mindblast\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"120\",\n      \"edge_text\": \"If your total is now 0–5, turn to 120.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–5\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This outcome is contingent on not possessing the Kai Discipline of Mindblast and failing the random roll.\"\n    },\n    {\n      \"target_id\": \"193\",\n      \"edge_text\": \"If your total is now 6–12, turn to 193.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 6–12\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This outcome is contingent on not possessing the Kai Discipline of Mindblast and succeeding the random roll.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4732,
+      "completion_tokens": 356,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-180",
+  "elapsed_s": 0.28,
+  "text_chars": 529
+}

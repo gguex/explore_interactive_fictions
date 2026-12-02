@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "237",
+        "edge_text": "If you have the Kai Discipline of Camouflage, turn to 237.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "72",
+        "edge_text": "If you do not, turn to 72.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"237\",\n      \"edge_text\": \"If you have the Kai Discipline of Camouflage, turn to 237.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Camouflage\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"72\",\n      \"edge_text\": \"If you do not, turn to 72.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4637,
+      "completion_tokens": 203,
+      "elapsed_s": 0.4,
+      "error": null
+    }
+  ],
+  "unit_id": "303",
+  "elapsed_s": 0.4,
+  "text_chars": 337
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "207",
+        "edge_text": "If you wish to search the guard’s body, turn to 207.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "selfish",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "224",
+        "edge_text": "If you decide to ignore the body, hurry into the Itikar’s pen and turn to 224.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"207\",\n      \"edge_text\": \"If you wish to search the guard’s body, turn to 207.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"224\",\n      \"edge_text\": \"If you decide to ignore the body, hurry into the Itikar’s pen and turn to 224.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4776,
+      "completion_tokens": 216,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-295",
+  "elapsed_s": 0.28,
+  "text_chars": 756
+}

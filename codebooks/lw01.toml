@@ -9,11 +9,13 @@
 # Version 2 (2026-11-14): the contrastive evaluation applies to the risk only, where it is
 # also stated as a concrete rule; it is removed from morality and action, where the
 # author's calibration edges do not follow it (E37).
+# Version 3 (2026-12-01): the content of version 2 with the seven examples written in the
+# system message, Tabularium's default since that day, instead of earlier turns of the
+# conversation (E40, E41). Base of the review of the calibration annotations (E42).
 
 [project]
 title = "Lone Wolf 1: transitions between paragraphs"
 unit = "paragraph"
-examples_in = "turns"  # as this version was run: the examples as earlier turns of the conversation
 language = "en"
 context = "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them."
 unit_definition = "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags."

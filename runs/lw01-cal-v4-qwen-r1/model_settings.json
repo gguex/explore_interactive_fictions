@@ -1,0 +1,13 @@
+{
+  "run_id": "lw01-cal-v4-qwen-r1",
+  "model": "Qwen/Qwen3.6-27B",
+  "base_url": null,
+  "api_key_env": null,
+  "temperature": 0.0,
+  "seed": 0,
+  "reasoning_effort": null,
+  "structured": "json_schema",
+  "plain_start": false,
+  "max_tokens": 2048,
+  "timeout": 900.0
+}

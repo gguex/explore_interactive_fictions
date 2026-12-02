@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "207",
+        "edge_text": "If you win the combat and wish to search the sentry’s body, turn to 207.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat and wish to search the sentry’s body",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice requires winning the combat first. Searching a body is a tactical action, but the transition type is conditional due to the combat prerequisite."
+      },
+      {
+        "target_id": "224",
+        "edge_text": "If you wish to ignore the body and hurry into the Itikar’s pen, turn to 224.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to ignore the body and hurry into the Itikar’s pen",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice requires winning the combat first (implied by 'ignore the body' after the combat description). Since there is another choice in the paragraph, and both depend on the combat outcome, both are conditional."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"207\",\n      \"edge_text\": \"If you win the combat and wish to search the sentry’s body, turn to 207.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat and wish to search the sentry’s body\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice requires winning the combat first. Searching a body is a tactical action, but the transition type is conditional due to the combat prerequisite.\"\n    },\n    {\n      \"target_id\": \"224\",\n      \"edge_text\": \"If you wish to ignore the body and hurry into the Itikar’s pen, turn to 224.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to ignore the body and hurry into the Itikar’s pen\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice requires winning the combat first (implied by 'ignore the body' after the combat description). Since there is another choice in the paragraph, and both depend on the combat outcome, both are conditional.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4715,
+      "completion_tokens": 309,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-389",
+  "elapsed_s": 0.25,
+  "text_chars": 444
+}

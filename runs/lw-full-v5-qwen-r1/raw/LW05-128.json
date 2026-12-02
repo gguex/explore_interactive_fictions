@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "29",
+        "edge_text": "If you have a Rope and decide to use it in the manner described above, turn to 29.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Rope and decide to use it in the manner described above",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "84",
+        "edge_text": "If you decide to try to swim across the vault to the tunnel, turn to 84.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "121",
+        "edge_text": "If you would rather turn around and make your way back to the junction, turn to 121.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"29\",\n      \"edge_text\": \"If you have a Rope and decide to use it in the manner described above, turn to 29.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a Rope and decide to use it in the manner described above\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"84\",\n      \"edge_text\": \"If you decide to try to swim across the vault to the tunnel, turn to 84.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"121\",\n      \"edge_text\": \"If you would rather turn around and make your way back to the junction, turn to 121.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4849,
+      "completion_tokens": 326,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-128",
+  "elapsed_s": 0.26,
+  "text_chars": 1113
+}

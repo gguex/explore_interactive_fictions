@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "278",
+        "edge_text": "If you kill them all in battle, turn to 278.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat paragraph with only one outcome specified (victory). Defeat is not explicitly linked to a paragraph number in this text."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"278\",\n      \"edge_text\": \"If you kill them all in battle, turn to 278.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat paragraph with only one outcome specified (victory). Defeat is not explicitly linked to a paragraph number in this text.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4708,
+      "completion_tokens": 128,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-253",
+  "elapsed_s": 0.23,
+  "text_chars": 303
+}

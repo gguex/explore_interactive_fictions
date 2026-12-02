@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "50",
+        "edge_text": "If your total is now 0–3, turn to 50.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "191",
+        "edge_text": "If your total is now 4 or more, turn to 191.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 4 or more",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"50\",\n      \"edge_text\": \"If your total is now 0–3, turn to 50.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"191\",\n      \"edge_text\": \"If your total is now 4 or more, turn to 191.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 4 or more\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4738,
+      "completion_tokens": 215,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-125",
+  "elapsed_s": 0.26,
+  "text_chars": 537
+}

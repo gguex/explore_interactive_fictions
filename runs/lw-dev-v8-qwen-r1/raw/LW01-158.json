@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "106",
+        "edge_text": "Turn to 106.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 6 ENDURANCE points at start; potential further loss of 4 ENDURANCE points based on Random Number Table (0-5 miss, 6-9 hit). Death possible if endurance reaches 0."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"106\",\n      \"edge_text\": \"Turn to 106.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 6 ENDURANCE points at start; potential further loss of 4 ENDURANCE points based on Random Number Table (0-5 miss, 6-9 hit). Death possible if endurance reaches 0.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4873,
+      "completion_tokens": 141,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-158",
+  "elapsed_s": 0.3,
+  "text_chars": 940
+}

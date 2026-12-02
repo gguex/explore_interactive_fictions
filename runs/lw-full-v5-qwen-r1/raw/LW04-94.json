@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "219",
+        "edge_text": "Make the necessary adjustments to your Action Chart before turning to 219.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of Backpack, boat, and men; requires updating Action Chart"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"219\",\n      \"edge_text\": \"Make the necessary adjustments to your Action Chart before turning to 219.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of Backpack, boat, and men; requires updating Action Chart\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4773,
+      "completion_tokens": 118,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-94",
+  "elapsed_s": 0.3,
+  "text_chars": 829
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "272",
+        "edge_text": "If you win the combat in five rounds or less, turn to 272.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat in five rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on combat speed"
+      },
+      {
+        "target_id": "324",
+        "edge_text": "If the combat takes longer than five rounds, turn to 324.",
+        "transition_type": "conditional",
+        "realisation_value": "If the combat takes longer than five rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"272\",\n      \"edge_text\": \"If you win the combat in five rounds or less, turn to 272.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat in five rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on combat speed\"\n    },\n    {\n      \"target_id\": \"324\",\n      \"edge_text\": \"If the combat takes longer than five rounds, turn to 324.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the combat takes longer than five rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4808,
+      "completion_tokens": 225,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-164",
+  "elapsed_s": 0.34,
+  "text_chars": 711
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "321",
+        "edge_text": "If you possess some Oede herb, you may give it to the poor vaxeler by turning to 321.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess some Oede herb",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "270",
+        "edge_text": "If you do not have any Oede, or if you do not wish to give it to the man, you can flee the cave with Banedon by turning to 270.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"321\",\n      \"edge_text\": \"If you possess some Oede herb, you may give it to the poor vaxeler by turning to 321.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess some Oede herb\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"270\",\n      \"edge_text\": \"If you do not have any Oede, or if you do not wish to give it to the man, you can flee the cave with Banedon by turning to 270.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4765,
+      "completion_tokens": 242,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-208",
+  "elapsed_s": 0.39,
+  "text_chars": 604
+}

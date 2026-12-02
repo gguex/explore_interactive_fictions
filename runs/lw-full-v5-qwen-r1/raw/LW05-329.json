@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "305",
+        "edge_text": "If you possess a Rope, you can attempt to climb down to the gardens below. Turn to 305.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Rope",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "387",
+        "edge_text": "If you do not possess a Rope, turn to 387.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess a Rope",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"305\",\n      \"edge_text\": \"If you possess a Rope, you can attempt to climb down to the gardens below. Turn to 305.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Rope\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"387\",\n      \"edge_text\": \"If you do not possess a Rope, turn to 387.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess a Rope\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4754,
+      "completion_tokens": 214,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-329",
+  "elapsed_s": 0.25,
+  "text_chars": 696
+}

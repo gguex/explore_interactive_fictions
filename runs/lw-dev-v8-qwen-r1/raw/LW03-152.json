@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "319",
+        "edge_text": "If the number you have picked is equal to or less than the number that you have written down, turn to 319.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is equal to or less than the number that you have written down",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "181",
+        "edge_text": "If the number you pick is greater than the number that you have written down, turn to 181.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you pick is greater than the number that you have written down",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"319\",\n      \"edge_text\": \"If the number you have picked is equal to or less than the number that you have written down, turn to 319.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is equal to or less than the number that you have written down\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"181\",\n      \"edge_text\": \"If the number you pick is greater than the number that you have written down, turn to 181.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you pick is greater than the number that you have written down\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4761,
+      "completion_tokens": 249,
+      "elapsed_s": 0.35,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-152",
+  "elapsed_s": 0.35,
+  "text_chars": 465
+}

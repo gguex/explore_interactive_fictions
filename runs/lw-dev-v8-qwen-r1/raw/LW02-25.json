@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "116",
+        "edge_text": "If you have the Kai Discipline of Sixth Sense or Mind Over Matter, turn to 116.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Sixth Sense or Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "153",
+        "edge_text": "If you do not have either of these skills, turn to 153.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have either of these skills",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"116\",\n      \"edge_text\": \"If you have the Kai Discipline of Sixth Sense or Mind Over Matter, turn to 116.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Sixth Sense or Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"153\",\n      \"edge_text\": \"If you do not have either of these skills, turn to 153.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have either of these skills\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4777,
+      "completion_tokens": 223,
+      "elapsed_s": 0.35,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-25",
+  "elapsed_s": 0.35,
+  "text_chars": 569
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "106",
+        "edge_text": "Turn to 106.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 6 ENDURANCE points previously. Potential additional loss of 4 ENDURANCE points based on Random Number Table (0-5 miss, 6-9 hit) before reaching this choice. If the player does not survive the hit, the game ends (implicit death), but the only explicit outgoing edge is to 106."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"106\",\n      \"edge_text\": \"Turn to 106.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 6 ENDURANCE points previously. Potential additional loss of 4 ENDURANCE points based on Random Number Table (0-5 miss, 6-9 hit) before reaching this choice. If the player does not survive the hit, the game ends (implicit death), but the only explicit outgoing edge is to 106.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4778,
+      "completion_tokens": 166,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-158",
+  "elapsed_s": 0.29,
+  "text_chars": 940
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "52",
+        "edge_text": "If you win, turn to 52.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('cannot evade combat'). Loss of 2 ENDURANCE points and -2 COMBAT SKILL for first 3 rounds apply before/during combat."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"52\",\n      \"edge_text\": \"If you win, turn to 52.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('cannot evade combat'). Loss of 2 ENDURANCE points and -2 COMBAT SKILL for first 3 rounds apply before/during combat.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4762,
+      "completion_tokens": 131,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-159",
+  "elapsed_s": 0.28,
+  "text_chars": 681
+}

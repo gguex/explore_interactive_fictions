@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "170",
+        "edge_text": "If you wish to free him, turn to 170.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "noble",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "11",
+        "edge_text": "If you have ever visited Ragadorn, you can ask him some simple questions about the city, to allay any suspicions you may have about who he claims to be, by turning to 11.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have ever visited Ragadorn",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "254",
+        "edge_text": "If you prefer to close the cell door and return to the main corridor, turn to 254.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"170\",\n      \"edge_text\": \"If you wish to free him, turn to 170.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"11\",\n      \"edge_text\": \"If you have ever visited Ragadorn, you can ask him some simple questions about the city, to allay any suspicions you may have about who he claims to be, by turning to 11.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have ever visited Ragadorn\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"254\",\n      \"edge_text\": \"If you prefer to close the cell door and return to the main corridor, turn to 254.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4879,
+      "completion_tokens": 335,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-128",
+  "elapsed_s": 0.24,
+  "text_chars": 1130
+}

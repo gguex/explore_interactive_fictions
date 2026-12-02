@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "33",
+        "edge_text": "If you win this combat, turn to 33.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat paragraph with only one outcome specified (victory). Implicit death on loss."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"33\",\n      \"edge_text\": \"If you win this combat, turn to 33.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat paragraph with only one outcome specified (victory). Implicit death on loss.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4705,
+      "completion_tokens": 115,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-270",
+  "elapsed_s": 0.3,
+  "text_chars": 426
+}

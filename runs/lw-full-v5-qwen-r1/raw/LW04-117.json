@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "22",
+        "edge_text": "If in your Backpack you have another Torch and a Tinderbox, or a Kalte Firesphere, turn to 22.",
+        "transition_type": "conditional",
+        "realisation_value": "If in your Backpack you have another Torch and a Tinderbox, or a Kalte Firesphere",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "99",
+        "edge_text": "If your total is now 0–6, turn to 99.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–6",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the first choice failed (no torch/tinderbox/firesphere). Includes Kai Discipline modifier."
+      },
+      {
+        "target_id": "256",
+        "edge_text": "If it is 7–12, turn to 256.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 7–12",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the first choice failed (no torch/tinderbox/firesphere). Includes Kai Discipline modifier."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"22\",\n      \"edge_text\": \"If in your Backpack you have another Torch and a Tinderbox, or a Kalte Firesphere, turn to 22.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If in your Backpack you have another Torch and a Tinderbox, or a Kalte Firesphere\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"99\",\n      \"edge_text\": \"If your total is now 0–6, turn to 99.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–6\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the first choice failed (no torch/tinderbox/firesphere). Includes Kai Discipline modifier.\"\n    },\n    {\n      \"target_id\": \"256\",\n      \"edge_text\": \"If it is 7–12, turn to 256.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 7–12\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the first choice failed (no torch/tinderbox/firesphere). Includes Kai Discipline modifier.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4789,
+      "completion_tokens": 382,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-117",
+  "elapsed_s": 0.29,
+  "text_chars": 764
+}

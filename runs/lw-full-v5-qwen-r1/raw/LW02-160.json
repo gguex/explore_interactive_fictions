@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "16",
+        "edge_text": "If you wish to demonstrate your Kai Discipline of Healing, turn to 16.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to demonstrate your Kai Discipline of Healing",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "133",
+        "edge_text": "If you wish to demonstrate your Kai Discipline of Mindblast, turn to 133.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to demonstrate your Kai Discipline of Mindblast",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "255",
+        "edge_text": "If you are carrying a Weapon and wish to demonstrate your Kai Weaponskill, turn to 255.",
+        "transition_type": "conditional",
+        "realisation_value": "If you are carrying a Weapon and wish to demonstrate your Kai Weaponskill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "203",
+        "edge_text": "If you wish to demonstrate your Kai Discipline of Animal Kinship, turn to 203.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to demonstrate your Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "48",
+        "edge_text": "If you wish to demonstrate your Kai Discipline of Mind Over Matter, turn to 48.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to demonstrate your Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "348",
+        "edge_text": "If you do not possess any of the above Kai skills, or if you do not wish to demonstrate your skill, turn to 348.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess any of the above Kai skills, or if you do not wish to demonstrate your skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"16\",\n      \"edge_text\": \"If you wish to demonstrate your Kai Discipline of Healing, turn to 16.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to demonstrate your Kai Discipline of Healing\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"133\",\n      \"edge_text\": \"If you wish to demonstrate your Kai Discipline of Mindblast, turn to 133.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to demonstrate your Kai Discipline of Mindblast\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"255\",\n      \"edge_text\": \"If you are carrying a Weapon and wish to demonstrate your Kai Weaponskill, turn to 255.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you are carrying a Weapon and wish to demonstrate your Kai Weaponskill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"203\",\n      \"edge_text\": \"If you wish to demonstrate your Kai Discipline of Animal Kinship, turn to 203.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to demonstrate your Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"48\",\n      \"edge_text\": \"If you wish to demonstrate your Kai Discipline of Mind Over Matter, turn to 48.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to demonstrate your Kai Discipline of Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"348\",\n      \"edge_text\": \"If you do not possess any of the above Kai skills, or if you do not wish to demonstrate your skill, turn to 348.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess any of the above Kai skills, or if you do not wish to demonstrate your skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4877,
+      "completion_tokens": 669,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-160",
+  "elapsed_s": 0.38,
+  "text_chars": 1173
+}

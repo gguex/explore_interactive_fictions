@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "73",
+        "edge_text": "You may climb the tower and attack Vonotar by turning to 73.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "267",
+        "edge_text": "If you do not wish to risk your life against this powerful magician, escape from this ship by jumping overboard and turning to 267.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"73\",\n      \"edge_text\": \"You may climb the tower and attack Vonotar by turning to 73.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"267\",\n      \"edge_text\": \"If you do not wish to risk your life against this powerful magician, escape from this ship by jumping overboard and turning to 267.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4744,
+      "completion_tokens": 221,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-113",
+  "elapsed_s": 0.38,
+  "text_chars": 638
+}

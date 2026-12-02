@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "47",
+        "edge_text": "If you possess the Kai Discipline of Sixth Sense, turn to 47.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "73",
+        "edge_text": "If you wish to continue along the west channel, turn to 73.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "112",
+        "edge_text": "If you wish to turn north into the new tunnel, turn to 112.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "128",
+        "edge_text": "If you wish to go south along the new tunnel, turn to 128.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"47\",\n      \"edge_text\": \"If you possess the Kai Discipline of Sixth Sense, turn to 47.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"73\",\n      \"edge_text\": \"If you wish to continue along the west channel, turn to 73.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"112\",\n      \"edge_text\": \"If you wish to turn north into the new tunnel, turn to 112.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"128\",\n      \"edge_text\": \"If you wish to go south along the new tunnel, turn to 128.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4723,
+      "completion_tokens": 400,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-17",
+  "elapsed_s": 0.32,
+  "text_chars": 526
+}

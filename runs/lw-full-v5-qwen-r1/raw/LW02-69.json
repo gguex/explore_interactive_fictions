@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "311",
+        "edge_text": "Turn to 311.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 2 ENDURANCE points if the player does not have the Kai Discipline of Mindshield"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"311\",\n      \"edge_text\": \"Turn to 311.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 2 ENDURANCE points if the player does not have the Kai Discipline of Mindshield\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4814,
+      "completion_tokens": 116,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-69",
+  "elapsed_s": 0.27,
+  "text_chars": 936
+}

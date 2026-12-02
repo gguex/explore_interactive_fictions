@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "184",
+        "edge_text": "If you have the Kai Discipline of Mind Over Matter, turn to 184.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "56",
+        "edge_text": "If you do not possess this skill, turn to 56.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"184\",\n      \"edge_text\": \"If you have the Kai Discipline of Mind Over Matter, turn to 184.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"56\",\n      \"edge_text\": \"If you do not possess this skill, turn to 56.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4731,
+      "completion_tokens": 211,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-95",
+  "elapsed_s": 0.26,
+  "text_chars": 581
+}

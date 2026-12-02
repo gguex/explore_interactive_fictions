@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "207",
+        "edge_text": "If you wish to search the body of the sleeping guard, turn to 207.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "224",
+        "edge_text": "If you wish to ignore the guard and rush into the Itikar pen, turn to 224.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"207\",\n      \"edge_text\": \"If you wish to search the body of the sleeping guard, turn to 207.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"224\",\n      \"edge_text\": \"If you wish to ignore the guard and rush into the Itikar pen, turn to 224.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4719,
+      "completion_tokens": 217,
+      "elapsed_s": 1.15,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-398",
+  "elapsed_s": 1.15,
+  "text_chars": 506
+}

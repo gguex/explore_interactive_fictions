@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "235",
+        "edge_text": "Turn to 235.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 2 ENDURANCE points during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"235\",\n      \"edge_text\": \"Turn to 235.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 2 ENDURANCE points during the transition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4670,
+      "completion_tokens": 107,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-193",
+  "elapsed_s": 0.34,
+  "text_chars": 324
+}

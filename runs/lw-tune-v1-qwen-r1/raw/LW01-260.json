@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "156",
+        "edge_text": "If you win, turn to 156.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory and there is only one outcome path provided in the text (victory). Defeat is not explicitly linked to a paragraph number in this text block."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"156\",\n      \"edge_text\": \"If you win, turn to 156.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory and there is only one outcome path provided in the text (victory). Defeat is not explicitly linked to a paragraph number in this text block.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4678,
+      "completion_tokens": 132,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-260",
+  "elapsed_s": 0.34,
+  "text_chars": 488
+}

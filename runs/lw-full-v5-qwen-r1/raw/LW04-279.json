@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "327",
+        "edge_text": "If you possess Captain D’Val’s sword, turn to 327.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess Captain D’Val’s sword",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "289",
+        "edge_text": "If you do not possess it, turn to 289.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess it",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"327\",\n      \"edge_text\": \"If you possess Captain D’Val’s sword, turn to 327.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess Captain D’Val’s sword\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"289\",\n      \"edge_text\": \"If you do not possess it, turn to 289.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess it\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4989,
+      "completion_tokens": 209,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-279",
+  "elapsed_s": 0.27,
+  "text_chars": 1632
+}

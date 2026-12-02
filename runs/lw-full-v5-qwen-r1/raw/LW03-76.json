@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "51",
+        "edge_text": "If you have the Kai Discipline of Hunting or Animal Kinship, turn to 51.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting or Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "137",
+        "edge_text": "If you do not have either of these skills, you can open the door and attack the Doomwolves by turning to 137.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have either of these skills",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "261",
+        "edge_text": "If you would rather back away from the cell door and descend the stairs, turn to 261.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"51\",\n      \"edge_text\": \"If you have the Kai Discipline of Hunting or Animal Kinship, turn to 51.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Hunting or Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"137\",\n      \"edge_text\": \"If you do not have either of these skills, you can open the door and attack the Doomwolves by turning to 137.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have either of these skills\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"261\",\n      \"edge_text\": \"If you would rather back away from the cell door and descend the stairs, turn to 261.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4782,
+      "completion_tokens": 334,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-76",
+  "elapsed_s": 0.24,
+  "text_chars": 778
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "141",
+        "edge_text": "If you wish to use your Kai Discipline of Sixth Sense, turn to 141.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to use your Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "85",
+        "edge_text": "If you wish to take the right path into the wood, turn to 85.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "275",
+        "edge_text": "If you wish to follow the left track, turn to 275.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"141\",\n      \"edge_text\": \"If you wish to use your Kai Discipline of Sixth Sense, turn to 141.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to use your Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"85\",\n      \"edge_text\": \"If you wish to take the right path into the wood, turn to 85.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"275\",\n      \"edge_text\": \"If you wish to follow the left track, turn to 275.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4804,
+      "completion_tokens": 309,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "1",
+  "elapsed_s": 0.41,
+  "text_chars": 968
+}

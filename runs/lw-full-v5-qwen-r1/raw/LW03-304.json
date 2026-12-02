@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "20",
+        "edge_text": "If you win the combat, turn to 20.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat paragraph with only one outcome specified (victory). Defeat is implied but not linked to a specific paragraph number in this text block."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"20\",\n      \"edge_text\": \"If you win the combat, turn to 20.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat paragraph with only one outcome specified (victory). Defeat is implied but not linked to a specific paragraph number in this text block.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4768,
+      "completion_tokens": 127,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-304",
+  "elapsed_s": 0.28,
+  "text_chars": 723
+}

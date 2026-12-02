@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "209",
+        "edge_text": "If you lose more ENDURANCE points than your enemy in this one round of combat, turn to 209.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose more ENDURANCE points than your enemy in this one round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "220",
+        "edge_text": "If your enemy loses more ENDURANCE points than you in this round of combat, turn to 220.",
+        "transition_type": "conditional",
+        "realisation_value": "If your enemy loses more ENDURANCE points than you in this round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "344",
+        "edge_text": "If you both lose exactly the same number of ENDURANCE points in this round of combat, turn to 344.",
+        "transition_type": "conditional",
+        "realisation_value": "If you both lose exactly the same number of ENDURANCE points in this round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"209\",\n      \"edge_text\": \"If you lose more ENDURANCE points than your enemy in this one round of combat, turn to 209.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose more ENDURANCE points than your enemy in this one round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"220\",\n      \"edge_text\": \"If your enemy loses more ENDURANCE points than you in this round of combat, turn to 220.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If your enemy loses more ENDURANCE points than you in this round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"344\",\n      \"edge_text\": \"If you both lose exactly the same number of ENDURANCE points in this round of combat, turn to 344.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you both lose exactly the same number of ENDURANCE points in this round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4736,
+      "completion_tokens": 364,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-333",
+  "elapsed_s": 0.24,
+  "text_chars": 540
+}

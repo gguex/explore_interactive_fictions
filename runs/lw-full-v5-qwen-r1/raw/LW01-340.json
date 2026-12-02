@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "193",
+        "edge_text": "If you win the fight, turn to 193.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is not a choice; the player must fight. The transition is forced because there is only one <choice> tag, despite the conditional phrasing 'If you win'. Implicitly, losing leads to death/end of game, which is not an explicit edge."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"193\",\n      \"edge_text\": \"If you win the fight, turn to 193.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is not a choice; the player must fight. The transition is forced because there is only one <choice> tag, despite the conditional phrasing 'If you win'. Implicitly, losing leads to death/end of game, which is not an explicit edge.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4680,
+      "completion_tokens": 155,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-340",
+  "elapsed_s": 0.23,
+  "text_chars": 288
+}

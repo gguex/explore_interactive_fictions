@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "325",
+        "edge_text": "If you possess a Blowpipe and Sleep Dart, turn to 325.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Blowpipe and Sleep Dart",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "282",
+        "edge_text": "If you do not have these items, turn to 282.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have these items",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"325\",\n      \"edge_text\": \"If you possess a Blowpipe and Sleep Dart, turn to 325.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Blowpipe and Sleep Dart\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"282\",\n      \"edge_text\": \"If you do not have these items, turn to 282.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have these items\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4783,
+      "completion_tokens": 211,
+      "elapsed_s": 0.46,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-313",
+  "elapsed_s": 0.46,
+  "text_chars": 985
+}

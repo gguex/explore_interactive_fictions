@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "148",
+        "edge_text": "If you win, you can run to the safety of the farmhouse by turning to 148.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "320",
+        "edge_text": "Or you can return to the woods by turning to 320.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only available if the combat is won, same condition as the first choice"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"148\",\n      \"edge_text\": \"If you win, you can run to the safety of the farmhouse by turning to 148.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"320\",\n      \"edge_text\": \"Or you can return to the woods by turning to 320.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only available if the combat is won, same condition as the first choice\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4679,
+      "completion_tokens": 223,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-208",
+  "elapsed_s": 0.23,
+  "text_chars": 298
+}

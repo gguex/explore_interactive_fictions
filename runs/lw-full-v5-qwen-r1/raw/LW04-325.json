@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "350",
+        "edge_text": "If you win the combat, turn to 350.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('must fight to the death') and there is only one outcome listed (victory). Defeat implies death/end of game, which is not an explicit transition to another paragraph."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"350\",\n      \"edge_text\": \"If you win the combat, turn to 350.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('must fight to the death') and there is only one outcome listed (victory). Defeat implies death/end of game, which is not an explicit transition to another paragraph.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4678,
+      "completion_tokens": 140,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-325",
+  "elapsed_s": 0.24,
+  "text_chars": 307
+}

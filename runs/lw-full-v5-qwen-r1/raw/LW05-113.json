@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "53",
+        "edge_text": "If you possess the Kai Discipline of Healing, turn to 53.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Healing",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "157",
+        "edge_text": "If you decide to enter the dwelling, turn to 157.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "188",
+        "edge_text": "If you decide to enter the tavern, turn to 188.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"53\",\n      \"edge_text\": \"If you possess the Kai Discipline of Healing, turn to 53.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Healing\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"157\",\n      \"edge_text\": \"If you decide to enter the dwelling, turn to 157.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"188\",\n      \"edge_text\": \"If you decide to enter the tavern, turn to 188.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4729,
+      "completion_tokens": 298,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-113",
+  "elapsed_s": 0.26,
+  "text_chars": 559
+}

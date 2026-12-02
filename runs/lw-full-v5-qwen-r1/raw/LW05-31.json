@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "143",
+        "edge_text": "If you possess a Kalte Firesphere or a Tinderbox, turn to 143.\n2\n",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Kalte Firesphere or a Tinderbox",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The edge text contains a stray number '2' likely from OCR or formatting error, but the target is clearly 143."
+      },
+      {
+        "target_id": "183",
+        "edge_text": "If you do not have either of these items, turn to 183.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have either of these items",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"143\",\n      \"edge_text\": \"If you possess a Kalte Firesphere or a Tinderbox, turn to 143.\\n2\\n\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Kalte Firesphere or a Tinderbox\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The edge text contains a stray number '2' likely from OCR or formatting error, but the target is clearly 143.\"\n    },\n    {\n      \"target_id\": \"183\",\n      \"edge_text\": \"If you do not have either of these items, turn to 183.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have either of these items\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4819,
+      "completion_tokens": 252,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-31",
+  "elapsed_s": 0.32,
+  "text_chars": 931
+}

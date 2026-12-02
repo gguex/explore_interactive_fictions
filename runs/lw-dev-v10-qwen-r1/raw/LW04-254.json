@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "326",
+        "edge_text": "If you have the Kai Discipline of Tracking, turn to 326.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Tracking",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "156",
+        "edge_text": "If you do not possess this skill, you may enter the east tunnel by turning to 156.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "101",
+        "edge_text": "Alternatively you can enter the south tunnel by turning to 101.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is implicitly available only if the player does not have the Kai Discipline of Tracking, as the first choice handles that case. Since there is another choice in the paragraph (the Tracking one), this must be categorized as conditional rather than explicit_choice."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"326\",\n      \"edge_text\": \"If you have the Kai Discipline of Tracking, turn to 326.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Tracking\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"156\",\n      \"edge_text\": \"If you do not possess this skill, you may enter the east tunnel by turning to 156.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"101\",\n      \"edge_text\": \"Alternatively you can enter the south tunnel by turning to 101.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is implicitly available only if the player does not have the Kai Discipline of Tracking, as the first choice handles that case. Since there is another choice in the paragraph (the Tracking one), this must be categorized as conditional rather than explicit_choice.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4752,
+      "completion_tokens": 363,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-254",
+  "elapsed_s": 0.25,
+  "text_chars": 860
+}

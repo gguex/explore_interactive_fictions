@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "7",
+        "edge_text": "If you win, turn to 7.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Mandatory combat; contains an implicit dead end (death if defeated)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"7\",\n      \"edge_text\": \"If you win, turn to 7.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Mandatory combat; contains an implicit dead end (death if defeated)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5783,
+      "completion_tokens": 109,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-89",
+  "elapsed_s": 0.28,
+  "text_chars": 496
+}

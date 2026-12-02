@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "217",
+        "edge_text": "If you win, turn to 217.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('You cannot evade combat'). The transition is forced because there is only one <choice> tag, despite the conditional phrasing 'If you win'. In gamebook logic, this implies the player must fight and survive to proceed."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"217\",\n      \"edge_text\": \"If you win, turn to 217.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('You cannot evade combat'). The transition is forced because there is only one <choice> tag, despite the conditional phrasing 'If you win'. In gamebook logic, this implies the player must fight and survive to proceed.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4750,
+      "completion_tokens": 148,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-196",
+  "elapsed_s": 0.24,
+  "text_chars": 636
+}

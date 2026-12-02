@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "223",
+        "edge_text": "If you wish to show him the Seal of Hammerdal, turn to 223.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to show him the Seal of Hammerdal",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "250",
+        "edge_text": "If you would prefer not to show it, if you do not have it, or if you wish to pretend to be a merchant on your way to Port Bax, turn to 250.",
+        "transition_type": "conditional",
+        "realisation_value": "If you would prefer not to show it, if you do not have it, or if you wish to pretend to be a merchant on your way to Port Bax",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"223\",\n      \"edge_text\": \"If you wish to show him the Seal of Hammerdal, turn to 223.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to show him the Seal of Hammerdal\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"250\",\n      \"edge_text\": \"If you would prefer not to show it, if you do not have it, or if you wish to pretend to be a merchant on your way to Port Bax, turn to 250.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you would prefer not to show it, if you do not have it, or if you wish to pretend to be a merchant on your way to Port Bax\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4701,
+      "completion_tokens": 267,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-149",
+  "elapsed_s": 0.38,
+  "text_chars": 394
+}

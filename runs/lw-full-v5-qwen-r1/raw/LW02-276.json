@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "14",
+        "edge_text": "If you have the Kai Discipline of Mindblast, turn to 14.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mindblast",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "192",
+        "edge_text": "If you lose, turn to 192.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Outcome of the arm-wrestling contest (treated as combat)"
+      },
+      {
+        "target_id": "305",
+        "edge_text": "If you win the contest, turn to 305.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the contest",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Outcome of the arm-wrestling contest (treated as combat)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"14\",\n      \"edge_text\": \"If you have the Kai Discipline of Mindblast, turn to 14.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Mindblast\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"192\",\n      \"edge_text\": \"If you lose, turn to 192.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Outcome of the arm-wrestling contest (treated as combat)\"\n    },\n    {\n      \"target_id\": \"305\",\n      \"edge_text\": \"If you win the contest, turn to 305.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the contest\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Outcome of the arm-wrestling contest (treated as combat)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4816,
+      "completion_tokens": 322,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-276",
+  "elapsed_s": 0.3,
+  "text_chars": 878
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "41",
+        "edge_text": "If you have the Kai Discipline of Animal Kinship, turn to 41.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "276",
+        "edge_text": "If you do not have this skill, you can search for an exit from the chamber and turn to 276.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"41\",\n      \"edge_text\": \"If you have the Kai Discipline of Animal Kinship, turn to 41.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"276\",\n      \"edge_text\": \"If you do not have this skill, you can search for an exit from the chamber and turn to 276.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4822,
+      "completion_tokens": 221,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-331",
+  "elapsed_s": 0.24,
+  "text_chars": 1001
+}

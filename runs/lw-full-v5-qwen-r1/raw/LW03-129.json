@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "155",
+        "edge_text": "Turn to 155.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Conditional loss of 3 ENDURANCE points if Baknar oil was not applied"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"155\",\n      \"edge_text\": \"Turn to 155.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Conditional loss of 3 ENDURANCE points if Baknar oil was not applied\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4807,
+      "completion_tokens": 112,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-129",
+  "elapsed_s": 0.24,
+  "text_chars": 971
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "331",
+        "edge_text": "Turn to 331.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of Weapon(s) during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"331\",\n      \"edge_text\": \"Turn to 331.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of Weapon(s) during the transition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4714,
+      "completion_tokens": 104,
+      "elapsed_s": 0.21,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-274",
+  "elapsed_s": 0.21,
+  "text_chars": 511
+}

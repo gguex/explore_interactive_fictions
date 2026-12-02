@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "397",
+        "edge_text": "If you wish to give her a Gold Crown, make the adjustment to your Action Chart and turn to 397.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "noble",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "256",
+        "edge_text": "If you do not wish, or cannot afford, to give her any gold, turn to 256.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "selfish",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"397\",\n      \"edge_text\": \"If you wish to give her a Gold Crown, make the adjustment to your Action Chart and turn to 397.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"256\",\n      \"edge_text\": \"If you do not wish, or cannot afford, to give her any gold, turn to 256.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4667,
+      "completion_tokens": 221,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-265",
+  "elapsed_s": 0.28,
+  "text_chars": 284
+}

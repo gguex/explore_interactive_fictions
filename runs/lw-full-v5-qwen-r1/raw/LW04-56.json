@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "69",
+        "edge_text": "If you win and the fight lasts for 3 rounds of combat or less, turn to 69.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win and the fight lasts for 3 rounds of combat or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "203",
+        "edge_text": "If you win but the fight lasts longer than 3 rounds, turn to 203.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win but the fight lasts longer than 3 rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"69\",\n      \"edge_text\": \"If you win and the fight lasts for 3 rounds of combat or less, turn to 69.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win and the fight lasts for 3 rounds of combat or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"203\",\n      \"edge_text\": \"If you win but the fight lasts longer than 3 rounds, turn to 203.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win but the fight lasts longer than 3 rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4691,
+      "completion_tokens": 249,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-56",
+  "elapsed_s": 0.3,
+  "text_chars": 334
+}

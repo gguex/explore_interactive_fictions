@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "121",
+        "edge_text": "You may evade them during the combat by turning to 121.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "301",
+        "edge_text": "If you kill all three thieves, turn to 301.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill all three thieves",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Mandatory combat; contains an implicit dead end (death if defeated)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"121\",\n      \"edge_text\": \"You may evade them during the combat by turning to 121.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"301\",\n      \"edge_text\": \"If you kill all three thieves, turn to 301.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you kill all three thieves\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Mandatory combat; contains an implicit dead end (death if defeated)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5638,
+      "completion_tokens": 219,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-131",
+  "elapsed_s": 0.32,
+  "text_chars": 620
+}

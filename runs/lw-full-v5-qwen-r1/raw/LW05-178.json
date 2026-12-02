@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "52",
+        "edge_text": "If you win the combat, you may search his body and turn to 52.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "140",
+        "edge_text": "If you would rather ignore the body and enter the armoury, turn to 140.",
+        "transition_type": "conditional",
+        "realisation_value": "If you would rather ignore the body and enter the armoury",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the combat is won, as it is an alternative action after the victory condition is met."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"52\",\n      \"edge_text\": \"If you win the combat, you may search his body and turn to 52.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"140\",\n      \"edge_text\": \"If you would rather ignore the body and enter the armoury, turn to 140.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you would rather ignore the body and enter the armoury\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the combat is won, as it is an alternative action after the victory condition is met.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4700,
+      "completion_tokens": 241,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-178",
+  "elapsed_s": 0.28,
+  "text_chars": 395
+}

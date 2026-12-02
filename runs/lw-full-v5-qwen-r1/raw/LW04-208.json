@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "199",
+        "edge_text": "If you kill all three guards, turn to 199.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome determines progression, but there is only one <choice> tag, so it is categorized as forced per critical rule."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"199\",\n      \"edge_text\": \"If you kill all three guards, turn to 199.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome determines progression, but there is only one <choice> tag, so it is categorized as forced per critical rule.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4766,
+      "completion_tokens": 127,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-208",
+  "elapsed_s": 0.24,
+  "text_chars": 648
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "80",
+        "edge_text": "If you have 10 or more ENDURANCE points left, turn to 80.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have 10 or more ENDURANCE points left",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "344",
+        "edge_text": "If you now have less than 10 ENDURANCE points, turn to 344.",
+        "transition_type": "conditional",
+        "realisation_value": "If you now have less than 10 ENDURANCE points",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"80\",\n      \"edge_text\": \"If you have 10 or more ENDURANCE points left, turn to 80.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have 10 or more ENDURANCE points left\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"344\",\n      \"edge_text\": \"If you now have less than 10 ENDURANCE points, turn to 344.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you now have less than 10 ENDURANCE points\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4646,
+      "completion_tokens": 229,
+      "elapsed_s": 0.4,
+      "error": null
+    }
+  ],
+  "unit_id": "203",
+  "elapsed_s": 0.4,
+  "text_chars": 374
+}

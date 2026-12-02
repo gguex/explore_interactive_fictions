@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "374",
+        "edge_text": "If the number you have picked is 0–4, turn to 374.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 0–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "254",
+        "edge_text": "If it is 5–8, turn to 254.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 5–8",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "261",
+        "edge_text": "If it is 9, turn to 261.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"374\",\n      \"edge_text\": \"If the number you have picked is 0–4, turn to 374.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 0–4\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"254\",\n      \"edge_text\": \"If it is 5–8, turn to 254.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 5–8\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"261\",\n      \"edge_text\": \"If it is 9, turn to 261.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4837,
+      "completion_tokens": 311,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-275",
+  "elapsed_s": 0.28,
+  "text_chars": 958
+}

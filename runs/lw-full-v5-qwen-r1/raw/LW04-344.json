@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "111",
+        "edge_text": "If you have reached the Kai rank of Aspirant or higher, turn to 111.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have reached the Kai rank of Aspirant or higher",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "43",
+        "edge_text": "If you have not yet reached this level of Kai training, turn to 43.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have not yet reached this level of Kai training",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"111\",\n      \"edge_text\": \"If you have reached the Kai rank of Aspirant or higher, turn to 111.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have reached the Kai rank of Aspirant or higher\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"43\",\n      \"edge_text\": \"If you have not yet reached this level of Kai training, turn to 43.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have not yet reached this level of Kai training\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4705,
+      "completion_tokens": 223,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-344",
+  "elapsed_s": 0.24,
+  "text_chars": 434
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "249",
+        "edge_text": "If you win and the fight lasts 4 rounds or less, turn to 249.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win and the fight lasts 4 rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "304",
+        "edge_text": "If you win and the fight lasts longer than 4 rounds, turn to 304.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win and the fight lasts longer than 4 rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"249\",\n      \"edge_text\": \"If you win and the fight lasts 4 rounds or less, turn to 249.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win and the fight lasts 4 rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"304\",\n      \"edge_text\": \"If you win and the fight lasts longer than 4 rounds, turn to 304.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win and the fight lasts longer than 4 rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5608,
+      "completion_tokens": 245,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-355",
+  "elapsed_s": 0.32,
+  "text_chars": 532
+}

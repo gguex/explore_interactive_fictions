@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "4",
+        "edge_text": "If you have the Kai Discipline of Healing and you have reached the Kai rank of Warmarn, turn to 4.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Healing and you have reached the Kai rank of Warmarn",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "65",
+        "edge_text": "If you do not have this skill, or if you have yet to reach the rank of Kai Warmarn, you can risk walking through the fungi by turning to 65.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this skill, or if you have yet to reach the rank of Kai Warmarn",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "201",
+        "edge_text": "Alternatively, if you wish, you may eat some of the fungi by turning to 201.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"4\",\n      \"edge_text\": \"If you have the Kai Discipline of Healing and you have reached the Kai rank of Warmarn, turn to 4.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Healing and you have reached the Kai rank of Warmarn\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"65\",\n      \"edge_text\": \"If you do not have this skill, or if you have yet to reach the rank of Kai Warmarn, you can risk walking through the fungi by turning to 65.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this skill, or if you have yet to reach the rank of Kai Warmarn\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"201\",\n      \"edge_text\": \"Alternatively, if you wish, you may eat some of the fungi by turning to 201.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4759,
+      "completion_tokens": 360,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-54",
+  "elapsed_s": 0.3,
+  "text_chars": 705
+}

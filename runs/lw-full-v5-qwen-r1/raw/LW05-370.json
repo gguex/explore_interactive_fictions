@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "217",
+        "edge_text": "If you successfully reduce the Itikar’s ENDURANCE points to zero or below, turn to 217.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat outcome. Although phrased as a condition, there is only one <choice> tag in the paragraph, so it is categorized as forced per the critical rule. The text implies a binary outcome (win or die), but only the win condition is explicitly linked to a paragraph number."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"217\",\n      \"edge_text\": \"If you successfully reduce the Itikar’s ENDURANCE points to zero or below, turn to 217.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat outcome. Although phrased as a condition, there is only one <choice> tag in the paragraph, so it is categorized as forced per the critical rule. The text implies a binary outcome (win or die), but only the win condition is explicitly linked to a paragraph number.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4824,
+      "completion_tokens": 174,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-370",
+  "elapsed_s": 0.25,
+  "text_chars": 934
+}

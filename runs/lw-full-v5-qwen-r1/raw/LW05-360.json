@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "226",
+        "edge_text": "If the second number is less than the first, turn to 226.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the second number is less than the first",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "297",
+        "edge_text": "If it is more than the first number, turn to 297.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is more than the first number",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "334",
+        "edge_text": "If it is exactly the same, turn to 334.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is exactly the same",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"226\",\n      \"edge_text\": \"If the second number is less than the first, turn to 226.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the second number is less than the first\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"297\",\n      \"edge_text\": \"If it is more than the first number, turn to 297.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is more than the first number\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"334\",\n      \"edge_text\": \"If it is exactly the same, turn to 334.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is exactly the same\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4718,
+      "completion_tokens": 311,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-360",
+  "elapsed_s": 0.25,
+  "text_chars": 498
+}

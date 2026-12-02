@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "170",
+        "edge_text": "If you have a White Pass, turn to 170.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a White Pass",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "202",
+        "edge_text": "If you have a Red Pass, turn to 202.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Red Pass",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "327",
+        "edge_text": "If you do not have a pass, you will be refused entry to the harbour. Turn to 327.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have a pass",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"170\",\n      \"edge_text\": \"If you have a White Pass, turn to 170.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a White Pass\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"202\",\n      \"edge_text\": \"If you have a Red Pass, turn to 202.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a Red Pass\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"327\",\n      \"edge_text\": \"If you do not have a pass, you will be refused entry to the harbour. Turn to 327.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have a pass\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4758,
+      "completion_tokens": 309,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-246",
+  "elapsed_s": 0.26,
+  "text_chars": 270
+}

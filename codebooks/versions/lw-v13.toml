@@ -1,0 +1,319 @@
+# Lone Wolf, books 1 to 5 (the Kai series): the outgoing transitions of each paragraph.
+# Version 13 of the project "lw" (2026-12-01), a candidate asked by the author: version 12
+# (codebooks/versions/lw-v12-source.txt) without the phrases of its rules that describe one
+# scene of the annotated paragraphs. Thirteen removals, in the rules of the type (one
+# example of a contrast), of the risk (examples of the three steps, one anchor, the examples
+# of the tie-breaker), of the morality (two cases of noble; the hostage becomes "using an
+# innocent person as a tool") and of the action (scenes in the three lists; the line on
+# commands and puzzles becomes "giving orders to others"). What stays: the general classes
+# and the plain verbs. The eight examples are those of version 12.
+
+[project]
+title = "Lone Wolf, books 1 to 5: transitions between paragraphs"
+unit = "paragraph"
+language = "en"
+context = "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them."
+unit_definition = "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags."
+show_title = false
+show_part = false
+corpus_source = "Joe Dever, Lone Wolf books 1 to 5 (Flight from the Dark, Fire on the Water, The Caverns of Kalte, The Chasm of Doom, Shadow on the Sand), Project Aon editions; data/raw/LW0n/sections"
+corpus_license = "Project Aon License"
+model = "Qwen/Qwen3.6-27B"
+temperature = 0.0
+seed = 0
+
+[project.text]
+preamble_research = "You are an expert data analyst specializing in interactive fiction and gamebook network topology. Read ONE numbered paragraph of a \"Lone Wolf\" gamebook independently (never use outside knowledge) and fill in a record by answering the questions of the codebook below."
+rules = [
+  "Answer only from the text provided, never from outside knowledge.",
+  "Field names and allowed category values are strictly fixed: do not invent others.",
+  "For a question with listed values, choose exactly one of them.",
+  "Copy `edge_text` and `realisation_value` verbatim from the text (in English).",
+  "If a paragraph has no `<choice>` tag, return `\"edges\": []`.",
+  "Strict dependency rules:\n  - `realisation_value` is non-null ONLY when `transition_type` is `stochastic` or `conditional`; otherwise it MUST be `null`.\n  - `semantic_risk`, `semantic_morality`, and `semantic_action` are non-null ONLY when `transition_type` is `explicit_choice`; otherwise all three MUST be `null`.",
+]
+rule_text_language = ""
+rule_unknown = ""
+definition = "{text}"
+category = "- `{value}`: {definition}"
+unknown_allowed = "If not applicable: null."
+
+[[variables]]
+name = "edges"
+type = "list"
+question = "List every outgoing transition (edge) of the paragraph: one item per <choice> tag, in the exact order of the tags."
+key = "target_id"
+
+[[variables.fields]]
+name = "target_id"
+type = "short text"
+question = "The number of the paragraph this choice leads to."
+allow_unknown = false
+
+[[variables.fields]]
+name = "edge_text"
+type = "short text"
+question = "The whole text inside the <choice> tag, copied verbatim."
+allow_unknown = false
+
+[[variables.fields]]
+name = "transition_type"
+type = "category"
+question = "What kind of transition is it?"
+definition = "Apply this decision tree strictly in order (stop at the first match):\n1. `forced` — Single choice rule: If there is ONLY ONE `<choice>` tag in the entire paragraph, it MUST be `forced` (even if it says \"If you win the combat, turn to X\" or includes a cost/ENDURANCE loss).\n2. `complex` — Multi-step mini-game: ONLY for embedded multi-round mini-games combining repeated random rolls, wagering, and free stopping decisions (e.g., gambling tables). NEVER use `complex` for normal combats or for choices carrying a risk of death.\n3. `stochastic` — Random roll: Triggered by the Random Number Table, EVEN IF a Kai Discipline, Kai rank, item, or wagered gold modifies the number (note the modifier in `warnings`), or if the roll is only taken when an earlier condition is not met.\n4. `conditional` — Game-state condition: Triggered by a Kai Discipline, Kai rank, item, Gold Crowns, ENDURANCE, combat outcome (winning, rounds elapsed, losing no ENDURANCE), or prior knowledge/state — OR its single logical fallback (\"If you do not...\", \"Otherwise...\") when that fallback leads to only ONE destination.\n   - Exception A (Combat evasion): \"You may evade / avoid combat...\" is ALWAYS `explicit_choice`, even if the only other `<choice>` in the paragraph is \"If you win the combat...\" (`conditional`).\n   - Exception B (\"If you do not...\" opening a menu of 2+ voluntary actions): When choice 1 is a condition (Kai Discipline, rank, item, prior state, or winning combat) and the remaining 2+ choices let the player freely choose between distinct actions (even if the first of them starts with \"If you do not have this skill, you can [Action A]\" or \"If you win and decide to [Action A]\"), classify ALL those voluntary actions as `explicit_choice` (and note the gating in `warnings`).\n   - Contrast: If the same voluntary intent splits into different targets depending on a skill/condition, both gated branches stay `conditional`.\n5. `explicit_choice` — Standard player decision: Any remaining voluntary choice (only possible when the paragraph has 2+ `<choice>` tags)."
+allow_unknown = false
+
+[[variables.fields.categories]]
+value = "explicit_choice"
+
+[[variables.fields.categories]]
+value = "forced"
+
+[[variables.fields.categories]]
+value = "stochastic"
+
+[[variables.fields.categories]]
+value = "conditional"
+
+[[variables.fields.categories]]
+value = "complex"
+
+[[variables.fields]]
+name = "realisation_value"
+type = "short text"
+question = "For a `stochastic` or `conditional` transition, the exact raw text triggering the condition; otherwise `null`."
+definition = "Rules:\n- Copy verbatim the exact conditional clause inside `edge_text` that triggers turning to `target_id`.\n- Exclude `\", turn to X.\"` and any narrative action after the condition.\n- In multi-sentence stochastic tags, copy the condition that leads to `target_id` (NOT the failure clause)."
+allow_unknown = true
+
+[[variables.fields]]
+name = "semantic_risk"
+type = "category"
+question = "How risky is this choice? Only for `explicit_choice`; otherwise `null`."
+definition = "Rules:\n- Step 1 (Symmetry check): If all `explicit_choice` options are symmetric with no differential risk clue (e.g., unknown compass directions, identical tunnels), mark ALL of them `neutral`.\n- Step 2 (Single `explicit_choice` in a mixed paragraph): Evaluate against the implicit alternative (e.g., evading combat = `cautious`).\n- Step 3 (Contrastive poles for 2+ asymmetric `explicit_choice`): Maximize semantic distance. If any choice is `reckless` or `cautious`, at least one other MUST take the opposite pole (a middle option in a 3+ choice set may be `neutral`).\n- Dark Fantasy anchors:\n  - `reckless`: initiating/continuing optional combat or confronting threats; entering/searching/investigating unknown rooms, buildings, chests, books, or corpses; approaching, calling to, questioning, or trusting strangers; eating, drinking, wearing, or activating unknown items/mechanisms; taking a harder shortcut or making a blind hazardous leap when a controlled option exists.\n  - `cautious`: evading/avoiding combat, ignoring suspicious places/objects/strangers, continuing past or turning back, taking the easier/safer route, accepting protective aid from trusted allies.\n  - Tie-breaker when both choices are dangerous: Compare relative survival/control."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "cautious"
+
+[[variables.fields.categories]]
+value = "neutral"
+
+[[variables.fields.categories]]
+value = "reckless"
+
+[[variables.fields]]
+name = "semantic_morality"
+type = "category"
+question = "What is the moral stance of this choice? Only for `explicit_choice`; otherwise `null`."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "selfish"
+definition = "explicitly abandoning allies/comrades in danger to save oneself, using an innocent person as a tool, or acting out of greed at another's expense. (Fleeing alone when nobody depends on you is `neutral`, not `selfish`.)"
+
+[[variables.fields.categories]]
+value = "neutral"
+definition = "default (~95% of choices)."
+
+[[variables.fields.categories]]
+value = "noble"
+definition = "explicitly risking oneself to protect/rescue/aid an ally or innocent, or making a risky gesture of mercy/peace."
+
+[[variables.fields]]
+name = "semantic_action"
+type = "category"
+question = "What kind of action does this choice involve? Only for `explicit_choice`; otherwise `null`."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "physical"
+definition = "explicit athletic effort, combat, or brute force: attack, fight, hack, break down, jump, leap, dive, climb (rock face/wall, NOT routine stairs), crawl, run, dash, sprint, swim, row. Evading combat via an explicit athletic verb (running, dashing, swimming, swinging) is `physical`."
+
+[[variables.fields.categories]]
+value = "tactical"
+definition = "brain, ruse, stealth, investigation, command:\n  - Investigation/intel: search, examine, investigate, explore, question / ask / enquire (to obtain specific information).\n  - Stealth/ruse/trap: sneak, hide, tiptoe, distract, follow/tail (a person or creature, NOT a path/road/river), evading combat without an athletic verb (evade the fight, escape through the door).\n  - Command: giving orders to others."
+
+[[variables.fields.categories]]
+value = "neutral"
+definition = "default for routine movement and simple interactions: walk, go, head, continue, press on, follow a path/track/river, return, retrace steps, climb stairs, enter, leave, ride, talk, call to, greet, confront, surrender, eat, drink, accept/decline, put on, wait, stay, aid/help (when no athletic or tactical method is specified)."
+
+[[variables.fields]]
+name = "warnings"
+type = "short text"
+question = "A short English warning note ONLY for the 7 cases below; otherwise `null`."
+definition = "1. Mandatory single-choice combat or inline survival check with implicit death (`\"Mandatory combat; contains an implicit dead end (death if defeated)\"`, `\"Contains an implicit dead end (death if ...)\"`).\n2. ENDURANCE loss or Gold cost inside `<choice>` (`\"Loss of X ENDURANCE points during the transition\"`, `\"Costs X Gold Crowns during the transition\"`).\n3. Modified Random Number Table roll (`\"Random roll modified by ...\"`).\n4. Roll or choices gated by an earlier condition or combat victory (`\"Random roll only taken if ...\"`, `\"Implicitly only available if ...\"`, `\"Requires winning the combat first\"`).\n5. Rare condition: combat speed (rounds), taking zero damage, prior knowledge/password, prior location, or prior state/action (`\"Based on a rare condition : ...\"`).\n6. Single tag combining a game condition and a voluntary choice (`\"Combines ... with an explicit choice (...)\"`).\n7. Embedded mini-game or sequential chained rolls."
+allow_unknown = true
+
+[[examples]]
+unit_id = "LW01-1"
+text = "You turn away from the ruins and carefully descend the steep track. At the foot of the hill, the path splits into two directions, both leading into a large wood. <choice>If you wish to use your Kai Discipline of Sixth Sense, turn to 141.</choice> <choice>If you wish to take the right path into the wood, turn to 85.</choice> <choice>If you wish to follow the left track, turn to 275.</choice>"
+
+[[examples.answer.edges]]
+target_id = "141"
+edge_text = "If you wish to use your Kai Discipline of Sixth Sense, turn to 141."
+transition_type = "conditional"
+realisation_value = "If you wish to use your Kai Discipline of Sixth Sense"
+
+[[examples.answer.edges]]
+target_id = "85"
+edge_text = "If you wish to take the right path into the wood, turn to 85."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+
+[[examples.answer.edges]]
+target_id = "275"
+edge_text = "If you wish to follow the left track, turn to 275."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+
+[[examples]]
+unit_id = "LW01-2"
+text = "As you dash through the thickening trees, you crash headlong into a tangle of low branches. Pick a number from the Random Number Table. <choice>If you have picked a number 0–4, turn to 343.</choice> <choice>If you have picked a number 5–9, turn to 276.</choice>"
+
+[[examples.answer.edges]]
+target_id = "343"
+edge_text = "If you have picked a number 0–4, turn to 343."
+transition_type = "stochastic"
+realisation_value = "If you have picked a number 0–4"
+
+[[examples.answer.edges]]
+target_id = "276"
+edge_text = "If you have picked a number 5–9, turn to 276."
+transition_type = "stochastic"
+realisation_value = "If you have picked a number 5–9"
+
+[[examples]]
+unit_id = "LW01-21"
+text = "The ground becomes very marshy. Pick a number from the Random Number Table. <choice>If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189.</choice> <choice>If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. If you scored above 7, you drag yourself onto firm ground and turn to 189.</choice> <choice>If not, then this is your last chance! If you pick any number except a 9, the foul-smelling bog sucks you under and claims another victim. Your life and your mission end here. But if you have picked a 9, turn to 312.</choice>"
+
+[[examples.answer.edges]]
+target_id = "189"
+edge_text = "If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189."
+transition_type = "stochastic"
+realisation_value = "If the number is 5 or above"
+
+[[examples.answer.edges]]
+target_id = "189"
+edge_text = "If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. If you scored above 7, you drag yourself onto firm ground and turn to 189."
+transition_type = "stochastic"
+realisation_value = "If you scored above 7"
+warnings = "Sequential chained roll: only taken if the first roll failed"
+
+[[examples.answer.edges]]
+target_id = "312"
+edge_text = "If not, then this is your last chance! If you pick any number except a 9, the foul-smelling bog sucks you under and claims another victim. Your life and your mission end here. But if you have picked a 9, turn to 312."
+transition_type = "stochastic"
+realisation_value = "But if you have picked a 9"
+warnings = "Sequential chained roll: only taken if previous rolls failed; contains an implicit dead end (death if not 9)"
+
+[[examples]]
+unit_id = "LW01-97"
+text = "In the midst of the fighting, you see Prince Pelathar, the King's son. Suddenly, the Prince falls wounded—a black arrow in his side. <choice>If you wish to defend the fallen Prince, turn to 255.</choice> <choice>If you wish to run into the forest, turn to 306.</choice>"
+
+[[examples.answer.edges]]
+target_id = "255"
+edge_text = "If you wish to defend the fallen Prince, turn to 255."
+transition_type = "explicit_choice"
+semantic_risk = "reckless"
+semantic_morality = "noble"
+semantic_action = "physical"
+
+[[examples.answer.edges]]
+target_id = "306"
+edge_text = "If you wish to run into the forest, turn to 306."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "selfish"
+semantic_action = "physical"
+
+[[examples]]
+text = "A Helghast lunges from the shadows and you must fight it to the death. Helghast: COMBAT SKILL 22 ENDURANCE 30 <choice>If you win the combat, turn to 184.</choice>"
+
+[[examples.answer.edges]]
+target_id = "184"
+edge_text = "If you win the combat, turn to 184."
+transition_type = "forced"
+warnings = "Mandatory combat; contains an implicit dead end (death if defeated)"
+
+[[examples]]
+unit_id = "LW01-339"
+text = "A swarthy youth is attacking you and you must fight him. Robber: COMBAT SKILL 13 ENDURANCE 20 <choice>If you kill him within 4 rounds of Combat, turn to 94.</choice> <choice>If you are still fighting after 4 rounds of Combat, turn to 203.</choice> <choice>You may evade combat by escaping through the front door at any stage of the fight, by turning to 7.</choice>"
+
+[[examples.answer.edges]]
+target_id = "94"
+edge_text = "If you kill him within 4 rounds of Combat, turn to 94."
+transition_type = "conditional"
+realisation_value = "If you kill him within 4 rounds of Combat"
+warnings = "Based on a rare condition : combat speed"
+
+[[examples.answer.edges]]
+target_id = "203"
+edge_text = "If you are still fighting after 4 rounds of Combat, turn to 203."
+transition_type = "conditional"
+realisation_value = "If you are still fighting after 4 rounds of Combat"
+warnings = "Based on a rare condition : combat speed"
+
+[[examples.answer.edges]]
+target_id = "7"
+edge_text = "You may evade combat by escaping through the front door at any stage of the fight, by turning to 7."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "neutral"
+semantic_action = "tactical"
+
+[[examples]]
+text = "Pick a number from the Random Number Table. If you have the Kai Discipline of Hunting, add 2 to the number you have picked. <choice>If your total is 0–4, turn to 112.</choice> <choice>If your total is 5 or higher, turn to 290.</choice>"
+
+[[examples.answer.edges]]
+target_id = "112"
+edge_text = "If your total is 0–4, turn to 112."
+transition_type = "stochastic"
+realisation_value = "If your total is 0–4"
+warnings = "Random roll modified by Kai Discipline (Hunting +2)"
+
+[[examples.answer.edges]]
+target_id = "290"
+edge_text = "If your total is 5 or higher, turn to 290."
+transition_type = "stochastic"
+realisation_value = "If your total is 5 or higher"
+warnings = "Random roll modified by Kai Discipline (Hunting +2)"
+
+[[examples]]
+text = "Three guards block the archway ahead. <choice>If you have reached the Kai rank of Warmarn, turn to 50.</choice> <choice>If you have not reached this rank, you can launch a surprise attack by turning to 14.</choice> <choice>If you prefer to sneak past them in the shadows, turn to 316.</choice> <choice>If you decide to turn back, turn to 232.</choice>"
+
+[[examples.answer.edges]]
+target_id = "50"
+edge_text = "If you have reached the Kai rank of Warmarn, turn to 50."
+transition_type = "conditional"
+realisation_value = "If you have reached the Kai rank of Warmarn"
+
+[[examples.answer.edges]]
+target_id = "14"
+edge_text = "If you have not reached this rank, you can launch a surprise attack by turning to 14."
+transition_type = "explicit_choice"
+semantic_risk = "reckless"
+semantic_morality = "neutral"
+semantic_action = "physical"
+warnings = "Implicitly only available if you have not reached the Kai rank of Warmarn"
+
+[[examples.answer.edges]]
+target_id = "316"
+edge_text = "If you prefer to sneak past them in the shadows, turn to 316."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "tactical"
+warnings = "Implicitly only available if you have not reached the Kai rank of Warmarn"
+
+[[examples.answer.edges]]
+target_id = "232"
+edge_text = "If you decide to turn back, turn to 232."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+warnings = "Implicitly only available if you have not reached the Kai rank of Warmarn"

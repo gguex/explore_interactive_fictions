@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "159",
+        "edge_text": "If your total is equal to or less than your COMBAT SKILL, the wall cracks and lock bursts open. Turn to 159.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is equal to or less than your COMBAT SKILL",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "93",
+        "edge_text": "If your total is greater than your COMBAT SKILL, the door remains locked. You sustain a badly bruised shoulder and lose 1 ENDURANCE point. You must head off dejectedly along the other passage towards the stairs. Turn to 93.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is greater than your COMBAT SKILL",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 1 ENDURANCE point during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"159\",\n      \"edge_text\": \"If your total is equal to or less than your COMBAT SKILL, the wall cracks and lock bursts open. Turn to 159.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is equal to or less than your COMBAT SKILL\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"93\",\n      \"edge_text\": \"If your total is greater than your COMBAT SKILL, the door remains locked. You sustain a badly bruised shoulder and lose 1 ENDURANCE point. You must head off dejectedly along the other passage towards the stairs. Turn to 93.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is greater than your COMBAT SKILL\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 1 ENDURANCE point during the transition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4745,
+      "completion_tokens": 285,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-127",
+  "elapsed_s": 0.26,
+  "text_chars": 617
+}

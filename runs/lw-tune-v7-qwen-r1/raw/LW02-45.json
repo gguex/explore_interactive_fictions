@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "311",
+        "edge_text": "If the number you have picked is 0–7, turn to 311.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 0–7",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "159",
+        "edge_text": "If it is 8–9, turn to 159.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 8–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"311\",\n      \"edge_text\": \"If the number you have picked is 0–7, turn to 311.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 0–7\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"159\",\n      \"edge_text\": \"If it is 8–9, turn to 159.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 8–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4931,
+      "completion_tokens": 217,
+      "elapsed_s": 0.36,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-45",
+  "elapsed_s": 0.36,
+  "text_chars": 573
+}

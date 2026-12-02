@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "340",
+        "edge_text": "If you win the combat in longer than five rounds, turn to 340.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat in longer than five rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "32",
+        "edge_text": "If you win the combat in five rounds or less, turn to 32.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat in five rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"340\",\n      \"edge_text\": \"If you win the combat in longer than five rounds, turn to 340.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat in longer than five rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"32\",\n      \"edge_text\": \"If you win the combat in five rounds or less, turn to 32.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat in five rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4722,
+      "completion_tokens": 235,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-47",
+  "elapsed_s": 0.3,
+  "text_chars": 483
+}

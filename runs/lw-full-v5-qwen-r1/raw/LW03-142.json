@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "284",
+        "edge_text": "If the number you have picked is 0–5, the overhanging rock collapses and seals off the cave. You can now make your way back to the other tunnel by turning to 284.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 0–5",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "32",
+        "edge_text": "If the number you have picked is 6–9, the rock does not fall and you must fight the Kalkoth. Turn to 32.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 6–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"284\",\n      \"edge_text\": \"If the number you have picked is 0–5, the overhanging rock collapses and seals off the cave. You can now make your way back to the other tunnel by turning to 284.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 0–5\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"32\",\n      \"edge_text\": \"If the number you have picked is 6–9, the rock does not fall and you must fight the Kalkoth. Turn to 32.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 6–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4718,
+      "completion_tokens": 261,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-142",
+  "elapsed_s": 0.34,
+  "text_chars": 484
+}

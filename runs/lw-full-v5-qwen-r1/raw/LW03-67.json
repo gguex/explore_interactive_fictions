@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "328",
+        "edge_text": "If you have a Rope, you can lower it through the portal and help the man to climb out of his cell by turning to 328.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Rope",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "166",
+        "edge_text": "If you do not possess a Rope, or if you do not want to help him, you can continue along the corridor towards the stairs by turning to 166.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "selfish",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"328\",\n      \"edge_text\": \"If you have a Rope, you can lower it through the portal and help the man to climb out of his cell by turning to 328.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a Rope\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"166\",\n      \"edge_text\": \"If you do not possess a Rope, or if you do not want to help him, you can continue along the corridor towards the stairs by turning to 166.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"selfish\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4828,
+      "completion_tokens": 241,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-67",
+  "elapsed_s": 0.34,
+  "text_chars": 922
+}

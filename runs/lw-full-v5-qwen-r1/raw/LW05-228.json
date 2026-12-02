@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "352",
+        "edge_text": "If you wish to climb up a vine to the walkway and escape through the open stone door, turn to 352.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "332",
+        "edge_text": "If you wish to search for an exit from the arboretum at ground level, turn to 332.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"352\",\n      \"edge_text\": \"If you wish to climb up a vine to the walkway and escape through the open stone door, turn to 352.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"332\",\n      \"edge_text\": \"If you wish to search for an exit from the arboretum at ground level, turn to 332.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4730,
+      "completion_tokens": 226,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-228",
+  "elapsed_s": 0.39,
+  "text_chars": 556
+}

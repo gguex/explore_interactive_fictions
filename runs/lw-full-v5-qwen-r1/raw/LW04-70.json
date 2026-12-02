@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "305",
+        "edge_text": "If you possess an Onyx Medallion, turn to 305.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess an Onyx Medallion",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "49",
+        "edge_text": "If you have the Kai Discipline of Camouflage and have reached the Kai Rank of Guardian or higher, turn to 49.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Camouflage and have reached the Kai Rank of Guardian or higher",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "159",
+        "edge_text": "If you do not have this Special Item or this Discipline and Kai Rank, dive into the tall crops and hide by turning to 159.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this Special Item or this Discipline and Kai Rank",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"305\",\n      \"edge_text\": \"If you possess an Onyx Medallion, turn to 305.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess an Onyx Medallion\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"49\",\n      \"edge_text\": \"If you have the Kai Discipline of Camouflage and have reached the Kai Rank of Guardian or higher, turn to 49.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Camouflage and have reached the Kai Rank of Guardian or higher\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"159\",\n      \"edge_text\": \"If you do not have this Special Item or this Discipline and Kai Rank, dive into the tall crops and hide by turning to 159.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this Special Item or this Discipline and Kai Rank\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4826,
+      "completion_tokens": 352,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-70",
+  "elapsed_s": 0.3,
+  "text_chars": 1039
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "79",
+        "edge_text": "If you possess a Potion of Black Graveweed, turn to 79.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Potion of Black Graveweed",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "157",
+        "edge_text": "If you possess a Potion of Green Gallowbrush, turn to 157.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Potion of Green Gallowbrush",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "270",
+        "edge_text": "If you do not possess either of these potions, you can open the secret door and launch a surprise attack upon the unarmed Ice Barbarians, by turning to 270.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess either of these potions",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"79\",\n      \"edge_text\": \"If you possess a Potion of Black Graveweed, turn to 79.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Potion of Black Graveweed\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"157\",\n      \"edge_text\": \"If you possess a Potion of Green Gallowbrush, turn to 157.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Potion of Green Gallowbrush\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"270\",\n      \"edge_text\": \"If you do not possess either of these potions, you can open the secret door and launch a surprise attack upon the unarmed Ice Barbarians, by turning to 270.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess either of these potions\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4951,
+      "completion_tokens": 337,
+      "elapsed_s": 0.99,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-44",
+  "elapsed_s": 0.99,
+  "text_chars": 1224
+}

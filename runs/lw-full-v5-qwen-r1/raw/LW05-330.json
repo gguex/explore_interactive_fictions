@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "243",
+        "edge_text": "If you win the combat and it lasts for 2 rounds or less, turn to 243.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat and it lasts for 2 rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed and victory"
+      },
+      {
+        "target_id": "394",
+        "edge_text": "If the combat lasts more than 2 rounds, do not continue the combat but turn immediately to 394.",
+        "transition_type": "conditional",
+        "realisation_value": "If the combat lasts more than 2 rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"243\",\n      \"edge_text\": \"If you win the combat and it lasts for 2 rounds or less, turn to 243.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat and it lasts for 2 rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed and victory\"\n    },\n    {\n      \"target_id\": \"394\",\n      \"edge_text\": \"If the combat lasts more than 2 rounds, do not continue the combat but turn immediately to 394.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the combat lasts more than 2 rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4710,
+      "completion_tokens": 252,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-330",
+  "elapsed_s": 0.25,
+  "text_chars": 409
+}

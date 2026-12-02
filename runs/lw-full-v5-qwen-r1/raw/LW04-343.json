@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "194",
+        "edge_text": "If your total is now −2–6, turn to 194.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now −2–6",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The outcome depends on a Random Number Table roll modified by the player's current ENDURANCE (add 3 if ENDURANCE >= 20, deduct 2 if ENDURANCE <= 12)."
+      },
+      {
+        "target_id": "61",
+        "edge_text": "If it is 7–12, turn to 61.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 7–12",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The outcome depends on a Random Number Table roll modified by the player's current ENDURANCE (add 3 if ENDURANCE >= 20, deduct 2 if ENDURANCE <= 12)."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"194\",\n      \"edge_text\": \"If your total is now −2–6, turn to 194.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now −2–6\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The outcome depends on a Random Number Table roll modified by the player's current ENDURANCE (add 3 if ENDURANCE >= 20, deduct 2 if ENDURANCE <= 12).\"\n    },\n    {\n      \"target_id\": \"61\",\n      \"edge_text\": \"If it is 7–12, turn to 61.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 7–12\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The outcome depends on a Random Number Table roll modified by the player's current ENDURANCE (add 3 if ENDURANCE >= 20, deduct 2 if ENDURANCE <= 12).\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4831,
+      "completion_tokens": 299,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-343",
+  "elapsed_s": 0.24,
+  "text_chars": 953
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "363",
+        "edge_text": "If your total score is 4 or less, turn to 363.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is 4 or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The score is modified by Kai rank (Guardian or higher: -2) and Kai Discipline (Hunting: -1)"
+      },
+      {
+        "target_id": "259",
+        "edge_text": "If your score is 5–9, turn to 259.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your score is 5–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The score is modified by Kai rank (Guardian or higher: -2) and Kai Discipline (Hunting: -1)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"363\",\n      \"edge_text\": \"If your total score is 4 or less, turn to 363.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is 4 or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The score is modified by Kai rank (Guardian or higher: -2) and Kai Discipline (Hunting: -1)\"\n    },\n    {\n      \"target_id\": \"259\",\n      \"edge_text\": \"If your score is 5–9, turn to 259.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your score is 5–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The score is modified by Kai rank (Guardian or higher: -2) and Kai Discipline (Hunting: -1)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4736,
+      "completion_tokens": 267,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-301",
+  "elapsed_s": 0.28,
+  "text_chars": 563
+}

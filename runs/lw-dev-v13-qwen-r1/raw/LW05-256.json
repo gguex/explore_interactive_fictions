@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "307",
+        "edge_text": "If you wish to ask her if she is Soushilla (only if you have heard that name before), turn to 307.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": "Implicitly only available if you have heard the name Soushilla before"
+      },
+      {
+        "target_id": "314",
+        "edge_text": "If you wish to ask her if she knows were Tipasa the Wanderer can be found, turn to 314.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"307\",\n      \"edge_text\": \"If you wish to ask her if she is Soushilla (only if you have heard that name before), turn to 307.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": \"Implicitly only available if you have heard the name Soushilla before\"\n    },\n    {\n      \"target_id\": \"314\",\n      \"edge_text\": \"If you wish to ask her if she knows were Tipasa the Wanderer can be found, turn to 314.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5586,
+      "completion_tokens": 243,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-256",
+  "elapsed_s": 0.32,
+  "text_chars": 439
+}

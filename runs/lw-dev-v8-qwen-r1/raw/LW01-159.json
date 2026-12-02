@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "191",
+        "edge_text": "You must fight him by turning to 191.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": "The text uses 'must' for both options, implying a forced binary choice. According to the codebook rule: 'Mandatory reckless maneuvers win: fight vs jump or dive to escape → fight = cautious.' Fighting is considered the safer/cautious option compared to jumping from a moving vehicle."
+      },
+      {
+        "target_id": "234",
+        "edge_text": "Or you must jump clear of the speeding caravan. Turn to 234.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": "The text uses 'must' for both options, implying a forced binary choice. Jumping from a speeding caravan is a physically dangerous maneuver."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"191\",\n      \"edge_text\": \"You must fight him by turning to 191.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": \"The text uses 'must' for both options, implying a forced binary choice. According to the codebook rule: 'Mandatory reckless maneuvers win: fight vs jump or dive to escape → fight = cautious.' Fighting is considered the safer/cautious option compared to jumping from a moving vehicle.\"\n    },\n    {\n      \"target_id\": \"234\",\n      \"edge_text\": \"Or you must jump clear of the speeding caravan. Turn to 234.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": \"The text uses 'must' for both options, implying a forced binary choice. Jumping from a speeding caravan is a physically dangerous maneuver.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4726,
+      "completion_tokens": 290,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-159",
+  "elapsed_s": 0.3,
+  "text_chars": 297
+}

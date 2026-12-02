@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "223",
+        "edge_text": "If you have the Kai Discipline of Mindshield, turn to 223.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mindshield",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "379",
+        "edge_text": "If you do not have this skill, turn to 379.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"223\",\n      \"edge_text\": \"If you have the Kai Discipline of Mindshield, turn to 223.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Mindshield\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"379\",\n      \"edge_text\": \"If you do not have this skill, turn to 379.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4743,
+      "completion_tokens": 211,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-278",
+  "elapsed_s": 0.28,
+  "text_chars": 615
+}

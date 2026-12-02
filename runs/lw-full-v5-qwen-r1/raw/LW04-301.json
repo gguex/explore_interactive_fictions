@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "106",
+        "edge_text": "If you possess the Kai Discipline of Animal Kinship, turn to 106.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "236",
+        "edge_text": "If you do not possess this skill, turn to 236.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"106\",\n      \"edge_text\": \"If you possess the Kai Discipline of Animal Kinship, turn to 106.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"236\",\n      \"edge_text\": \"If you do not possess this skill, turn to 236.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4662,
+      "completion_tokens": 213,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-301",
+  "elapsed_s": 0.24,
+  "text_chars": 262
+}

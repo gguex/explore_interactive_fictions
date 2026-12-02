@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "138",
+        "edge_text": "If your total is now 0–7, turn to 138.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–7",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Random roll modified by Kai Discipline (Camouflage +4)"
+      },
+      {
+        "target_id": "244",
+        "edge_text": "If your total is 8–13, turn to 244.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is 8–13",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Random roll modified by Kai Discipline (Camouflage +4)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"138\",\n      \"edge_text\": \"If your total is now 0–7, turn to 138.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–7\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Random roll modified by Kai Discipline (Camouflage +4)\"\n    },\n    {\n      \"target_id\": \"244\",\n      \"edge_text\": \"If your total is 8–13, turn to 244.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is 8–13\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Random roll modified by Kai Discipline (Camouflage +4)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5937,
+      "completion_tokens": 241,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-309",
+  "elapsed_s": 0.28,
+  "text_chars": 1199
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "286",
+        "edge_text": "You may evade at any stage of the combat by diving into the sea. Turn to 286.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "120",
+        "edge_text": "If you kill them both in combat, you can then jump to the deck of a nearby Durenese ship by turning to 120.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill them both in combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"286\",\n      \"edge_text\": \"You may evade at any stage of the combat by diving into the sea. Turn to 286.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"120\",\n      \"edge_text\": \"If you kill them both in combat, you can then jump to the deck of a nearby Durenese ship by turning to 120.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you kill them both in combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4731,
+      "completion_tokens": 228,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-185",
+  "elapsed_s": 0.3,
+  "text_chars": 455
+}

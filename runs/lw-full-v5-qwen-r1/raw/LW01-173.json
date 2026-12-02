@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "158",
+        "edge_text": "If you have a Silver Key, you may try to open the door by turning to 158.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have a Silver Key",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "259",
+        "edge_text": "If you do not possess a Silver Key, turn to 259.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess a Silver Key",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"158\",\n      \"edge_text\": \"If you have a Silver Key, you may try to open the door by turning to 158.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have a Silver Key\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"259\",\n      \"edge_text\": \"If you do not possess a Silver Key, turn to 259.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess a Silver Key\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4674,
+      "completion_tokens": 215,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-173",
+  "elapsed_s": 0.27,
+  "text_chars": 304
+}

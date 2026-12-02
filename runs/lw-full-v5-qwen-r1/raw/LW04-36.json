@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "155",
+        "edge_text": "If you win this combat in 3 rounds or less, turn to 155.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win this combat in 3 rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      },
+      {
+        "target_id": "277",
+        "edge_text": "If you win the combat in more than 3 rounds, turn to 277.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat in more than 3 rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on a rare condition : combat speed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"155\",\n      \"edge_text\": \"If you win this combat in 3 rounds or less, turn to 155.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win this combat in 3 rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    },\n    {\n      \"target_id\": \"277\",\n      \"edge_text\": \"If you win the combat in more than 3 rounds, turn to 277.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat in more than 3 rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on a rare condition : combat speed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4809,
+      "completion_tokens": 241,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-36",
+  "elapsed_s": 0.24,
+  "text_chars": 881
+}

@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "308",
+        "edge_text": "If you have the Kai Discipline of Animal Kinship, turn to 308.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Animal Kinship",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "319",
+        "edge_text": "If you possess an Onyx Medallion, turn to 319.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess an Onyx Medallion",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "287",
+        "edge_text": "If your total is now 8–11, turn to 287.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 8–11",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if neither Animal Kinship nor Onyx Medallion is possessed"
+      },
+      {
+        "target_id": "240",
+        "edge_text": "If your total is 4–7, turn to 240.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is 4–7",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if neither Animal Kinship nor Onyx Medallion is possessed"
+      },
+      {
+        "target_id": "370",
+        "edge_text": "If your total is 1–3, turn to 370.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is 1–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if neither Animal Kinship nor Onyx Medallion is possessed"
+      },
+      {
+        "target_id": "257",
+        "edge_text": "If your total is 0, turn to 257.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is 0",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if neither Animal Kinship nor Onyx Medallion is possessed"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"308\",\n      \"edge_text\": \"If you have the Kai Discipline of Animal Kinship, turn to 308.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Animal Kinship\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"319\",\n      \"edge_text\": \"If you possess an Onyx Medallion, turn to 319.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess an Onyx Medallion\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"287\",\n      \"edge_text\": \"If your total is now 8–11, turn to 287.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 8–11\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if neither Animal Kinship nor Onyx Medallion is possessed\"\n    },\n    {\n      \"target_id\": \"240\",\n      \"edge_text\": \"If your total is 4–7, turn to 240.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is 4–7\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if neither Animal Kinship nor Onyx Medallion is possessed\"\n    },\n    {\n      \"target_id\": \"370\",\n      \"edge_text\": \"If your total is 1–3, turn to 370.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is 1–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if neither Animal Kinship nor Onyx Medallion is possessed\"\n    },\n    {\n      \"target_id\": \"257\",\n      \"edge_text\": \"If your total is 0, turn to 257.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is 0\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if neither Animal Kinship nor Onyx Medallion is possessed\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4868,
+      "completion_tokens": 681,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-224",
+  "elapsed_s": 0.39,
+  "text_chars": 996
+}

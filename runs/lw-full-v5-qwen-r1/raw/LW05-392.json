@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "364",
+        "edge_text": "If your total score is now below 7, turn to 364.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now below 7",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by ENDURANCE and Kai rank"
+      },
+      {
+        "target_id": "218",
+        "edge_text": "If your total score is now 7 or above, turn to 218.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 7 or above",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by ENDURANCE and Kai rank"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"364\",\n      \"edge_text\": \"If your total score is now below 7, turn to 364.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now below 7\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by ENDURANCE and Kai rank\"\n    },\n    {\n      \"target_id\": \"218\",\n      \"edge_text\": \"If your total score is now 7 or above, turn to 218.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 7 or above\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by ENDURANCE and Kai rank\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4742,
+      "completion_tokens": 245,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-392",
+  "elapsed_s": 0.25,
+  "text_chars": 543
+}

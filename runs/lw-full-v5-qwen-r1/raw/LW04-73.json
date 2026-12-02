@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "283",
+        "edge_text": "If you possess a Flask of Holy Water, turn to 283.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Flask of Holy Water",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "325",
+        "edge_text": "If you do not possess this item, turn to 325.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this item",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"283\",\n      \"edge_text\": \"If you possess a Flask of Holy Water, turn to 283.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Flask of Holy Water\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"325\",\n      \"edge_text\": \"If you do not possess this item, turn to 325.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this item\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4682,
+      "completion_tokens": 209,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-73",
+  "elapsed_s": 0.3,
+  "text_chars": 337
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "217",
+        "edge_text": "If you successfully reduce the Itikar’s ENDURANCE points to zero or below, turn to 217.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is the only path; failure implies death/end of mission not explicitly linked to another paragraph in this text."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"217\",\n      \"edge_text\": \"If you successfully reduce the Itikar’s ENDURANCE points to zero or below, turn to 217.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is the only path; failure implies death/end of mission not explicitly linked to another paragraph in this text.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4779,
+      "completion_tokens": 136,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-240",
+  "elapsed_s": 0.39,
+  "text_chars": 763
+}

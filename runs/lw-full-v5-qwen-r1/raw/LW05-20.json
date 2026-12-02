@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "142",
+        "edge_text": "If you wish to evade combat at any time by jumping into the sea, turn to 142.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "176",
+        "edge_text": "If you wish to evade combat by surrendering, turn to 176.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "125",
+        "edge_text": "If you win the combat in three rounds or less, turn to 125.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat in three rounds or less",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "82",
+        "edge_text": "If the fight lasts longer than three rounds, do not continue the combat but turn immediately to 82.",
+        "transition_type": "conditional",
+        "realisation_value": "If the fight lasts longer than three rounds",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "161",
+        "edge_text": "If you lose the combat, turn to 161.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"142\",\n      \"edge_text\": \"If you wish to evade combat at any time by jumping into the sea, turn to 142.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"176\",\n      \"edge_text\": \"If you wish to evade combat by surrendering, turn to 176.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"125\",\n      \"edge_text\": \"If you win the combat in three rounds or less, turn to 125.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat in three rounds or less\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"82\",\n      \"edge_text\": \"If the fight lasts longer than three rounds, do not continue the combat but turn immediately to 82.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the fight lasts longer than three rounds\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"161\",\n      \"edge_text\": \"If you lose the combat, turn to 161.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose the combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4750,
+      "completion_tokens": 514,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-20",
+  "elapsed_s": 0.32,
+  "text_chars": 572
+}

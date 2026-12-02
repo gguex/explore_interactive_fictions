@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "40",
+        "edge_text": "If you win the combat, turn to 40.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is not a choice; the player must fight. The text implies death if lost, but only provides a transition for winning. Since there is only one <choice> tag, it is categorized as forced."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"40\",\n      \"edge_text\": \"If you win the combat, turn to 40.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is not a choice; the player must fight. The text implies death if lost, but only provides a transition for winning. Since there is only one <choice> tag, it is categorized as forced.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4729,
+      "completion_tokens": 142,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-110",
+  "elapsed_s": 0.26,
+  "text_chars": 532
+}

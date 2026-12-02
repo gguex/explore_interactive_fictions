@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "135",
+        "edge_text": "If you possess a Blue Stone Disc, turn to 135.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess a Blue Stone Disc",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "330",
+        "edge_text": "If you do not have this item, you will have to return along the corridor and head south by turning to 330.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this item",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"135\",\n      \"edge_text\": \"If you possess a Blue Stone Disc, turn to 135.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess a Blue Stone Disc\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"330\",\n      \"edge_text\": \"If you do not have this item, you will have to return along the corridor and head south by turning to 330.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this item\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5750,
+      "completion_tokens": 219,
+      "elapsed_s": 0.36,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-104",
+  "elapsed_s": 0.36,
+  "text_chars": 354
+}

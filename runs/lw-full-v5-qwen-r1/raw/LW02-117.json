@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "37",
+        "edge_text": "If you wish to ride inside, pay the driver 3 Gold Crowns and turn to 37.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "148",
+        "edge_text": "If you would prefer to ride on the roof, pay him 1 Gold Crown and turn to 148.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "292",
+        "edge_text": "If you cannot pay the fare, you must let the coach continue and begin your journey on foot. Turn to 292.",
+        "transition_type": "conditional",
+        "realisation_value": "If you cannot pay the fare",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"37\",\n      \"edge_text\": \"If you wish to ride inside, pay the driver 3 Gold Crowns and turn to 37.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"148\",\n      \"edge_text\": \"If you would prefer to ride on the roof, pay him 1 Gold Crown and turn to 148.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"292\",\n      \"edge_text\": \"If you cannot pay the fare, you must let the coach continue and begin your journey on foot. Turn to 292.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you cannot pay the fare\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4764,
+      "completion_tokens": 327,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-117",
+  "elapsed_s": 0.38,
+  "text_chars": 650
+}

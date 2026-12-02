@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "320",
+        "edge_text": "Continue your adventure by turning to 320.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat outcome paragraph. The text states 'you must fight it to the death' and 'If you win the combat... Continue your adventure'. Since there is only one <choice> tag, it is categorized as forced. It implies the player has already won the combat described in the paragraph."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"320\",\n      \"edge_text\": \"Continue your adventure by turning to 320.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat outcome paragraph. The text states 'you must fight it to the death' and 'If you win the combat... Continue your adventure'. Since there is only one <choice> tag, it is categorized as forced. It implies the player has already won the combat described in the paragraph.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4964,
+      "completion_tokens": 160,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-106",
+  "elapsed_s": 0.38,
+  "text_chars": 1581
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "293",
+        "edge_text": "If at any time during this combat you pick a 1 from the Random Number Table, you lose your balance and fall. Turn to 293.",
+        "transition_type": "stochastic",
+        "realisation_value": "If at any time during this combat you pick a 1 from the Random Number Table",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "207",
+        "edge_text": "If you win the combat and decide to search the sentry’s body, turn to 207.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat and decide to search the sentry’s body",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "224",
+        "edge_text": "If you win but decide to ignore the body and hurry into the Itikar’s pen, turn to 224.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win but decide to ignore the body and hurry into the Itikar’s pen",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"293\",\n      \"edge_text\": \"If at any time during this combat you pick a 1 from the Random Number Table, you lose your balance and fall. Turn to 293.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If at any time during this combat you pick a 1 from the Random Number Table\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"207\",\n      \"edge_text\": \"If you win the combat and decide to search the sentry’s body, turn to 207.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat and decide to search the sentry’s body\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"224\",\n      \"edge_text\": \"If you win but decide to ignore the body and hurry into the Itikar’s pen, turn to 224.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win but decide to ignore the body and hurry into the Itikar’s pen\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4812,
+      "completion_tokens": 368,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-357",
+  "elapsed_s": 0.25,
+  "text_chars": 848
+}

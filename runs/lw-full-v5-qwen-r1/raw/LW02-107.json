@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "74",
+        "edge_text": "If you have the Kai Discipline of Healing, turn to 74.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Healing",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "294",
+        "edge_text": "If you do not possess this skill, turn to 294.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not possess this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"74\",\n      \"edge_text\": \"If you have the Kai Discipline of Healing, turn to 74.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Healing\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"294\",\n      \"edge_text\": \"If you do not possess this skill, turn to 294.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not possess this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4720,
+      "completion_tokens": 207,
+      "elapsed_s": 0.38,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-107",
+  "elapsed_s": 0.38,
+  "text_chars": 530
+}

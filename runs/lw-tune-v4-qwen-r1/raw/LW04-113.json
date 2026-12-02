@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "166",
+        "edge_text": "If you have reached the Kai rank of Warmarn, turn to 166.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have reached the Kai rank of Warmarn",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "14",
+        "edge_text": "If you have yet to reach this level of Kai training, you can launch a surprise attack on the bandits and turn to 14.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have yet to reach this level of Kai training",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "316",
+        "edge_text": "If you would rather try to sneak across the river under the cover of the many large boulders that divert the watercourse, turn to 316.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": null
+      },
+      {
+        "target_id": "232",
+        "edge_text": "If you would rather avoid crossing here and head back the way you have just come, turn to 232.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"166\",\n      \"edge_text\": \"If you have reached the Kai rank of Warmarn, turn to 166.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have reached the Kai rank of Warmarn\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"14\",\n      \"edge_text\": \"If you have yet to reach this level of Kai training, you can launch a surprise attack on the bandits and turn to 14.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have yet to reach this level of Kai training\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"316\",\n      \"edge_text\": \"If you would rather try to sneak across the river under the cover of the many large boulders that divert the watercourse, turn to 316.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"232\",\n      \"edge_text\": \"If you would rather avoid crossing here and head back the way you have just come, turn to 232.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4913,
+      "completion_tokens": 448,
+      "elapsed_s": 0.46,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-113",
+  "elapsed_s": 0.46,
+  "text_chars": 1221
+}

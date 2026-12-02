@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "165",
+        "edge_text": "If you sustain a higher ENDURANCE point loss than the enemy in this one round of combat, turn to 165.",
+        "transition_type": "conditional",
+        "realisation_value": "If you sustain a higher ENDURANCE point loss than the enemy in this one round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "271",
+        "edge_text": "If the Ice Barbarian scout loses more ENDURANCE points than you in this one round of combat, turn to 271.",
+        "transition_type": "conditional",
+        "realisation_value": "If the Ice Barbarian scout loses more ENDURANCE points than you in this one round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "337",
+        "edge_text": "If you both lose exactly the same number of ENDURANCE points in this one round of combat, turn to 337.",
+        "transition_type": "conditional",
+        "realisation_value": "If you both lose exactly the same number of ENDURANCE points in this one round of combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"165\",\n      \"edge_text\": \"If you sustain a higher ENDURANCE point loss than the enemy in this one round of combat, turn to 165.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you sustain a higher ENDURANCE point loss than the enemy in this one round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"271\",\n      \"edge_text\": \"If the Ice Barbarian scout loses more ENDURANCE points than you in this one round of combat, turn to 271.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the Ice Barbarian scout loses more ENDURANCE points than you in this one round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"337\",\n      \"edge_text\": \"If you both lose exactly the same number of ENDURANCE points in this one round of combat, turn to 337.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you both lose exactly the same number of ENDURANCE points in this one round of combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4741,
+      "completion_tokens": 378,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-158",
+  "elapsed_s": 0.34,
+  "text_chars": 559
+}

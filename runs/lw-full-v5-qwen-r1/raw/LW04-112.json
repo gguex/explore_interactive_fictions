@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "42",
+        "edge_text": "If your total score is now −3–4, turn to 42.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now −3–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The outcome depends on a random roll modified by the player's current ENDURANCE points."
+      },
+      {
+        "target_id": "303",
+        "edge_text": "If it is 5–12, turn to 303.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 5–12",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The outcome depends on a random roll modified by the player's current ENDURANCE points."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"42\",\n      \"edge_text\": \"If your total score is now −3–4, turn to 42.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now −3–4\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The outcome depends on a random roll modified by the player's current ENDURANCE points.\"\n    },\n    {\n      \"target_id\": \"303\",\n      \"edge_text\": \"If it is 5–12, turn to 303.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 5–12\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The outcome depends on a random roll modified by the player's current ENDURANCE points.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4711,
+      "completion_tokens": 251,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-112",
+  "elapsed_s": 0.29,
+  "text_chars": 410
+}

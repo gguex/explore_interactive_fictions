@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "176",
+        "edge_text": "If the number you have picked is 0–6, you are lucky. You drag yourself from the icy water and lie exhausted on the bank. Lose 3 ENDURANCE points and turn to 176.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Loss of 3 ENDURANCE points during the transition. Although phrased as a conditional check on a random number, there is only one <choice> tag in the paragraph, making it a forced transition according to the critical rule."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"176\",\n      \"edge_text\": \"If the number you have picked is 0–6, you are lucky. You drag yourself from the icy water and lie exhausted on the bank. Lose 3 ENDURANCE points and turn to 176.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Loss of 3 ENDURANCE points during the transition. Although phrased as a conditional check on a random number, there is only one <choice> tag in the paragraph, making it a forced transition according to the critical rule.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4699,
+      "completion_tokens": 181,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-94",
+  "elapsed_s": 0.24,
+  "text_chars": 432
+}

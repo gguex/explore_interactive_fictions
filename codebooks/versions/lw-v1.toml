@@ -1,0 +1,290 @@
+# Lone Wolf, books 1 to 5 (the Kai series): the outgoing transitions of each paragraph.
+# Version 0 of the project "lw" (2026-12-01): the instruction frozen for book 1 on that day
+# (codebooks/versions/lw01-v3.toml, tabularium docs/experiment_log.md, E44), taken as the
+# starting point of the tuning on the five books. Same rules, same seven examples, all
+# from book 1. Only what the corpus of five books requires differs: the title, the source,
+# the identifiers of the examples (LW01-1...), and show_part = false, so that the book is
+# not shown to the model and the instruction stays word for word that of version 3.
+# Version 1 (2026-12-01): one rule added to the definition of the risk, after the review of
+# the 32 risk disagreements of version 0 on the tuning sample of the five books (E46): the
+# risk ranks the choices of a paragraph against each other. It answers the paragraphs where
+# the model gave the same pole to every choice, and writes the convention that choices the
+# text does not distinguish are all neutral.
+
+[project]
+title = "Lone Wolf, books 1 to 5: transitions between paragraphs"
+unit = "paragraph"
+language = "en"
+context = "Paragraphs from the \"Lone Wolf\" gamebooks. The task is to extract all outgoing transitions (edges) from each paragraph to other paragraphs, and to categorize them."
+unit_definition = "a numbered paragraph of the book. Its transitions to other paragraphs are strictly enclosed in <choice> tags."
+show_title = false
+show_part = false
+corpus_source = "Joe Dever, Lone Wolf books 1 to 5 (Flight from the Dark, Fire on the Water, The Caverns of Kalte, The Chasm of Doom, Shadow on the Sand), Project Aon editions; data/raw/LW0n/sections"
+corpus_license = "Project Aon License"
+model = "Qwen/Qwen3.6-27B"
+temperature = 0.0
+seed = 0
+
+[project.text]
+preamble_research = "You are an expert data analyst specializing in interactive fiction and gamebook network topology. You read a text (unit of analysis: {unit}) and fill in a record by answering the questions of the codebook below."
+
+[[variables]]
+name = "edges"
+type = "list"
+question = "List every outgoing transition (edge) of the paragraph: one item per <choice> tag, in the order of the tags."
+definition = "Edges are strictly enclosed in <choice> tags; if there is no <choice> tag, the list is empty. The three semantic fields (semantic_risk, semantic_morality, semantic_action) are evaluated only if transition_type is explicit_choice; otherwise they are null."
+key = "target_id"
+
+[[variables.fields]]
+name = "target_id"
+type = "short text"
+question = "The number of the paragraph this choice leads to."
+allow_unknown = false
+
+[[variables.fields]]
+name = "edge_text"
+type = "short text"
+question = "The whole text inside the <choice> tag, copied exactly."
+allow_unknown = false
+
+[[variables.fields]]
+name = "transition_type"
+type = "category"
+question = "What kind of transition is it?"
+definition = "CRITICAL RULE: If there is ONLY ONE <choice> tag in the entire paragraph, you MUST categorize it as \"forced\", regardless of the narrative phrasing."
+
+[[variables.fields.categories]]
+value = "explicit_choice"
+definition = "a standard player decision. Only applicable if there are 2 or more choices in the paragraph."
+
+[[variables.fields.categories]]
+value = "forced"
+definition = "an automatic progression."
+include = "CRITICAL RULE: if there is ONLY ONE <choice> tag in the entire paragraph, the transition is forced, regardless of the narrative phrasing."
+
+[[variables.fields.categories]]
+value = "stochastic"
+definition = "a condition based on a random roll (e.g., the Random Number Table)."
+
+[[variables.fields.categories]]
+value = "conditional"
+definition = "a condition based on a Kai discipline, an object, endurance, or a combat outcome."
+include = "If there is only one other choice in the paragraph, it must be conditional as well."
+
+[[variables.fields.categories]]
+value = "complex"
+definition = "combats or choices that do not fit the categories above (e.g., risk of death)."
+
+[[variables.fields]]
+name = "realisation_value"
+type = "short text"
+question = "For a stochastic or conditional transition, the exact raw text triggering the condition."
+definition = "Only for transition_type stochastic or conditional; otherwise null."
+
+[[variables.fields]]
+name = "semantic_risk"
+type = "category"
+question = "How risky is this choice? Only for an explicit_choice; otherwise null."
+definition = "CONTRASTIVE EVALUATION: Evaluate choices together and relatively. Maximize the semantic distance between options. Assigning a non-neutral value to one choice strongly biases the remaining choices towards the opposite pole, forcing them to occupy the full available spectrum. In practice, when a paragraph has two or more explicit choices: if one of them is cautious or reckless, at least one other MUST take the opposite value; all of them are neutral only when none is safer or riskier than the others. The value ranks the choices of a paragraph against each other. When every choice is dangerous, the least dangerous is cautious and the most dangerous reckless; when they are equally dangerous, or when the text does not distinguish them, all are neutral. The explicit choices of a paragraph never all take the same non-neutral value, even when each of them matches a rule given below for reckless. DANGEROUS FANTASY SETTING BIAS: you are analyzing a highly lethal dark fantasy environment full of hidden traps and dark magic."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "cautious"
+
+[[variables.fields.categories]]
+value = "neutral"
+
+[[variables.fields.categories]]
+value = "reckless"
+include = "Entering dangerous places, interacting with artifacts, opening containers, or activating unknown mechanisms MUST be reckless, regardless of apparent safety. Executing physically dangerous maneuvers (e.g., jumping from heights, navigating treacherous terrain) MUST be reckless, even if the goal is to escape combat. Willingly approaching unidentified creatures or armed strangers MUST be reckless."
+
+[[variables.fields]]
+name = "semantic_morality"
+type = "category"
+question = "What is the moral stance of this choice? Only for an explicit_choice; otherwise null."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "selfish"
+definition = "prioritizing own survival or greed."
+
+[[variables.fields.categories]]
+value = "neutral"
+
+[[variables.fields.categories]]
+value = "noble"
+definition = "helping others or sacrificing for a cause."
+
+[[variables.fields]]
+name = "semantic_action"
+type = "category"
+question = "What kind of action does this choice involve? Only for an explicit_choice; otherwise null."
+allow_unknown = true
+
+[[variables.fields.categories]]
+value = "physical"
+definition = "actions driven by biomechanical effort, agility, brute force, or endurance (e.g., sprinting, lifting heavy obstacles, jumping, engaging in melee combat)."
+
+[[variables.fields.categories]]
+value = "tactical"
+definition = "actions driven by cognitive effort, observation, stealth, or deception (e.g., spying, searching a room for clues, creating a diversion, setting an ambush)."
+
+[[variables.fields.categories]]
+value = "neutral"
+definition = "routine, non-strenuous, or purely conversational actions (e.g., walking down a safe corridor, answering a simple question)."
+
+[[variables.fields]]
+name = "warnings"
+type = "short text"
+question = "A warning, only if the text is ambiguous, if there is an unusual mechanic in the paragraph, or if the paragraph structure is very unusual."
+definition = "If the extraction perfectly matches the standard rules: null."
+
+[[examples]]
+unit_id = "LW01-1"
+text = "You must make haste for you sense it is not safe to linger by the smoking remains of the ruined monastery. The black-winged beasts could return at any moment. You must set out for the Sommlending capital of Holmgard and tell the King the terrible news of the massacre: that the whole élite of Kai warriors, save yourself, have been slaughtered. Without the Kai Lords to lead her armies, Sommerlund will be at the mercy of their ancient enemy, the Darklords. Fighting back tears, you bid farewell to your dead kinsmen. Silently, you promise that their deaths will be avenged. You turn away from the ruins and carefully descend the steep track. At the foot of the hill, the path splits into two directions, both leading into a large wood. <choice>If you wish to use your Kai Discipline of Sixth Sense, turn to 141.</choice> <choice>If you wish to take the right path into the wood, turn to 85.</choice> <choice>If you wish to follow the left track, turn to 275.</choice>"
+
+[[examples.answer.edges]]
+target_id = "141"
+edge_text = "If you wish to use your Kai Discipline of Sixth Sense, turn to 141."
+transition_type = "conditional"
+realisation_value = "If you wish to use your Kai Discipline of Sixth Sense"
+
+[[examples.answer.edges]]
+target_id = "85"
+edge_text = "If you wish to take the right path into the wood, turn to 85."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+
+[[examples.answer.edges]]
+target_id = "275"
+edge_text = "If you wish to follow the left track, turn to 275."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+
+[[examples]]
+unit_id = "LW01-2"
+text = "As you dash through the thickening trees, the shouts of the Giaks begin to fade behind you. You have nearly outdistanced them completely, when you crash headlong into a tangle of low branches. Pick a number from the Random Number Table. <choice>If you have picked a number 0–4, turn to 343.</choice> <choice>If you have picked a number 5–9, turn to 276.</choice>"
+
+[[examples.answer.edges]]
+target_id = "343"
+edge_text = "If you have picked a number 0–4, turn to 343."
+transition_type = "stochastic"
+realisation_value = "If you have picked a number 0–4"
+
+[[examples.answer.edges]]
+target_id = "276"
+edge_text = "If you have picked a number 5–9, turn to 276."
+transition_type = "stochastic"
+realisation_value = "If you have picked a number 5–9"
+
+[[examples]]
+unit_id = "LW01-21"
+text = "You have ridden about two miles into the tangle of trees when the ground becomes very marshy. Pick a number from the Random Number Table. <choice>If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189.</choice> <choice>If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. Your horse gives one last despairing scream as its muzzle disappears into the bubbling mud. If you scored above 7, you drag yourself onto firm ground and turn to 189.</choice> <choice>If not, then this is your last chance! If you pick any number except a 9, the foul-smelling bog sucks you under and claims another victim. Your life and your mission end here. But if you have picked a 9, turn to 312.</choice>"
+
+[[examples.answer.edges]]
+target_id = "189"
+edge_text = "If it is below 5, your horse has suddenly plunged into thick mud up to its belly. If the number is 5 or above, you manage to steer clear of the morass and may now turn to 189."
+transition_type = "stochastic"
+realisation_value = "If it is below 5"
+
+[[examples.answer.edges]]
+target_id = "189"
+edge_text = "If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less, the mud engulfs you up to your armpits. Your horse gives one last despairing scream as its muzzle disappears into the bubbling mud. If you scored above 7, you drag yourself onto firm ground and turn to 189."
+transition_type = "stochastic"
+realisation_value = "If you are stuck, pick another number from the Random Number Table. If this time the number is 7 or less"
+warnings = "This choice is only possible if the first choice failed"
+
+[[examples.answer.edges]]
+target_id = "312"
+edge_text = "If not, then this is your last chance! If you pick any number except a 9, the foul-smelling bog sucks you under and claims another victim. Your life and your mission end here. But if you have picked a 9, turn to 312."
+transition_type = "stochastic"
+realisation_value = "If not, then this is your last chance! If you pick any number except a 9"
+warnings = "This choice is only possible if the first choice failed. Contain an implicit dead end (death)"
+
+[[examples]]
+unit_id = "LW01-97"
+text = "Ahead of you, you can see a fierce battle raging across a stone bridge. The clash of steel and the cries of men and beasts echo through the forest. In the midst of the fighting, you see Prince Pelathar, the King’s son. He is in combat with a large grey Gourgaz who is wielding a black axe above his scaly head. Suddenly, the Prince falls wounded—a black arrow in his side. <choice>If you wish to defend the fallen Prince, turn to 255.</choice> <choice>If you wish to run into the forest, turn to 306.</choice>"
+
+[[examples.answer.edges]]
+target_id = "255"
+edge_text = "If you wish to defend the fallen Prince, turn to 255."
+transition_type = "explicit_choice"
+semantic_risk = "reckless"
+semantic_morality = "noble"
+semantic_action = "physical"
+
+[[examples.answer.edges]]
+target_id = "306"
+edge_text = "If you wish to run into the forest, turn to 306."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "selfish"
+semantic_action = "physical"
+
+[[examples]]
+unit_id = "LW01-100"
+text = "The cold corridor suddenly makes an abrupt turning towards the east. You notice a greenish glow that lights the tunnel in the far distance. As you creep nearer you can see that the corridor opens out into a larger chamber. The strange light seems to emanate from a large bowl resting upon the top of a granite throne. On a plinth in front of the throne stands a statue. It looks like a winged serpent curved in the shape of an ‘S’. <choice>If you wish to sit on the throne, turn to 161.</choice> <choice>If you wish to examine the statue, turn to 133.</choice> <choice>If you wish to look for an exit from this chamber, turn to 257.</choice>"
+
+[[examples.answer.edges]]
+target_id = "161"
+edge_text = "If you wish to sit on the throne, turn to 161."
+transition_type = "explicit_choice"
+semantic_risk = "reckless"
+semantic_morality = "neutral"
+semantic_action = "neutral"
+
+[[examples.answer.edges]]
+target_id = "133"
+edge_text = "If you wish to examine the statue, turn to 133."
+transition_type = "explicit_choice"
+semantic_risk = "neutral"
+semantic_morality = "neutral"
+semantic_action = "tactical"
+
+[[examples.answer.edges]]
+target_id = "257"
+edge_text = "If you wish to look for an exit from this chamber, turn to 257."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "neutral"
+semantic_action = "tactical"
+
+[[examples]]
+unit_id = "LW01-276"
+text = "Reaching for your weapon you manage to hack your way through the tangle of wood and twisted branches to the clearer forest beyond. Your cloak is torn in several places and your right leg is badly bruised above the knee. <choice>Lose 1 ENDURANCE point and turn to 213.</choice>"
+
+[[examples.answer.edges]]
+target_id = "213"
+edge_text = "Lose 1 ENDURANCE point and turn to 213."
+transition_type = "forced"
+warnings = "Loss of 1 ENDURANCE point during the transition"
+
+[[examples]]
+unit_id = "LW01-339"
+text = "You quickly sidestep just as a long dagger shatters the glass top of the counter. A swarthy youth is attacking you and you must fight him. Robber: COMBAT SKILL 13   ENDURANCE 20 <choice>If you kill him within 4 rounds of Combat, turn to 94.</choice> <choice>If you are still fighting after 4 rounds of Combat, turn to 203.</choice> <choice>You may evade combat by escaping through the front door at any stage of the fight, by turning to 7.</choice>"
+
+[[examples.answer.edges]]
+target_id = "94"
+edge_text = "If you kill him within 4 rounds of Combat, turn to 94."
+transition_type = "conditional"
+realisation_value = "If you kill him within 4 rounds of Combat"
+warnings = "Based on a rare condition : combat speed"
+
+[[examples.answer.edges]]
+target_id = "203"
+edge_text = "If you are still fighting after 4 rounds of Combat, turn to 203."
+transition_type = "conditional"
+realisation_value = "If you are still fighting after 4 rounds of Combat"
+warnings = "Based on a rare condition : combat speed"
+
+[[examples.answer.edges]]
+target_id = "7"
+edge_text = "You may evade combat by escaping through the front door at any stage of the fight, by turning to 7."
+transition_type = "explicit_choice"
+semantic_risk = "cautious"
+semantic_morality = "neutral"
+semantic_action = "tactical"

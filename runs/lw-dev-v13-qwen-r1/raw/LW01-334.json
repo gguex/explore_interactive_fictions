@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "48",
+        "edge_text": "If you wish to use the Kai Discipline of Sixth Sense, turn to 48.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to use the Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "73",
+        "edge_text": "If you wish to use the Kai Discipline of Camouflage and wait for them to pass, turn to 73.",
+        "transition_type": "conditional",
+        "realisation_value": "If you wish to use the Kai Discipline of Camouflage and wait for them to pass",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "162",
+        "edge_text": "If you wish to approach them, turn to 162.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"48\",\n      \"edge_text\": \"If you wish to use the Kai Discipline of Sixth Sense, turn to 48.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to use the Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"73\",\n      \"edge_text\": \"If you wish to use the Kai Discipline of Camouflage and wait for them to pass, turn to 73.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you wish to use the Kai Discipline of Camouflage and wait for them to pass\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"162\",\n      \"edge_text\": \"If you wish to approach them, turn to 162.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5570,
+      "completion_tokens": 324,
+      "elapsed_s": 0.33,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-334",
+  "elapsed_s": 0.33,
+  "text_chars": 407
+}

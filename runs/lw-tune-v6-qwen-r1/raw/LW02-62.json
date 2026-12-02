@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "263",
+        "edge_text": "If you do not have the documents he requires or do not wish to show them to him, you will have to risk showing him the Seal of Hammerdal if you possess it. Turn to 263.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have the documents he requires or do not wish to show them to him, you will have to risk showing him the Seal of Hammerdal if you possess it",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is conditional on possessing the Seal of Hammerdal and lacking the documents. The text explicitly mentions 'risk', but the transition type is conditional based on item possession."
+      },
+      {
+        "target_id": "126",
+        "edge_text": "If you have collected the necessary documents on your quest, turn to 126.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have collected the necessary documents on your quest",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "318",
+        "edge_text": "If you do not have either the Seal or the documents, leave the room and return to the outer hall by turning to 318.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have either the Seal or the documents",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"263\",\n      \"edge_text\": \"If you do not have the documents he requires or do not wish to show them to him, you will have to risk showing him the Seal of Hammerdal if you possess it. Turn to 263.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have the documents he requires or do not wish to show them to him, you will have to risk showing him the Seal of Hammerdal if you possess it\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is conditional on possessing the Seal of Hammerdal and lacking the documents. The text explicitly mentions 'risk', but the transition type is conditional based on item possession.\"\n    },\n    {\n      \"target_id\": \"126\",\n      \"edge_text\": \"If you have collected the necessary documents on your quest, turn to 126.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have collected the necessary documents on your quest\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"318\",\n      \"edge_text\": \"If you do not have either the Seal or the documents, leave the room and return to the outer hall by turning to 318.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have either the Seal or the documents\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4850,
+      "completion_tokens": 418,
+      "elapsed_s": 0.33,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-62",
+  "elapsed_s": 0.33,
+  "text_chars": 805
+}

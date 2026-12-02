@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "151",
+        "edge_text": "If your total is now −1–7, turn to 151.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now −1–7",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by Kai rank (Guardian or higher deducts 1)"
+      },
+      {
+        "target_id": "175",
+        "edge_text": "If your total is now 8–9, turn to 175.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 8–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by Kai rank (Guardian or higher deducts 1)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"151\",\n      \"edge_text\": \"If your total is now −1–7, turn to 151.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now −1–7\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by Kai rank (Guardian or higher deducts 1)\"\n    },\n    {\n      \"target_id\": \"175\",\n      \"edge_text\": \"If your total is now 8–9, turn to 175.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 8–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by Kai rank (Guardian or higher deducts 1)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4709,
+      "completion_tokens": 253,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-15",
+  "elapsed_s": 0.32,
+  "text_chars": 427
+}

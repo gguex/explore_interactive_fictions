@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "230",
+        "edge_text": "If the number you pick is 0–2, turn to 230.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you pick is 0–2",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "190",
+        "edge_text": "If the number is 3–6, turn to 190.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number is 3–6",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "321",
+        "edge_text": "If the number is 7–9, turn to 321.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number is 7–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"230\",\n      \"edge_text\": \"If the number you pick is 0–2, turn to 230.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you pick is 0–2\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"190\",\n      \"edge_text\": \"If the number is 3–6, turn to 190.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number is 3–6\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"321\",\n      \"edge_text\": \"If the number is 7–9, turn to 321.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number is 7–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4712,
+      "completion_tokens": 317,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "294",
+  "elapsed_s": 0.41,
+  "text_chars": 494
+}

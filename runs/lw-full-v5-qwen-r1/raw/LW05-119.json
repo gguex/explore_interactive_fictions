@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "137",
+        "edge_text": "Turn to 137.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat outcome paragraph. The transition is forced because there is only one <choice> tag, despite the narrative implying a condition (winning the combat). Losing the combat is not presented as a separate choice option in this paragraph."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"137\",\n      \"edge_text\": \"Turn to 137.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat outcome paragraph. The transition is forced because there is only one <choice> tag, despite the narrative implying a condition (winning the combat). Losing the combat is not presented as a separate choice option in this paragraph.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4696,
+      "completion_tokens": 143,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-119",
+  "elapsed_s": 0.26,
+  "text_chars": 417
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "245",
+        "edge_text": "If you win the combat, turn to 245.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Implicit death condition if combat is lost, but only one explicit transition tag is present."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"245\",\n      \"edge_text\": \"If you win the combat, turn to 245.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Implicit death condition if combat is lost, but only one explicit transition tag is present.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4704,
+      "completion_tokens": 118,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-78",
+  "elapsed_s": 0.24,
+  "text_chars": 419
+}

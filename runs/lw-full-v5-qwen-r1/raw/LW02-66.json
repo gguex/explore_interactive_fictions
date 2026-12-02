@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "218",
+        "edge_text": "If you win the combat, turn to 218.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('You must fight him to the death'). There is only one choice tag, so it is forced. The text implies death if the player loses, but there is no explicit choice tag for losing."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"218\",\n      \"edge_text\": \"If you win the combat, turn to 218.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('You must fight him to the death'). There is only one choice tag, so it is forced. The text implies death if the player loses, but there is no explicit choice tag for losing.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4693,
+      "completion_tokens": 144,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-66",
+  "elapsed_s": 0.27,
+  "text_chars": 393
+}

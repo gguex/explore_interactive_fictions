@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "290",
+        "edge_text": "If you have the Kai Discipline of Hunting, turn to 290.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "36",
+        "edge_text": "If you wish to eat the hot food put before you, turn to 36.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": null
+      },
+      {
+        "target_id": "178",
+        "edge_text": "If you do not want to eat this food, you must eat a Meal or lose 3 ENDURANCE points and turn to 178.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": "Loss of 3 ENDURANCE points or consumption of a Meal during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"290\",\n      \"edge_text\": \"If you have the Kai Discipline of Hunting, turn to 290.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Hunting\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"36\",\n      \"edge_text\": \"If you wish to eat the hot food put before you, turn to 36.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"178\",\n      \"edge_text\": \"If you do not want to eat this food, you must eat a Meal or lose 3 ENDURANCE points and turn to 178.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": \"Loss of 3 ENDURANCE points or consumption of a Meal during the transition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4890,
+      "completion_tokens": 338,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-314",
+  "elapsed_s": 0.31,
+  "text_chars": 1222
+}

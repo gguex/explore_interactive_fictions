@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "347",
+        "edge_text": "If you lose more ENDURANCE points than the enemy in this one round combat, turn to 347.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose more ENDURANCE points than the enemy in this one round combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome condition"
+      },
+      {
+        "target_id": "327",
+        "edge_text": "If the enemy loses more ENDURANCE points than you, turn to 327.",
+        "transition_type": "conditional",
+        "realisation_value": "If the enemy loses more ENDURANCE points than you",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome condition"
+      },
+      {
+        "target_id": "271",
+        "edge_text": "If you both lose exactly the same number of ENDURANCE points, turn to 271.",
+        "transition_type": "conditional",
+        "realisation_value": "If you both lose exactly the same number of ENDURANCE points",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome condition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"347\",\n      \"edge_text\": \"If you lose more ENDURANCE points than the enemy in this one round combat, turn to 347.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose more ENDURANCE points than the enemy in this one round combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome condition\"\n    },\n    {\n      \"target_id\": \"327\",\n      \"edge_text\": \"If the enemy loses more ENDURANCE points than you, turn to 327.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If the enemy loses more ENDURANCE points than you\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome condition\"\n    },\n    {\n      \"target_id\": \"271\",\n      \"edge_text\": \"If you both lose exactly the same number of ENDURANCE points, turn to 271.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you both lose exactly the same number of ENDURANCE points\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome condition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4931,
+      "completion_tokens": 354,
+      "elapsed_s": 0.39,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-244",
+  "elapsed_s": 0.39,
+  "text_chars": 1408
+}

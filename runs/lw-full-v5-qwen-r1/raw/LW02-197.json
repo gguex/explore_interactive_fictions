@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "78",
+        "edge_text": "If the number you have picked is 1–4, turn to 78.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you have picked is 1–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "141",
+        "edge_text": "If the number is 5–9, turn to 141.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number is 5–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "247",
+        "edge_text": "If the number is 0, turn to 247.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number is 0",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"78\",\n      \"edge_text\": \"If the number you have picked is 1–4, turn to 78.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you have picked is 1–4\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"141\",\n      \"edge_text\": \"If the number is 5–9, turn to 141.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number is 5–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"247\",\n      \"edge_text\": \"If the number is 0, turn to 247.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number is 0\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4791,
+      "completion_tokens": 313,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-197",
+  "elapsed_s": 0.3,
+  "text_chars": 758
+}

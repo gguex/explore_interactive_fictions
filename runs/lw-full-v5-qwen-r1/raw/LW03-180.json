@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "129",
+        "edge_text": "If you lose any ENDURANCE points during this combat, turn immediately to 129.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose any ENDURANCE points during this combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome condition"
+      },
+      {
+        "target_id": "70",
+        "edge_text": "If you kill the creature without losing any ENDURANCE points, turn to 70.",
+        "transition_type": "conditional",
+        "realisation_value": "If you kill the creature without losing any ENDURANCE points",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome condition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"129\",\n      \"edge_text\": \"If you lose any ENDURANCE points during this combat, turn immediately to 129.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose any ENDURANCE points during this combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome condition\"\n    },\n    {\n      \"target_id\": \"70\",\n      \"edge_text\": \"If you kill the creature without losing any ENDURANCE points, turn to 70.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you kill the creature without losing any ENDURANCE points\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome condition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4858,
+      "completion_tokens": 232,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-180",
+  "elapsed_s": 0.34,
+  "text_chars": 1044
+}

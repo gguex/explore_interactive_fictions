@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "7",
+        "edge_text": "If you win, turn to 7.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('must fight him to the death'), but the transition is forced because there is only one <choice> tag."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"7\",\n      \"edge_text\": \"If you win, turn to 7.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('must fight him to the death'), but the transition is forced because there is only one <choice> tag.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4788,
+      "completion_tokens": 121,
+      "elapsed_s": 0.99,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-89",
+  "elapsed_s": 0.99,
+  "text_chars": 496
+}

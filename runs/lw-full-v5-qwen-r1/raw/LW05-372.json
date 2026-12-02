@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "269",
+        "edge_text": "If you possess the Kai Discipline of Mind Over Matter, turn to 269.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "366",
+        "edge_text": "If your total is now is 0–3, turn to 366.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now is 0–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the player does not possess the Kai Discipline of Mind Over Matter"
+      },
+      {
+        "target_id": "277",
+        "edge_text": "If it is 4 or more, turn to 277.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 4 or more",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This choice is only possible if the player does not possess the Kai Discipline of Mind Over Matter"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"269\",\n      \"edge_text\": \"If you possess the Kai Discipline of Mind Over Matter, turn to 269.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"366\",\n      \"edge_text\": \"If your total is now is 0–3, turn to 366.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now is 0–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the player does not possess the Kai Discipline of Mind Over Matter\"\n    },\n    {\n      \"target_id\": \"277\",\n      \"edge_text\": \"If it is 4 or more, turn to 277.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 4 or more\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This choice is only possible if the player does not possess the Kai Discipline of Mind Over Matter\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4795,
+      "completion_tokens": 356,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-372",
+  "elapsed_s": 0.25,
+  "text_chars": 774
+}

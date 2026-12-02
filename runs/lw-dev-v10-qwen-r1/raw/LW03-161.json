@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "210",
+        "edge_text": "If you win the combat, turn to 210.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is the only transition provided; treated as forced per single-choice rule. Implicitly, losing the combat results in death/end of game, which is not an explicit edge."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"210\",\n      \"edge_text\": \"If you win the combat, turn to 210.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is the only transition provided; treated as forced per single-choice rule. Implicitly, losing the combat results in death/end of game, which is not an explicit edge.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4653,
+      "completion_tokens": 137,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-161",
+  "elapsed_s": 0.25,
+  "text_chars": 380
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "95",
+        "edge_text": "If your number is now −3–3, turn to 95.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your number is now −3–3",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random number is modified by a condition based on ENDURANCE (deduct 3 if ENDURANCE < 10)"
+      },
+      {
+        "target_id": "196",
+        "edge_text": "If your number is now 4–9, turn to 196.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your number is now 4–9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random number is modified by a condition based on ENDURANCE (deduct 3 if ENDURANCE < 10)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"95\",\n      \"edge_text\": \"If your number is now −3–3, turn to 95.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your number is now −3–3\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random number is modified by a condition based on ENDURANCE (deduct 3 if ENDURANCE < 10)\"\n    },\n    {\n      \"target_id\": \"196\",\n      \"edge_text\": \"If your number is now 4–9, turn to 196.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your number is now 4–9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random number is modified by a condition based on ENDURANCE (deduct 3 if ENDURANCE < 10)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4725,
+      "completion_tokens": 269,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-211",
+  "elapsed_s": 0.24,
+  "text_chars": 508
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "341",
+        "edge_text": "If you have the Kai Discipline of Sixth Sense and if you have reached the Kai rank of Guardian (you are skilled in seven Kai Disciplines), turn to 341.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Sixth Sense and if you have reached the Kai rank of Guardian (you are skilled in seven Kai Disciplines)",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "124",
+        "edge_text": "If you have the Kai Discipline of Sixth Sense but have not yet reached the rank of Guardian, turn to 124.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Sixth Sense but have not yet reached the rank of Guardian",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "264",
+        "edge_text": "If you do not have the Kai Discipline of Sixth Sense, you prepare yourself to fight and pass through the misty arch. Turn to 264.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have the Kai Discipline of Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"341\",\n      \"edge_text\": \"If you have the Kai Discipline of Sixth Sense and if you have reached the Kai rank of Guardian (you are skilled in seven Kai Disciplines), turn to 341.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Sixth Sense and if you have reached the Kai rank of Guardian (you are skilled in seven Kai Disciplines)\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"124\",\n      \"edge_text\": \"If you have the Kai Discipline of Sixth Sense but have not yet reached the rank of Guardian, turn to 124.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Sixth Sense but have not yet reached the rank of Guardian\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"264\",\n      \"edge_text\": \"If you do not have the Kai Discipline of Sixth Sense, you prepare yourself to fight and pass through the misty arch. Turn to 264.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have the Kai Discipline of Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4743,
+      "completion_tokens": 389,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-290",
+  "elapsed_s": 0.28,
+  "text_chars": 634
+}

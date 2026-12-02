@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "345",
+        "edge_text": "If you win the combat, turn to 345.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('You cannot evade and you must fight them'). There is only one choice tag, so it is forced. Implicitly, losing the combat results in death/end of game, but no target is provided for that outcome."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"345\",\n      \"edge_text\": \"If you win the combat, turn to 345.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('You cannot evade and you must fight them'). There is only one choice tag, so it is forced. Implicitly, losing the combat results in death/end of game, but no target is provided for that outcome.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4742,
+      "completion_tokens": 148,
+      "elapsed_s": 0.23,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-34",
+  "elapsed_s": 0.23,
+  "text_chars": 599
+}

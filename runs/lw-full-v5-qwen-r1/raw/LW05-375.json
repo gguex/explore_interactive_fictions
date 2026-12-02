@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "396",
+        "edge_text": "If you win the combat, you enter the tower. Turn to 396.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat paragraph with only one outgoing transition defined in the text (victory). Defeat is not listed as a choice, implying it is either impossible or handled elsewhere/not part of this paragraph's explicit edges."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"396\",\n      \"edge_text\": \"If you win the combat, you enter the tower. Turn to 396.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat paragraph with only one outgoing transition defined in the text (victory). Defeat is not listed as a choice, implying it is either impossible or handled elsewhere/not part of this paragraph's explicit edges.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4791,
+      "completion_tokens": 150,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-375",
+  "elapsed_s": 0.25,
+  "text_chars": 816
+}

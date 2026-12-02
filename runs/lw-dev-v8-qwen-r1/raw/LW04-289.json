@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "255",
+        "edge_text": "If you have reached the Kai rank of Warmarn (you possess 8 Kai Disciplines), turn to 255.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have reached the Kai rank of Warmarn (you possess 8 Kai Disciplines)",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "5",
+        "edge_text": "If you wish to help the captain, turn to 5.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "86",
+        "edge_text": "If you wish to rally the defenders before the enemy reach the barricade, turn to 86.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "reckless",
+        "semantic_morality": "noble",
+        "semantic_action": "tactical",
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"255\",\n      \"edge_text\": \"If you have reached the Kai rank of Warmarn (you possess 8 Kai Disciplines), turn to 255.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have reached the Kai rank of Warmarn (you possess 8 Kai Disciplines)\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"5\",\n      \"edge_text\": \"If you wish to help the captain, turn to 5.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"86\",\n      \"edge_text\": \"If you wish to rally the defenders before the enemy reach the barricade, turn to 86.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"reckless\",\n      \"semantic_morality\": \"noble\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5019,
+      "completion_tokens": 326,
+      "elapsed_s": 0.3,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-289",
+  "elapsed_s": 0.3,
+  "text_chars": 1582
+}

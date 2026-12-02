@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "280",
+        "edge_text": "If you can afford the 1 Gold Crown for the room, turn to 280.",
+        "transition_type": "conditional",
+        "realisation_value": "If you can afford the 1 Gold Crown for the room",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "205",
+        "edge_text": "If you have no money, turn to 205.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have no money",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"280\",\n      \"edge_text\": \"If you can afford the 1 Gold Crown for the room, turn to 280.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you can afford the 1 Gold Crown for the room\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"205\",\n      \"edge_text\": \"If you have no money, turn to 205.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have no money\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4723,
+      "completion_tokens": 213,
+      "elapsed_s": 0.31,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-346",
+  "elapsed_s": 0.31,
+  "text_chars": 530
+}

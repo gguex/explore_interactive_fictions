@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "151",
+        "edge_text": "If you possess the Kai Discipline of Camouflage, turn to 151.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "15",
+        "edge_text": "If you do not have this skill, turn to 15.",
+        "transition_type": "conditional",
+        "realisation_value": "If you do not have this skill",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"151\",\n      \"edge_text\": \"If you possess the Kai Discipline of Camouflage, turn to 151.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Camouflage\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"15\",\n      \"edge_text\": \"If you do not have this skill, turn to 15.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you do not have this skill\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5597,
+      "completion_tokens": 209,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-130",
+  "elapsed_s": 0.32,
+  "text_chars": 537
+}

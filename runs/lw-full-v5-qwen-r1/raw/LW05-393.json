@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "228",
+        "edge_text": "If you wish to evade combat, turn to 228.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "cautious",
+        "semantic_morality": "neutral",
+        "semantic_action": "physical",
+        "warnings": null
+      },
+      {
+        "target_id": "255",
+        "edge_text": "If you win the combat, turn to 255.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"228\",\n      \"edge_text\": \"If you wish to evade combat, turn to 228.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"cautious\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"physical\",\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"255\",\n      \"edge_text\": \"If you win the combat, turn to 255.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4755,
+      "completion_tokens": 201,
+      "elapsed_s": 1.15,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-393",
+  "elapsed_s": 1.15,
+  "text_chars": 606
+}

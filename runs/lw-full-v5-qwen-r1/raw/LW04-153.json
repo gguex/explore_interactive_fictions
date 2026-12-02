@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "174",
+        "edge_text": "If you win the combat, turn to 174.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat outcome. Although phrased as a condition ('If you win'), there is only one <choice> tag in the paragraph, so it is categorized as 'forced' per the critical rule. The alternative (losing) results in death/end of mission, which is not an explicit outgoing edge to another paragraph."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"174\",\n      \"edge_text\": \"If you win the combat, turn to 174.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat outcome. Although phrased as a condition ('If you win'), there is only one <choice> tag in the paragraph, so it is categorized as 'forced' per the critical rule. The alternative (losing) results in death/end of mission, which is not an explicit outgoing edge to another paragraph.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4790,
+      "completion_tokens": 167,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-153",
+  "elapsed_s": 0.29,
+  "text_chars": 847
+}

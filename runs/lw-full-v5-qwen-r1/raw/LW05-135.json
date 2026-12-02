@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "161",
+        "edge_text": "If you lose this combat, turn to 161.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose this combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "130",
+        "edge_text": "If you win this combat, restore half of any ENDURANCE points you lost (rounding fractions down) and turn to 130.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win this combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Gain of ENDURANCE points during the transition"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"161\",\n      \"edge_text\": \"If you lose this combat, turn to 161.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose this combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"130\",\n      \"edge_text\": \"If you win this combat, restore half of any ENDURANCE points you lost (rounding fractions down) and turn to 130.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win this combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Gain of ENDURANCE points during the transition\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4778,
+      "completion_tokens": 226,
+      "elapsed_s": 0.26,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-135",
+  "elapsed_s": 0.26,
+  "text_chars": 701
+}

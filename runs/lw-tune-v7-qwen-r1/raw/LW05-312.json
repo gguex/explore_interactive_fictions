@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "210",
+        "edge_text": "If you have the Kai Discipline of Hunting or Sixth Sense, turn to 210.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Hunting or Sixth Sense",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "354",
+        "edge_text": "If the number you of picked is 0–4, turn to 354.",
+        "transition_type": "stochastic",
+        "realisation_value": "If the number you of picked is 0–4",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if the player lacks the specified Kai Disciplines"
+      },
+      {
+        "target_id": "371",
+        "edge_text": "If it is 5–8, turn to 371.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 5–8",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if the player lacks the specified Kai Disciplines"
+      },
+      {
+        "target_id": "232",
+        "edge_text": "If it is 9, turn to 232.",
+        "transition_type": "stochastic",
+        "realisation_value": "If it is 9",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Only applicable if the player lacks the specified Kai Disciplines"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"210\",\n      \"edge_text\": \"If you have the Kai Discipline of Hunting or Sixth Sense, turn to 210.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Hunting or Sixth Sense\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"354\",\n      \"edge_text\": \"If the number you of picked is 0–4, turn to 354.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If the number you of picked is 0–4\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if the player lacks the specified Kai Disciplines\"\n    },\n    {\n      \"target_id\": \"371\",\n      \"edge_text\": \"If it is 5–8, turn to 371.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 5–8\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if the player lacks the specified Kai Disciplines\"\n    },\n    {\n      \"target_id\": \"232\",\n      \"edge_text\": \"If it is 9, turn to 232.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If it is 9\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Only applicable if the player lacks the specified Kai Disciplines\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5000,
+      "completion_tokens": 452,
+      "elapsed_s": 0.48,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-312",
+  "elapsed_s": 0.48,
+  "text_chars": 800
+}

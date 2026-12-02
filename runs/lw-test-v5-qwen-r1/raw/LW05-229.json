@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "385",
+        "edge_text": "If your total is now 0–6, turn to 385.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 0–6",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by the Kai Discipline of Sixth Sense (add 3)"
+      },
+      {
+        "target_id": "251",
+        "edge_text": "If your total is now 7–12, turn to 251.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total is now 7–12",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "The random roll is modified by the Kai Discipline of Sixth Sense (add 3)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"385\",\n      \"edge_text\": \"If your total is now 0–6, turn to 385.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 0–6\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by the Kai Discipline of Sixth Sense (add 3)\"\n    },\n    {\n      \"target_id\": \"251\",\n      \"edge_text\": \"If your total is now 7–12, turn to 251.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total is now 7–12\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"The random roll is modified by the Kai Discipline of Sixth Sense (add 3)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4800,
+      "completion_tokens": 253,
+      "elapsed_s": 0.41,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-229",
+  "elapsed_s": 0.41,
+  "text_chars": 871
+}

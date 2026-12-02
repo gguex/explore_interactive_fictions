@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "345",
+        "edge_text": "If you win this combat, turn to 345.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat outcome is binary (win/lose), but only the win condition is provided as a transition. Loss implies death/end of game, which is not an explicit <choice> tag."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"345\",\n      \"edge_text\": \"If you win this combat, turn to 345.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat outcome is binary (win/lose), but only the win condition is provided as a transition. Loss implies death/end of game, which is not an explicit <choice> tag.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4756,
+      "completion_tokens": 138,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW02-146",
+  "elapsed_s": 0.34,
+  "text_chars": 498
+}

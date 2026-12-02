@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "54",
+        "edge_text": "Turn to 54.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Inventory management required: mark Towel as 2 Backpack Items if kept"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"54\",\n      \"edge_text\": \"Turn to 54.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Inventory management required: mark Towel as 2 Backpack Items if kept\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4803,
+      "completion_tokens": 108,
+      "elapsed_s": 0.32,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-71",
+  "elapsed_s": 0.32,
+  "text_chars": 911
+}

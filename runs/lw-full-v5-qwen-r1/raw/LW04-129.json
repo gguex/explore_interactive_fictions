@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "309",
+        "edge_text": "Make the necessary adjustments to your Action Chart before turning to 309.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Mandatory resource management: eat a Meal or lose 3 ENDURANCE points"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"309\",\n      \"edge_text\": \"Make the necessary adjustments to your Action Chart before turning to 309.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Mandatory resource management: eat a Meal or lose 3 ENDURANCE points\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4711,
+      "completion_tokens": 121,
+      "elapsed_s": 0.29,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-129",
+  "elapsed_s": 0.29,
+  "text_chars": 514
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "291",
+        "edge_text": "If you win, turn to 291.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "This is a combat paragraph with only one outgoing transition tag. Per the critical rule, a single choice tag is categorized as 'forced', even though it describes a combat outcome condition."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"291\",\n      \"edge_text\": \"If you win, turn to 291.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"This is a combat paragraph with only one outgoing transition tag. Per the critical rule, a single choice tag is categorized as 'forced', even though it describes a combat outcome condition.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4675,
+      "completion_tokens": 135,
+      "elapsed_s": 0.27,
+      "error": null
+    }
+  ],
+  "unit_id": "LW01-138",
+  "elapsed_s": 0.27,
+  "text_chars": 242
+}

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "189",
+        "edge_text": "If you win the combat, turn to 189.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat is mandatory ('must fight the courier to the death') and evasion is impossible. The single choice represents the only possible outcome of this forced combat."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"189\",\n      \"edge_text\": \"If you win the combat, turn to 189.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat is mandatory ('must fight the courier to the death') and evasion is impossible. The single choice represents the only possible outcome of this forced combat.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4677,
+      "completion_tokens": 131,
+      "elapsed_s": 0.25,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-106",
+  "elapsed_s": 0.25,
+  "text_chars": 474
+}

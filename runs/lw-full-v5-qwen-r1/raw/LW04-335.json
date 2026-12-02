@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "35",
+        "edge_text": "If you possess the Kai Discipline of Camouflage, turn to 35.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess the Kai Discipline of Camouflage",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "317",
+        "edge_text": "If you have the Kai Discipline of Mind Over Matter, turn to 317.",
+        "transition_type": "conditional",
+        "realisation_value": "If you have the Kai Discipline of Mind Over Matter",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "147",
+        "edge_text": "If you possess neither of the above Kai Disciplines, you will have to launch a surprise attack on the guard. Turn to 147.",
+        "transition_type": "conditional",
+        "realisation_value": "If you possess neither of the above Kai Disciplines",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"35\",\n      \"edge_text\": \"If you possess the Kai Discipline of Camouflage, turn to 35.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess the Kai Discipline of Camouflage\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"317\",\n      \"edge_text\": \"If you have the Kai Discipline of Mind Over Matter, turn to 317.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you have the Kai Discipline of Mind Over Matter\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"147\",\n      \"edge_text\": \"If you possess neither of the above Kai Disciplines, you will have to launch a surprise attack on the guard. Turn to 147.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you possess neither of the above Kai Disciplines\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4774,
+      "completion_tokens": 330,
+      "elapsed_s": 0.24,
+      "error": null
+    }
+  ],
+  "unit_id": "LW04-335",
+  "elapsed_s": 0.24,
+  "text_chars": 779
+}

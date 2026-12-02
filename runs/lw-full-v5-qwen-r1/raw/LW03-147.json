@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "66",
+        "edge_text": "If you lose any ENDURANCE points during the course of the combat, turn immediately to 66.",
+        "transition_type": "conditional",
+        "realisation_value": "If you lose any ENDURANCE points during the course of the combat",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on combat outcome (damage taken)"
+      },
+      {
+        "target_id": "84",
+        "edge_text": "If you win the combat without losing any ENDURANCE points, turn to 84.",
+        "transition_type": "conditional",
+        "realisation_value": "If you win the combat without losing any ENDURANCE points",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Based on combat outcome (perfect victory)"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"66\",\n      \"edge_text\": \"If you lose any ENDURANCE points during the course of the combat, turn immediately to 66.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you lose any ENDURANCE points during the course of the combat\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on combat outcome (damage taken)\"\n    },\n    {\n      \"target_id\": \"84\",\n      \"edge_text\": \"If you win the combat without losing any ENDURANCE points, turn to 84.\",\n      \"transition_type\": \"conditional\",\n      \"realisation_value\": \"If you win the combat without losing any ENDURANCE points\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Based on combat outcome (perfect victory)\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4745,
+      "completion_tokens": 244,
+      "elapsed_s": 0.34,
+      "error": null
+    }
+  ],
+  "unit_id": "LW03-147",
+  "elapsed_s": 0.34,
+  "text_chars": 615
+}

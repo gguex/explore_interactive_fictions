@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "5",
+        "edge_text": "If your total score is now 0–2, turn to 5.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 0–2",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "38",
+        "edge_text": "If your total score is now 3–8, turn to 38.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 3–8",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      },
+      {
+        "target_id": "87",
+        "edge_text": "If your total score is now 9–13, turn to 87.",
+        "transition_type": "stochastic",
+        "realisation_value": "If your total score is now 9–13",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": null
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"5\",\n      \"edge_text\": \"If your total score is now 0–2, turn to 5.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 0–2\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"38\",\n      \"edge_text\": \"If your total score is now 3–8, turn to 38.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 3–8\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    },\n    {\n      \"target_id\": \"87\",\n      \"edge_text\": \"If your total score is now 9–13, turn to 87.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If your total score is now 9–13\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": null\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4850,
+      "completion_tokens": 319,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-152",
+  "elapsed_s": 0.28,
+  "text_chars": 1016
+}

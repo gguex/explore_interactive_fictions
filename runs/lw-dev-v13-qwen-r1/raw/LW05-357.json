@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "293",
+        "edge_text": "If at any time during this combat you pick a 1 from the Random Number Table, you lose your balance and fall. Turn to 293.",
+        "transition_type": "stochastic",
+        "realisation_value": "If at any time during this combat you pick a 1 from the Random Number Table",
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Random roll only taken if combat is ongoing; contains an implicit dead end (death if fall)"
+      },
+      {
+        "target_id": "207",
+        "edge_text": "If you win the combat and decide to search the sentry’s body, turn to 207.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "tactical",
+        "warnings": "Requires winning the combat first"
+      },
+      {
+        "target_id": "224",
+        "edge_text": "If you win but decide to ignore the body and hurry into the Itikar’s pen, turn to 224.",
+        "transition_type": "explicit_choice",
+        "realisation_value": null,
+        "semantic_risk": "neutral",
+        "semantic_morality": "neutral",
+        "semantic_action": "neutral",
+        "warnings": "Requires winning the combat first"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"293\",\n      \"edge_text\": \"If at any time during this combat you pick a 1 from the Random Number Table, you lose your balance and fall. Turn to 293.\",\n      \"transition_type\": \"stochastic\",\n      \"realisation_value\": \"If at any time during this combat you pick a 1 from the Random Number Table\",\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Random roll only taken if combat is ongoing; contains an implicit dead end (death if fall)\"\n    },\n    {\n      \"target_id\": \"207\",\n      \"edge_text\": \"If you win the combat and decide to search the sentry’s body, turn to 207.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"tactical\",\n      \"warnings\": \"Requires winning the combat first\"\n    },\n    {\n      \"target_id\": \"224\",\n      \"edge_text\": \"If you win but decide to ignore the body and hurry into the Itikar’s pen, turn to 224.\",\n      \"transition_type\": \"explicit_choice\",\n      \"realisation_value\": null,\n      \"semantic_risk\": \"neutral\",\n      \"semantic_morality\": \"neutral\",\n      \"semantic_action\": \"neutral\",\n      \"warnings\": \"Requires winning the combat first\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 5684,
+      "completion_tokens": 376,
+      "elapsed_s": 1.42,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-357",
+  "elapsed_s": 1.42,
+  "text_chars": 848
+}

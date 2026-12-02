@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "edges": [
+      {
+        "target_id": "111",
+        "edge_text": "If you win the combat, turn to 111.",
+        "transition_type": "forced",
+        "realisation_value": null,
+        "semantic_risk": null,
+        "semantic_morality": null,
+        "semantic_action": null,
+        "warnings": "Combat with Hammerfist the Armourer (Skill 18, Endurance 30). Player suffers -2 Combat Skill penalty due to heat. Only one choice tag present, so classified as forced."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "content": "{\n  \"edges\": [\n    {\n      \"target_id\": \"111\",\n      \"edge_text\": \"If you win the combat, turn to 111.\",\n      \"transition_type\": \"forced\",\n      \"realisation_value\": null,\n      \"semantic_risk\": null,\n      \"semantic_morality\": null,\n      \"semantic_action\": null,\n      \"warnings\": \"Combat with Hammerfist the Armourer (Skill 18, Endurance 30). Player suffers -2 Combat Skill penalty due to heat. Only one choice tag present, so classified as forced.\"\n    }\n  ]\n}",
+      "finish_reason": "stop",
+      "prompt_tokens": 4769,
+      "completion_tokens": 143,
+      "elapsed_s": 0.28,
+      "error": null
+    }
+  ],
+  "unit_id": "LW05-190",
+  "elapsed_s": 0.28,
+  "text_chars": 710
+}
